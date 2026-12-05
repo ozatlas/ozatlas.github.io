@@ -40,18 +40,7 @@ window.OZ = {
      featured = true → shown in the home page "Featured" block
      tools    = ids of related tools (the tool page links back automatically)  */
   analyses: [
-    {
-      id: "example-suburb-profile",
-      title:   { en: "Example: Building a suburb profile from open data",
-                 zh: "示例：用开放数据做一份社区画像" },
-      finding: { en: "Template article — shows key findings, a method flowchart, a figure gallery and related tools. All data is placeholder.",
-                 zh: "模板文章——演示核心发现、分析流程图、成果图集和相关工具。所有数据均为占位示例。" },
-      topics: ["housing", "population"],
-      regions: ["australia"],
-      date: "2026-12-05",
-      featured: true,
-      tools: ["example-tool"]
-    }
+    /* Add analyses here — see templates/analysis/ in the project folder. */
   ],
 
   /* ---------- Tools 工具 ----------
@@ -69,18 +58,6 @@ window.OZ = {
       version: "1.0.0",
       date: "2026-12-04",
       download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/live-subtitle-v1.0.0/LiveSubtitle-Setup-1.0.0.exe"
-    },
-    {
-      id: "example-tool",
-      icon: "EX",
-      name:    { en: "Example Tool", zh: "示例工具" },
-      summary: { en: "Template tool page — shows download info, screenshots, features and linked analyses.",
-                 zh: "模板工具页——演示下载信息、截图、功能介绍和关联分析。" },
-      platforms: ["windows", "web"],
-      topics: ["housing"],
-      version: "0.1.0",
-      date: "2026-12-05",
-      download: "https://github.com/ozatlas/ozatlas.github.io/releases"
     }
   ]
 };

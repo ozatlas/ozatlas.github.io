@@ -13,10 +13,10 @@
   var UI = {
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
-          version: 'v', featured: 'Featured' },
+          version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.' },
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
-          version: 'v', featured: '精选' }
+          version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。' }
   }[lang];
 
   function L(o) { return o ? (o[lang] || o.en || '') : ''; }
@@ -71,6 +71,7 @@
       var list = OZ.analyses.filter(function (a) { return a.featured; }).sort(byDate);
       if (!list.length) list = OZ.analyses.slice().sort(byDate);
       list = list.slice(0, 3);
+      if (!list.length) { el.innerHTML = '<div class="empty">' + UI.soon + '</div>'; return; }
       el.innerHTML = grid(list.map(function (a, i) { return analysisCard(a, i === 0); }).join(''));
     },
     latest: function (el) {

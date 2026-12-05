@@ -25,7 +25,7 @@ Plain HTML/CSS/JS — no build step. Open any `index.html` locally to preview.
 
 ## Adding content
 
-1. Copy `analysis/example-suburb-profile/` (and `zh/analysis/example-suburb-profile/`) to a new folder name.
+1. Copy a page template (kept outside this repo, in the project's `templates/` folder) to `analysis/<id>/` and `zh/analysis/<id>/`.
 2. Edit the pages and replace the figures.
 3. Register it in `assets/js/content.js` — home page, lists and related links update automatically.
 
