@@ -138,6 +138,10 @@ a.card:hover, .card.link:hover { text-decoration: none; border-color: rgba(56,20
 .card-featured h3 { font-size: 24px; }
 .card-featured .finding { font-size: 16px; color: var(--text); }
 .tool-icon { width: 46px; height: 46px; border-radius: 11px; display: grid; place-items: center; font-family: var(--mono); font-weight: 700; color: var(--on-accent); background: var(--gradient); font-size: 18px; }
+img.tool-icon { background: none; object-fit: contain; }
+.dl-buttons { display: flex; flex-direction: column; gap: 10px; }
+.dl-buttons .sub { font-family: var(--mono); font-size: 12px; color: var(--muted); text-align: center; }
+.hash { font-family: var(--mono); font-size: 12px; word-break: break-all; }
 .empty { color: var(--muted); font-size: 15px; padding: 30px; border: 1px dashed var(--border-strong); border-radius: var(--radius); text-align: center; }
 
 /* topic chips */

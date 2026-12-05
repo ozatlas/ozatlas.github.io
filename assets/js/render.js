@@ -55,8 +55,10 @@
       '<div class="meta"><span>' + fmtDate(a.date) + '</span></div></a>';
   }
   function toolCard(t) {
-    return '<a class="card reveal" href="' + toolUrl(t.id) + '">' +
-      '<div class="tool-icon">' + esc(t.icon || t.id.slice(0, 2).toUpperCase()) + '</div>' +
+    var icon = t.iconImg
+      ? '<img class="tool-icon img" src="' + root + 'tools/' + t.id + '/' + t.iconImg + '" alt="">'
+      : '<div class="tool-icon">' + esc(t.icon || t.id.slice(0, 2).toUpperCase()) + '</div>';
+    return '<a class="card reveal" href="' + toolUrl(t.id) + '">' + icon +
       '<h3>' + esc(L(t.name)) + '</h3><p>' + esc(L(t.summary)) + '</p>' +
       '<div class="tags">' + (t.platforms || []).map(function (p) { return '<span class="tag violet">' + esc(L(OZ.platforms[p]) || p) + '</span>'; }).join('') + '</div>' +
       '<div class="meta"><span>' + UI.version + esc(t.version || '') + '</span><span>' + fmtDate(t.date) + '</span></div></a>';

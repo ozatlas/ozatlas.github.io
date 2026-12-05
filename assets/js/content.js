@@ -59,6 +59,18 @@ window.OZ = {
      download = GitHub Releases link (upload the file in Releases first)  */
   tools: [
     {
+      id: "live-subtitle",
+      iconImg: "icon.png",
+      name:    { en: "Live Subtitle", zh: "Live Subtitle 实时字幕" },
+      summary: { en: "Offline, real-time English captions on top of any window — from a microphone or the computer's own sound.",
+                 zh: "离线实时英文字幕，显示在所有窗口之上——支持麦克风和电脑播放的声音。" },
+      platforms: ["windows"],
+      topics: ["community"],
+      version: "1.0.0",
+      date: "2026-12-04",
+      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/live-subtitle-v1.0.0/LiveSubtitle-Setup-1.0.0.exe"
+    },
+    {
       id: "example-tool",
       icon: "EX",
       name:    { en: "Example Tool", zh: "示例工具" },
