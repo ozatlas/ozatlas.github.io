@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Add one <url> block per page (English and Chinese). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ozatlas.github.io/</loc></url>
+  <url><loc>https://ozatlas.github.io/analysis/</loc></url>
+  <url><loc>https://ozatlas.github.io/analysis/example-suburb-profile/</loc></url>
+  <url><loc>https://ozatlas.github.io/tools/</loc></url>
+  <url><loc>https://ozatlas.github.io/tools/example-tool/</loc></url>
+  <url><loc>https://ozatlas.github.io/about/</loc></url>
+  <url><loc>https://ozatlas.github.io/zh/</loc></url>
+  <url><loc>https://ozatlas.github.io/zh/analysis/</loc></url>
+  <url><loc>https://ozatlas.github.io/zh/analysis/example-suburb-profile/</loc></url>
+  <url><loc>https://ozatlas.github.io/zh/tools/</loc></url>
+  <url><loc>https://ozatlas.github.io/zh/tools/example-tool/</loc></url>
+  <url><loc>https://ozatlas.github.io/zh/about/</loc></url>
+</urlset>

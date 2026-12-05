@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="480" fill="#070b14"/>
+  <rect x="40" y="30" width="720" height="420" rx="12" fill="#0d1320" stroke="#2a3a52"/>
+  <rect x="40" y="30" width="720" height="40" rx="12" fill="#131b2c"/>
+  <rect x="40" y="58" width="720" height="12" fill="#131b2c"/>
+  <circle cx="66" cy="50" r="6" fill="#ff6b4a"/><circle cx="86" cy="50" r="6" fill="#ffc940"/><circle cx="106" cy="50" r="6" fill="#38d0ff"/>
+  <text x="400" y="55" fill="#93a1b5" font-size="13" text-anchor="middle" font-family="Consolas, monospace">Example Tool — v0.1.0</text>
+  <text x="70" y="112" fill="#93a1b5" font-size="12" font-family="Consolas, monospace">INPUT</text>
+  <rect x="70" y="122" width="300" height="38" rx="8" fill="#131b2c" stroke="#2a3a52"/>
+  <text x="84" y="146" fill="#e6edf6" font-size="14">Suburb or postcode</text>
+  <rect x="70" y="176" width="300" height="38" rx="8" fill="#131b2c" stroke="#2a3a52"/>
+  <text x="84" y="200" fill="#e6edf6" font-size="14">Option</text>
+  <rect x="70" y="236" width="140" height="40" rx="9" fill="#38d0ff"/>
+  <text x="140" y="261" fill="#04121d" font-size="14" font-weight="600" text-anchor="middle">Calculate</text>
+  <text x="410" y="112" fill="#93a1b5" font-size="12" font-family="Consolas, monospace">RESULT</text>
+  <rect x="410" y="122" width="320" height="300" rx="10" fill="#131b2c" stroke="#1e2a3d"/>
+  <text x="430" y="166" fill="#e6edf6" font-size="40" font-weight="600" font-family="Consolas, monospace">42.0</text>
+  <text x="430" y="190" fill="#93a1b5" font-size="13">example output value</text>
+  <rect x="430" y="340" width="24" height="60" rx="3" fill="#38d0ff" opacity="0.45"/><rect x="464" y="310" width="24" height="90" rx="3" fill="#38d0ff" opacity="0.51"/><rect x="498" y="326" width="24" height="74" rx="3" fill="#38d0ff" opacity="0.57"/><rect x="532" y="280" width="24" height="120" rx="3" fill="#38d0ff" opacity="0.63"/><rect x="566" y="296" width="24" height="104" rx="3" fill="#38d0ff" opacity="0.69"/><rect x="600" y="250" width="24" height="150" rx="3" fill="#38d0ff" opacity="0.75"/><rect x="634" y="264" width="24" height="136" rx="3" fill="#38d0ff" opacity="0.81"/><rect x="668" y="230" width="24" height="170" rx="3" fill="#38d0ff" opacity="0.87"/>
+  <text x="70" y="420" fill="#ffc940" font-size="12" font-family="Consolas, monospace">PLACEHOLDER SCREENSHOT</text>
+</svg>

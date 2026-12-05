@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>示例：用开放数据做一份社区画像 — OzAtlas</title>
+  <meta name="description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OzAtlas">
+  <meta property="og:title" content="示例：用开放数据做一份社区画像 — OzAtlas">
+  <meta property="og:description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <meta property="og:url" content="https://ozatlas.github.io/zh/analysis/example-suburb-profile/">
+  <link rel="canonical" href="https://ozatlas.github.io/zh/analysis/example-suburb-profile/">
+  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/analysis/example-suburb-profile/">
+  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/analysis/example-suburb-profile/">
+  <link rel="icon" href="../../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/style.css">
+</head>
+<body data-root="../../../" data-section="analysis">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../../zh/index.html"><img src="../../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+      <button class="nav-toggle" aria-expanded="false">菜单</button>
+      <nav class="nav">
+        <a href="../../../zh/index.html" data-section="home">首页</a>
+        <a href="../../../zh/analysis/index.html" data-section="analysis">分析</a>
+        <a href="../../../zh/tools/index.html" data-section="tools">工具</a>
+        <a href="../../../zh/about/index.html" data-section="about">关于</a>
+      </nav>
+      <a class="lang-switch" href="../../../analysis/example-suburb-profile/index.html" lang="en" hreflang="en">English</a>
+    </div>
+  </header>
+
+  <main class="article">
+    <div class="breadcrumb"><a href="../../../zh/analysis/index.html">分析</a> / 示例</div>
+    <div class="tags" data-render="tags" data-id="example-suburb-profile"></div>
+    <h1>示例：用开放数据做一份社区画像</h1>
+    <p class="dek">模板文章。复制这个文件夹即可开始一篇新分析——下面每个小节都是待填写的位置。</p>
+    <div class="byline"><span>发布于 2026 年 12 月 5 日</span><span>更新于 2026 年 12 月 5 日</span><span>约 6 分钟阅读</span></div>
+
+    <div class="note"><b>模板。</b>本页所有数字、地图和图表都是占位示例，不是真实统计数据。</div>
+
+    <div class="key-findings">
+      <div class="label">// 核心发现</div>
+      <ol>
+        <li>第一条发现，用一句平实的话说明规律是什么。</li>
+        <li>第二条发现，说明在哪里最明显或最不明显。</li>
+        <li>第三条发现，说明对当地居民意味着什么。</li>
+      </ol>
+    </div>
+
+    <figure class="zoom">
+      <img src="../../../analysis/example-suburb-profile/fig-1-map.svg" alt="按地区显示某指标的示例地图（占位数据）">
+      <figcaption><b>图 1.</b> 主要成果。点击可放大。图内文字为英文，示例数据。</figcaption>
+    </figure>
+
+    <h2><span class="num">01</span>研究问题</h2>
+    <p>提出一个有地理答案的清晰问题。例如：<em>离市中心越远，租房家庭的比例如何变化？</em></p>
+
+    <h2><span class="num">02</span>数据</h2>
+    <table class="data">
+      <thead><tr><th>数据集</th><th>来源</th><th>年份</th><th>地理单元</th></tr></thead>
+      <tbody>
+        <tr><td>数据集名称</td><td>发布机构（附链接）</td><td>2021</td><td>SA2</td></tr>
+        <tr><td>边界文件</td><td>发布机构（附链接）</td><td>2021</td><td>SA2</td></tr>
+      </tbody>
+    </table>
+
+    <h2><span class="num">03</span>分析流程</h2>
+    <p>逐步说明分析是怎样完成的。流程图用文字编写，由浏览器自动绘制。</p>
+    <div class="flow">
+      <pre class="mermaid">
+flowchart LR
+  A[提出问题] --> B[收集开放数据]
+  B --> C[清洗并按地区合并]
+  C --> D[计算指标]
+  D --> E[制作地图和图表]
+  E --> F[解读并发布]
+      </pre>
+    </div>
+    <ol class="steps">
+      <li><b>收集</b>——下载上表列出的数据表和边界文件。</li>
+      <li><b>清洗与合并</b>——把每张表与地区编码对应起来。</li>
+      <li><b>计算</b>——为每个地区计算指标。</li>
+      <li><b>可视化</b>——把指标画成地图，并用图表做对比。</li>
+    </ol>
+
+    <h2><span class="num">04</span>成果</h2>
+    <p>说明图表显示了什么。每张地图、图表或图片都放进图集，并配上图注。</p>
+    <div class="gallery">
+      <figure class="zoom">
+        <img src="../../../analysis/example-suburb-profile/fig-1-map.svg" alt="示例地图（占位数据）" loading="lazy">
+        <figcaption><b>图 1.</b> 各地区指标分布。</figcaption>
+      </figure>
+      <figure class="zoom">
+        <img src="../../../analysis/example-suburb-profile/fig-2-chart.svg" alt="对比五个组别的示例条形图（占位数据）" loading="lazy">
+        <figcaption><b>图 2.</b> 各组别对比。</figcaption>
+      </figure>
+    </div>
+
+    <h2><span class="num">05</span>结论与解读</h2>
+    <p>用两三段简短文字，向普通读者解读结果。</p>
+
+    <h2><span class="num">06</span>局限与说明</h2>
+    <ul>
+      <li>人口较少的地区，比率可能不稳定。</li>
+      <li>不同人口普查年份之间，地区边界可能变化。</li>
+    </ul>
+
+    <section class="related" data-optional>
+      <h2><span class="num">07</span>本分析用到的工具</h2>
+      <div data-render="related-tools" data-id="example-suburb-profile"></div>
+    </section>
+
+    <section class="related">
+      <h2><span class="num">08</span>下载与引用</h2>
+      <ul>
+        <li><a href="../../../analysis/example-suburb-profile/fig-1-map.svg" download>图 1（SVG）</a></li>
+        <li><a href="../../../analysis/example-suburb-profile/fig-2-chart.svg" download>图 2（SVG）</a></li>
+      </ul>
+      <div class="cite">OzAtlas（2026）. 示例：用开放数据做一份社区画像. https://ozatlas.github.io/zh/analysis/example-suburb-profile/</div>
+    </section>
+
+    <section class="related" data-optional>
+      <h2>相关分析</h2>
+      <div data-render="related-analyses" data-id="example-suburb-profile"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div><b style="color:#e6edf6">OzAtlas</b> · 用地理视角分析澳洲社会数据。<br>© <span data-year></span> OzAtlas</div>
+      <nav>
+        <a href="../../../zh/index.html" data-x="home">首页</a>
+        <a href="../../../zh/analysis/index.html" data-x="analysis">分析</a>
+        <a href="../../../zh/tools/index.html" data-x="tools">工具</a>
+        <a href="../../../zh/about/index.html" data-x="about">关于</a>
+        <a href="https://github.com/ozatlas">GitHub</a>
+        <a href="../../../zh/about/index.html#disclaimer">免责声明</a>
+        <a href="../../../zh/about/index.html#privacy">隐私说明</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../../assets/js/content.js"></script>
+  <script src="../../../assets/js/render.js"></script>
+  <script src="../../../assets/js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) mermaid.initialize({
+      startOnLoad: true, theme: 'base',
+      themeVariables: {
+        background: '#0d1320', primaryColor: '#131b2c', primaryBorderColor: '#38d0ff', primaryTextColor: '#e6edf6',
+        secondaryColor: '#131b2c', tertiaryColor: '#0d1320', lineColor: '#93a1b5', textColor: '#e6edf6',
+        fontFamily: 'Segoe UI, Microsoft YaHei, Arial, sans-serif', fontSize: '14px'
+      }
+    });
+  </script>
+</body>
+</html>

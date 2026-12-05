@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Example: Building a suburb profile from open data — OzAtlas</title>
+  <meta name="description" content="Geography-driven analysis of Australian social data, plus small everyday tools.">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OzAtlas">
+  <meta property="og:title" content="Example: Building a suburb profile from open data — OzAtlas">
+  <meta property="og:description" content="Geography-driven analysis of Australian social data, plus small everyday tools.">
+  <meta property="og:url" content="https://ozatlas.github.io/analysis/example-suburb-profile/">
+  <link rel="canonical" href="https://ozatlas.github.io/analysis/example-suburb-profile/">
+  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/analysis/example-suburb-profile/">
+  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/analysis/example-suburb-profile/">
+  <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../" data-section="analysis">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+      <button class="nav-toggle" aria-expanded="false">Menu</button>
+      <nav class="nav">
+        <a href="../../index.html" data-section="home">Home</a>
+        <a href="../../analysis/index.html" data-section="analysis">Analysis</a>
+        <a href="../../tools/index.html" data-section="tools">Tools</a>
+        <a href="../../about/index.html" data-section="about">About</a>
+      </nav>
+      <a class="lang-switch" href="../../zh/analysis/example-suburb-profile/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </div>
+  </header>
+
+  <main class="article">
+    <div class="breadcrumb"><a href="../../analysis/index.html">Analysis</a> / Example</div>
+    <div class="tags" data-render="tags" data-id="example-suburb-profile"></div>
+    <h1>Example: Building a suburb profile from open data</h1>
+    <p class="dek">A template article. Copy this folder to start a new analysis — every section below is a slot to fill in.</p>
+    <div class="byline"><span>Published 5 Dec 2026</span><span>Updated 5 Dec 2026</span><span>~6 min read</span></div>
+
+    <div class="note"><b>Template.</b> All numbers, maps and charts on this page are placeholder examples, not real statistics.</div>
+
+    <div class="key-findings">
+      <div class="label">// KEY FINDINGS</div>
+      <ol>
+        <li>First finding in one plain sentence — what the pattern is.</li>
+        <li>Second finding — where it is strongest or weakest.</li>
+        <li>Third finding — what it means for people living there.</li>
+      </ol>
+    </div>
+
+    <figure class="zoom">
+      <img src="../../analysis/example-suburb-profile/fig-1-map.svg" alt="Example map of an indicator by area (placeholder data)">
+      <figcaption><b>Figure 1.</b> Main result. Click to enlarge. Example data.</figcaption>
+    </figure>
+
+    <h2><span class="num">01</span>Question</h2>
+    <p>State one clear question that has a geographic answer. For example: <em>how does the share of renting households change with distance from the city centre?</em></p>
+
+    <h2><span class="num">02</span>Data</h2>
+    <table class="data">
+      <thead><tr><th>Dataset</th><th>Source</th><th>Year</th><th>Geography</th></tr></thead>
+      <tbody>
+        <tr><td>Dataset name</td><td>Publisher, with link</td><td>2021</td><td>SA2</td></tr>
+        <tr><td>Boundary file</td><td>Publisher, with link</td><td>2021</td><td>SA2</td></tr>
+      </tbody>
+    </table>
+
+    <h2><span class="num">03</span>Method</h2>
+    <p>How the analysis was done, step by step. The flowchart is written as text and drawn automatically.</p>
+    <div class="flow">
+      <pre class="mermaid">
+flowchart LR
+  A[Question] --> B[Collect open data]
+  B --> C[Clean and join by area]
+  C --> D[Calculate indicators]
+  D --> E[Map and chart]
+  E --> F[Interpret and publish]
+      </pre>
+    </div>
+    <ol class="steps">
+      <li><b>Collect</b> — download the tables and boundary files listed above.</li>
+      <li><b>Clean and join</b> — match each table to its area code.</li>
+      <li><b>Calculate</b> — compute the indicator for every area.</li>
+      <li><b>Visualise</b> — map the indicator and chart the comparison.</li>
+    </ol>
+
+    <h2><span class="num">04</span>Results</h2>
+    <p>Describe what the figures show. Put each map, chart or image in the gallery with a caption.</p>
+    <div class="gallery">
+      <figure class="zoom">
+        <img src="../../analysis/example-suburb-profile/fig-1-map.svg" alt="Example map (placeholder data)" loading="lazy">
+        <figcaption><b>Figure 1.</b> Indicator by area.</figcaption>
+      </figure>
+      <figure class="zoom">
+        <img src="../../analysis/example-suburb-profile/fig-2-chart.svg" alt="Example bar chart comparing five groups (placeholder data)" loading="lazy">
+        <figcaption><b>Figure 2.</b> Comparison between groups.</figcaption>
+      </figure>
+    </div>
+
+    <h2><span class="num">05</span>What it means</h2>
+    <p>Two or three short paragraphs interpreting the result for a general reader.</p>
+
+    <h2><span class="num">06</span>Limitations</h2>
+    <ul>
+      <li>Small populations can make rates unstable.</li>
+      <li>Area boundaries change between census years.</li>
+    </ul>
+
+    <section class="related" data-optional>
+      <h2><span class="num">07</span>Tools used in this analysis</h2>
+      <div data-render="related-tools" data-id="example-suburb-profile"></div>
+    </section>
+
+    <section class="related">
+      <h2><span class="num">08</span>Downloads &amp; citation</h2>
+      <ul>
+        <li><a href="../../analysis/example-suburb-profile/fig-1-map.svg" download>Figure 1 (SVG)</a></li>
+        <li><a href="../../analysis/example-suburb-profile/fig-2-chart.svg" download>Figure 2 (SVG)</a></li>
+      </ul>
+      <div class="cite">OzAtlas (2026). Example: Building a suburb profile from open data. https://ozatlas.github.io/analysis/example-suburb-profile/</div>
+    </section>
+
+    <section class="related" data-optional>
+      <h2>Related analysis</h2>
+      <div data-render="related-analyses" data-id="example-suburb-profile"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div><b style="color:#e6edf6">OzAtlas</b> · Geography-driven analysis of Australian social data.<br>© <span data-year></span> OzAtlas</div>
+      <nav>
+        <a href="../../index.html" data-x="home">Home</a>
+        <a href="../../analysis/index.html" data-x="analysis">Analysis</a>
+        <a href="../../tools/index.html" data-x="tools">Tools</a>
+        <a href="../../about/index.html" data-x="about">About</a>
+        <a href="https://github.com/ozatlas">GitHub</a>
+        <a href="../../about/index.html#disclaimer">Disclaimer</a>
+        <a href="../../about/index.html#privacy">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/content.js"></script>
+  <script src="../../assets/js/render.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) mermaid.initialize({
+      startOnLoad: true, theme: 'base',
+      themeVariables: {
+        background: '#0d1320', primaryColor: '#131b2c', primaryBorderColor: '#38d0ff', primaryTextColor: '#e6edf6',
+        secondaryColor: '#131b2c', tertiaryColor: '#0d1320', lineColor: '#93a1b5', textColor: '#e6edf6',
+        fontFamily: 'Segoe UI, Microsoft YaHei, Arial, sans-serif', fontSize: '14px'
+      }
+    });
+  </script>
+</body>
+</html>
