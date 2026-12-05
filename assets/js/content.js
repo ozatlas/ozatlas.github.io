@@ -48,6 +48,18 @@ window.OZ = {
      download = GitHub Releases link (upload the file in Releases first)  */
   tools: [
     {
+      id: "subtitle-display",
+      iconImg: "icon.png",
+      name:    { en: "Subtitle Display", zh: "字幕显示器" },
+      summary: { en: "Shows a Sunflower session's live English transcript and translation as bilingual captions on top of any window.",
+                 zh: "把 Sunflower 会场的英文识别和翻译实时显示成双语桌面字幕，显示在所有窗口之上。" },
+      platforms: ["windows"],
+      topics: ["community"],
+      version: "1.2.0",
+      date: "2026-12-04",
+      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe"
+    },
+    {
       id: "live-subtitle",
       iconImg: "icon.png",
       name:    { en: "Live Subtitle", zh: "Live Subtitle 实时字幕" },

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif">
+  <title>Illustration: bilingual captions at the bottom of a full-screen slide</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2a44"/>
+      <stop offset="1" stop-color="#0f1626"/>
+    </linearGradient>
+  </defs>
+  <!-- the slide (stands in for a full-screen presentation) -->
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1080" cy="150" r="70" fill="#ffc940" opacity=".85"/>
+  <text x="110" y="200" fill="#e6edf6" font-size="64" font-weight="700">Welcome</text>
+  <text x="110" y="262" fill="#93a1b5" font-size="30">Today’s talk · Main hall</text>
+  <rect x="110" y="320" width="520" height="14" rx="7" fill="#2a3a52"/>
+  <rect x="110" y="352" width="430" height="14" rx="7" fill="#2a3a52"/>
+  <rect x="110" y="384" width="480" height="14" rx="7" fill="#2a3a52"/>
+
+  <!-- caption box, YouTube style: default style: #080808 at 75%, white text, translation below English -->
+  <rect x="250" y="538" width="780" height="128" rx="6" fill="#080808" fill-opacity=".75"/>
+  <text x="640" y="590" text-anchor="middle" fill="#ffffff" font-size="36">and that is why we keep coming back together</text>
+  <text x="640" y="643" text-anchor="middle" fill="#ffffff" font-size="34">这就是我们一次又一次相聚的原因</text>
+
+  <text x="1262" y="704" text-anchor="end" fill="#93a1b5" font-size="16" opacity=".8">Illustration</text>
+</svg>

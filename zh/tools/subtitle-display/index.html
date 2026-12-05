@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>字幕显示器 Subtitle Display — OzAtlas</title>
+  <meta name="description" content="把 Sunflower 会场的英文识别和翻译实时显示成 YouTube 风格的桌面字幕，显示在所有窗口之上。Windows 免费工具。">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OzAtlas">
+  <meta property="og:title" content="字幕显示器 Subtitle Display — OzAtlas">
+  <meta property="og:description" content="把 Sunflower 会场的英文识别和翻译实时显示成 YouTube 风格的桌面字幕，显示在所有窗口之上。Windows 免费工具。">
+  <meta property="og:url" content="https://ozatlas.github.io/zh/tools/subtitle-display/">
+  <link rel="canonical" href="https://ozatlas.github.io/zh/tools/subtitle-display/">
+  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/subtitle-display/">
+  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/subtitle-display/">
+  <link rel="icon" href="../../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/style.css?v=202612052300">
+</head>
+<body data-root="../../../" data-section="tools">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../../zh/index.html"><img src="../../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+      <button class="nav-toggle" aria-expanded="false">菜单</button>
+      <nav class="nav">
+        <a href="../../../zh/index.html" data-section="home">首页</a>
+        <a href="../../../zh/analysis/index.html" data-section="analysis">分析</a>
+        <a href="../../../zh/tools/index.html" data-section="tools">工具</a>
+        <a href="../../../zh/about/index.html" data-section="about">关于</a>
+      </nav>
+      <a class="lang-switch" href="../../../tools/subtitle-display/index.html" lang="en" hreflang="en">English</a>
+    </div>
+  </header>
+
+  <main class="article">
+    <div class="breadcrumb"><a href="../../../zh/tools/index.html">工具</a> / 字幕显示器</div>
+    <div class="tool-head">
+      <img class="tool-icon img" src="../../../tools/subtitle-display/icon.png" alt="字幕显示器图标" width="64" height="64">
+      <div>
+        <h1>字幕显示器 Subtitle Display</h1>
+        <p class="dek">把 Sunflower 会场的英文识别和翻译，实时显示成 YouTube 风格的桌面字幕——显示在所有窗口之上，包括全屏 PowerPoint。</p>
+        <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">双语字幕</span><span class="tag amber">需要联网</span></div>
+      </div>
+    </div>
+
+    <div class="download-box" data-render="tool-meta" data-id="subtitle-display">
+      <div class="dl-buttons">
+        <a class="btn btn-primary" data-field="download" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe">下载 64 位 ↓</a>
+        <span class="sub">推荐 · 48.8 MB</span>
+        <a class="btn btn-ghost" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0-x86.exe">下载 32 位 ↓</a>
+        <span class="sub">44.2 MB</span>
+      </div>
+      <dl>
+        <dt>版本</dt><dd data-field="version"></dd>
+        <dt>发布日期</dt><dd data-field="date"></dd>
+        <dt>系统要求</dt><dd>Windows 10（1809 及以上）、11 或 Server 2019+ · Chrome 或 Edge</dd>
+        <dt>使用条件</dt><dd>正在进行的 Sunflower 会场 · 能访问 app.sunflowerai.io</dd>
+        <dt>运行库</dt><dd>已包含 .NET · 缺少 Microsoft WebView2 时安装程序自动安装</dd>
+        <dt>界面语言</dt><dd>中文 / English</dd>
+      </dl>
+    </div>
+
+    <div class="note"><b>独立工具。</b>字幕显示器不是 Sunflower 官方产品，与 Sunflower 没有隶属或合作关系。它只<i>读取</i>你本来就能打开的会场字幕，不修改网页或浏览器。语音识别和翻译由 Sunflower 完成。</div>
+
+    <div class="note"><b>安装前请注意。</b>安装程序需要管理员权限。安装包没有数字签名，Windows 可能提示“Windows 已保护你的电脑”——请先核对下面的 SHA-256 校验码，一致后再点 <i>更多信息 → 仍要运行</i>。64 位和 32 位版本各自独立安装，同一台电脑装一个即可。</div>
+
+    <table class="data">
+      <thead><tr><th>文件</th><th>SHA-256</th></tr></thead>
+      <tbody>
+        <tr><td>SubtitleDisplay-Setup-1.2.0.exe</td><td class="hash">C1BA2BCCE07F68F3F24B771CB2B98FB4788C1089C1E94ED6F5BC74EC3B48465F</td></tr>
+        <tr><td>SubtitleDisplay-Setup-1.2.0-x86.exe</td><td class="hash">BE51DD9DDD0F51FF8B6B0B0A1E45A70FF4CBE0DD2D1B78C6832D17BA1F87E0A8</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:14px">在 PowerShell 中核对：<code>Get-FileHash .\SubtitleDisplay-Setup-1.2.0.exe</code></p>
+
+    <figure class="zoom">
+      <img src="../../../tools/subtitle-display/illustration-bilingual.svg" alt="示意图：幻灯片底部字幕框中显示一行英文和对应的中文翻译" loading="lazy">
+      <figcaption><b>示意图.</b> 全屏幻灯片底部的双语字幕（英文在上、翻译在下），默认样式。字体、字号、颜色、背景和上下顺序都可以调整。</figcaption>
+    </figure>
+
+    <h2><span class="num">01</span>功能</h2>
+    <ul>
+      <li><b>把 Sunflower 会场变成屏幕字幕。</b>Sunflower 识别英文讲话并翻译（例如中文、韩语、波斯语、西班牙语）；本程序把这些文字显示成字幕，放在你选择的屏幕上（例如投影仪）。</li>
+      <li><b>只显示英文、只显示翻译，或双语。</b>翻译语言从该房间设置的语言中选择，双语时可选哪种在上。</li>
+      <li><b>YouTube 式滚动字幕</b>：只显示新说的内容，最多 N 行（默认 2 行），停顿 2 秒后隐藏，宽度为屏幕的 80%。</li>
+      <li><b>显示在所有窗口之上</b>，包括全屏 PowerPoint。字幕框可以拖到任意位置，也可以拖到另一块屏幕。</li>
+      <li><b>浏览器可以最小化。</b>会场页面打开过一次后，即使 Chrome / Edge 最小化、切到其他标签或被幻灯片挡住，字幕也照常显示。</li>
+      <li><b>在右下角托盘运行</b>：关闭窗口不会停止字幕；可开机自动启动。</li>
+      <li>字幕样式：字体、字号、翻译字号比例、粗体、颜色、不透明度、背景、字符边缘（参考 YouTube）。界面可切换中文 / English。</li>
+    </ul>
+
+    <h2><span class="num">02</span>工作原理（分析流程）</h2>
+    <p>程序本身不处理声音——Sunflower 已经把讲话变成了文字。本程序的关键在于<b>又快又稳地拿到这些文字</b>，再<b>把它排成字幕</b>。</p>
+    <div class="flow">
+      <pre class="mermaid">
+flowchart TB
+  S["Sunflower 会场&lt;br/&gt;讲话 → 英文文字 → 翻译"] --> P
+  B["Chrome / Edge 中打开的讲员页面&lt;br/&gt;/speaker/房间号"] -- "只读取地址&lt;br/&gt;(UI Automation)" --> R["房间号&lt;br/&gt;保存供下次使用"]
+  R --> P{"实时字幕页面&lt;br/&gt;能否连接？"}
+  P -- "能（默认）" --> F["隐藏的 WebView2&lt;br/&gt;/caption/房间号/en-US&lt;br/&gt;/caption/房间号/翻译语言"]
+  F -- "MutationObserver：&lt;br/&gt;每个新词立即推送" --> C
+  P -- "不能" --> U["备用：读取浏览器页面&lt;br/&gt;UI Automation，每 0.12 秒&lt;br/&gt;浏览器需保持可见"]
+  U --> C["字幕流&lt;br/&gt;只显示新内容 · 换行 · 最多 N 行 · 停留 2 秒"]
+  C --> O["透明字幕窗口&lt;br/&gt;始终置顶 · 鼠标穿透"]
+      </pre>
+    </div>
+    <ol class="steps">
+      <li><b>找到房间。</b>Chrome 或 Edge 中打开 Sunflower 讲员页面（<code>app.sunflowerai.io/speaker/…</code>）时，程序通过 Windows UI Automation 从地址栏读出房间号并记住——只读，不装扩展、不注入脚本。也可以手动填写。</li>
+      <li><b>订阅实时字幕。</b>Sunflower 提供供网站嵌入的字幕页面（<code>/caption/房间号/语言</code>）。程序在自己的两个隐藏 WebView2 窗口里分别打开英文和所选翻译语言的页面，相当于一个普通的字幕观看者。可选的翻译语言来自该页面加载的房间设置。</li>
+      <li><b>推送而不是轮询。</b>每个隐藏页面里的 <code>MutationObserver</code> 在文字变化的瞬间就通知程序，包括“正在识别中”的文字。某个通道长时间无响应或断开时，看门狗会自动重连。</li>
+      <li><b>备用方式。</b>连不上字幕页面时，改为读取浏览器页面上的 <i>Transcript</i> 和 <i>Translation</i> 区域，每 0.12 秒一次、一次取回整段。这种方式要求该标签页保持可见。</li>
+      <li><b>生成字幕。</b>把不断增长的文字变成滚动字幕：连接前页面上已有的文字不重播；中文按字、英文按词换行，标点不放在行首；一次来了多行时逐行上滚；显示落后太多时直接跳到最新，跟上讲话人。</li>
+      <li><b>显示。</b>在所选屏幕上用透明、鼠标可穿透的窗口按所选样式绘制字幕。任何程序切到前台时（例如开始放映幻灯片）立即重新置顶，另外每秒检查一次。</li>
+    </ol>
+
+    <h2><span class="num">03</span>测试带来的改进（v1.2.0）</h2>
+    <p>早期版本直接从浏览器窗口读取文字。实际使用中发现了四个问题，每个问题都先调查原因再修改。</p>
+    <table class="data">
+      <thead><tr><th>问题</th><th>调查结果</th><th>解决办法</th></tr></thead>
+      <tbody>
+        <tr><td>浏览器最小化或切换标签后字幕停止</td><td>实测：标签页隐藏后，Chrome 和 Edge 不再更新 Windows 读屏接口能读到的页面文字——任何读屏方式都绕不过去</td><td>在程序自己的隐藏 WebView2 中读取 Sunflower 官方实时字幕页面，与浏览器状态无关</td></tr>
+        <tr><td>字幕明显落后于讲话</td><td>轮询浏览器要逐个读取文字节点，讲稿越长越慢</td><td>改为推送方式（新词立即到达）；备用方式改为每 0.12 秒一次性取回整段</td></tr>
+        <tr><td>关闭窗口后字幕消失</td><td>原来关闭设置窗口就等于退出程序</td><td>关闭或最小化只收到右下角托盘；托盘菜单中“退出”才关闭程序；可选开机自动启动</td></tr>
+        <tr><td>PowerPoint 放映时看不到字幕</td><td>用真实全屏放映测试：字幕窗口本来就在放映之上，但其他程序可能抢到最上层</td><td>前台窗口一切换就重新置顶，另外每秒检查一次</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:14px">开发中已验证：64 位和 32 位版本都能连接真实的 Sunflower 房间并读到语言列表；在模拟字幕页面上逐词显示、翻译跟随；两行滚动、2 秒隐藏、双语顺序、副屏显示；字幕显示在全屏 PowerPoint 放映之上。</p>
+
+    <h2><span class="num">04</span>使用方法</h2>
+    <ol class="steps">
+      <li><b>安装</b>并选择安装语言，可勾选“开机时自动启动”。如果电脑缺少 Microsoft WebView2 运行库（Windows 11 自带，Windows 10 绝大多数已有），安装程序会自动下载安装。</li>
+      <li>像平时一样，用 Chrome 或 Edge <b>打开 Sunflower 讲员页面</b>（<code>app.sunflowerai.io/speaker/…</code>）。</li>
+      <li><b>打开“字幕显示器”</b>：程序自动取得房间号并连接，状态显示“已连接 Sunflower 实时字幕”。之后浏览器可以最小化。</li>
+      <li><b>选择显示内容</b>：翻译语言；只显示英文 / 只显示翻译 / 双语；双语的上下顺序。</li>
+      <li><b>摆放字幕</b>：选择屏幕（“识别屏幕”会在每块屏幕上显示编号），点“调整位置”拖动字幕框。再设置行数、停留时间、宽度和字幕样式。</li>
+      <li><b>关闭窗口</b>后字幕继续显示，图标在任务栏右下角（可能收在“^”里）。右键图标 →“退出”才关闭程序。</li>
+    </ol>
+    <p><b>显示未连接？</b>检查能否访问 app.sunflowerai.io。连不上时程序会改为读取浏览器页面，这时 Sunflower 标签页必须在前台、浏览器不能最小化。新电脑上请先打开一次讲员页面（或手动填写房间号），让程序记住房间。</p>
+    <p><b>已知限制：</b>程序依赖 Sunflower 网页的结构，Sunflower 改版后可能需要更新本工具。</p>
+
+    <section class="related" data-optional>
+      <h2><span class="num">05</span>使用这个工具的分析</h2>
+      <div data-render="tool-analyses" data-id="subtitle-display"></div>
+    </section>
+
+    <section class="related">
+      <h2><span class="num">06</span>更新日志</h2>
+      <ul class="changelog">
+        <li><span class="v">v1.2.0</span> · 2026 年 12 月 4 日——读取 Sunflower 实时字幕页面，浏览器可以最小化；字幕更新更快；在托盘运行，可开机启动；始终显示在全屏放映之上。</li>
+        <li><span class="v">v1.1.0</span> · 2026 年 11 月——增加英文界面；单独的 32 位版本。</li>
+        <li><span class="v">v1.0.0</span> · 2026 年 11 月——第一版：读取打开的浏览器页面。</li>
+      </ul>
+
+      <h3>组件</h3>
+      <ul>
+        <li>C# · .NET 8 · WPF（运行库已包含在安装包中）。</li>
+        <li>Microsoft Edge WebView2 运行库，用于读取实时字幕页面。</li>
+        <li>安装程序由 Inno Setup 制作。</li>
+      </ul>
+      <h3>问题反馈</h3>
+      <p>发现问题？<a href="https://github.com/ozatlas/ozatlas.github.io/issues">在 GitHub 上提交 Issue</a>。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div><b style="color:#e6edf6">OzAtlas</b> · 用地理视角分析澳洲社会数据。<br>© <span data-year></span> OzAtlas</div>
+      <nav>
+        <a href="../../../zh/index.html" data-x="home">首页</a>
+        <a href="../../../zh/analysis/index.html" data-x="analysis">分析</a>
+        <a href="../../../zh/tools/index.html" data-x="tools">工具</a>
+        <a href="../../../zh/about/index.html" data-x="about">关于</a>
+        <a href="https://github.com/ozatlas">GitHub</a>
+        <a href="../../../zh/about/index.html#disclaimer">免责声明</a>
+        <a href="../../../zh/about/index.html#privacy">隐私说明</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../../assets/js/content.js?v=202612052300"></script>
+  <script src="../../../assets/js/render.js?v=202612052300"></script>
+  <script src="../../../assets/js/main.js?v=202612052300"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) mermaid.initialize({
+      startOnLoad: true, theme: 'base', flowchart: { htmlLabels: true },
+      themeVariables: {
+        background: '#0d1320', primaryColor: '#131b2c', primaryBorderColor: '#38d0ff', primaryTextColor: '#e6edf6',
+        secondaryColor: '#131b2c', tertiaryColor: '#0d1320', lineColor: '#93a1b5', textColor: '#e6edf6',
+        fontFamily: 'Segoe UI, Microsoft YaHei, Arial, sans-serif', fontSize: '14px'
+      }
+    });
+  </script>
+</body>
+</html>
