@@ -82,7 +82,7 @@
     var label = esc(L(OZ.themes[r.theme]) || r.theme);
     return link ? '<a class="tag plain" href="' + listUrl('#theme=' + r.theme) + '">' + label + '</a>' : '<span class="tag plain">' + label + '</span>';
   }
-  function authorsHtml(a) { return esc(a || '').replace('Fei Liu', '<b>Fei Liu</b>'); }
+  function authorsHtml(a) { return esc(a || '').replace('Philip', '<b>Philip</b>'); }
   function venueHtml(r) { return '<i>' + esc(r.venue || '') + '</i>' + (r.cite ? ' ' + esc(r.cite) : ''); }
   function linkButtons(r) {
     var b = [];

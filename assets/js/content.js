@@ -37,7 +37,7 @@ window.OZ = {
 
   /* ---------- Profile 个人信息 ---------- */
   profile: {
-    name:     { en: "Fei (Phil) Liu", zh: "Fei (Phil) Liu" },
+    name:     { en: "Philip", zh: "Philip" },
     orcid:    "https://orcid.org/0009-0008-1880-293X",
     github:   "https://github.com/lofophil",
     linkedin: "https://www.linkedin.com/in/fei-liu-766a013b2"
@@ -64,14 +64,14 @@ window.OZ = {
 
   /* ---------- Research outputs 研究成果 ----------
      type  = paper (journal article) | software (archived with a DOI) | code (GitHub repository)
-     theme = key in themes · first = true when Fei Liu is first author
+     theme = key in themes · first = true when Philip is first author
      featured = true → shown in the home page "Featured research" block  */
   research: [
     {
       id: "ldd2026-roads", type: "paper", theme: "erosion", date: "2026-08-06", first: true, featured: true,
       title: "Impact of Road Network Development on the Spatiotemporal Soil Erosion in the Three-River Source Region",
       titleZh: "道路网络发展对三江源区土壤侵蚀时空变化的影响",
-      authors: "Fei Liu, Longxi Cao, Lilei Wu, Yunqi Zeng",
+      authors: "Philip, Longxi Cao, Lilei Wu, Yunqi Zeng",
       venue: "Land Degradation & Development", cite: "37(15): 11207–11222",
       doi: "10.1002/ldr.70829",
       methods: ["RUSLE", "SOM", "PLS-SEM"],
@@ -82,7 +82,7 @@ window.OZ = {
       id: "sust2025-resilience", type: "paper", theme: "ecology", date: "2025-06-12", first: true, featured: true,
       title: "Ecological Resilience Assessment and Scenario Simulation Considering Habitat Suitability, Landscape Connectivity, and Landscape Diversity",
       titleZh: "考虑生境适宜性、景观连通性与景观多样性的生态韧性评估及情景模拟",
-      authors: "Fei Liu, Hong Huang, Fangsen Lei, Ning Liang, Longxi Cao",
+      authors: "Philip, Hong Huang, Fangsen Lei, Ning Liang, Longxi Cao",
       venue: "Sustainability", cite: "17(12): 5436",
       doi: "10.3390/su17125436",
       methods: ["Grid assessment", "FLUS"],
@@ -93,7 +93,7 @@ window.OZ = {
       id: "land2024-parcels", type: "paper", theme: "rsai", date: "2024-01-30", first: true,
       title: "Automatic Extraction for Land Parcels Based on Multi-Scale Segmentation",
       titleZh: "基于多尺度分割的地块自动提取",
-      authors: "Fei Liu, Huizhong Lu, Lilei Wu, Rui Li, Xinjun Wang, Longxi Cao",
+      authors: "Philip, Huizhong Lu, Lilei Wu, Rui Li, Xinjun Wang, Longxi Cao",
       venue: "Land", cite: "13(2): 158",
       doi: "10.3390/land13020158",
       methods: ["Multi-scale segmentation", "Hydrological analysis"],
@@ -104,7 +104,7 @@ window.OZ = {
       id: "land2024-sediment", type: "paper", theme: "erosion", date: "2024-08-19",
       title: "Spatiotemporal Variations in Fingerprinting Sediment Sources in a Watershed Disturbed by Construction",
       titleZh: "工程建设扰动流域泥沙来源指纹识别的时空变化",
-      authors: "Baicheng Zhu, Longxi Cao, Sen Yang, Heping Pan, Fei Liu, Yaping Kong",
+      authors: "Baicheng Zhu, Longxi Cao, Sen Yang, Heping Pan, Philip, Yaping Kong",
       venue: "Land", cite: "13(8): 1314",
       doi: "10.3390/land13081314",
       methods: ["Sediment fingerprinting"],
@@ -115,7 +115,7 @@ window.OZ = {
       id: "land2023-habitat", type: "paper", theme: "ecology", date: "2023-01-06",
       title: "Assessment of Topographic Effect on Habitat Quality in Mountainous Area Using InVEST Model",
       titleZh: "基于 InVEST 模型的山区地形对生境质量影响评估",
-      authors: "Qing Xiang, Aike Kan, Xiaoxiang Yu, Fei Liu, Hong Huang, Wei Li, Rong Gao",
+      authors: "Qing Xiang, Aike Kan, Xiaoxiang Yu, Philip, Hong Huang, Wei Li, Rong Gao",
       venue: "Land", cite: "12(1): 186",
       doi: "10.3390/land12010186",
       methods: ["InVEST", "Mann–Kendall"],
@@ -126,7 +126,7 @@ window.OZ = {
       id: "lpj-guess-gpp-bias", type: "software", theme: "ecosystem", date: "2026-08-24", first: true, featured: true,
       title: "Diagnosing GPP Prediction Bias in LPJ-GUESS (C–N) over Queensland, Australia: analysis pipeline",
       titleZh: "诊断 LPJ-GUESS（碳氮版）在昆士兰的 GPP 预测偏差：分析流程",
-      authors: "Fei Liu",
+      authors: "Philip",
       venue: "Zenodo", cite: "v1.1.0",
       doi: "10.5281/zenodo.21509525",
       code: "https://github.com/lofophil/lpj-guess-gpp-bias",
@@ -138,7 +138,7 @@ window.OZ = {
       id: "nsw-cfactor-ai", type: "code", theme: "erosion", date: "2026-05-21", first: true, featured: true,
       title: "NSW C-Factor AI: deep-learning downscaling of the RUSLE C-factor to 10 m with Sentinel-2",
       titleZh: "NSW C 因子 AI：用 Sentinel-2 和深度学习把 RUSLE C 因子降尺度到 10 米",
-      authors: "Fei Liu",
+      authors: "Philip",
       venue: "GitHub",
       code: "https://github.com/lofophil/C-NSW-factor-AI",
       methods: ["U-Net", "Sentinel-2", "RUSLE"],
@@ -149,7 +149,7 @@ window.OZ = {
       id: "geo-foundation-experiments", type: "code", theme: "rsai", date: "2025-12-01", first: true,
       title: "Earth-observation foundation models: Prithvi, Clay and SAM2 on Sydney imagery",
       titleZh: "地球观测基础模型实验：在悉尼影像上测试 Prithvi、Clay 和 SAM2",
-      authors: "Fei Liu",
+      authors: "Philip",
       venue: "GitHub",
       code: "https://github.com/lofophil/geo-foundation-experiments",
       methods: ["LoRA", "Few-shot", "Zero-shot"],
@@ -160,7 +160,7 @@ window.OZ = {
       id: "edu-interview-nlp", type: "software", theme: "education", date: "2026-07-23", first: true,
       title: "Chinese Education Interview Sentiment Analysis System: an NLP pipeline for curriculum reform research",
       titleZh: "中文教育访谈情感分析系统：面向课程改革研究的 NLP 流程",
-      authors: "Fei Liu",
+      authors: "Philip",
       venue: "Zenodo",
       doi: "10.5281/zenodo.21510064",
       code: "https://github.com/lofophil/edu-interview-nlp",
@@ -172,7 +172,7 @@ window.OZ = {
       id: "edu-report-summarizer", type: "software", theme: "education", date: "2026-07-22", first: true,
       title: "EduReport-Summarizer: structured abstract extraction from Chinese educational research reports via QLoRA",
       titleZh: "EduReport-Summarizer：用 QLoRA 微调模型提取中文教育科研报告的结构化摘要",
-      authors: "Fei Liu",
+      authors: "Philip",
       venue: "Zenodo",
       doi: "10.5281/zenodo.21510448",
       code: "https://github.com/lofophil/edu-report-summarizer",
@@ -184,7 +184,7 @@ window.OZ = {
       id: "teacher-research-analytics", type: "software", theme: "education", date: "2026-07-21", first: true,
       title: "Teacher Research Analytics Toolkit: bibliometric analysis of teacher research outputs in Chinese K-12 education",
       titleZh: "教师科研分析工具包：中国基础教育教师科研成果的文献计量分析",
-      authors: "Fei Liu",
+      authors: "Philip",
       venue: "Zenodo",
       doi: "10.5281/zenodo.21510361",
       code: "https://github.com/lofophil/teacher-research-analytics",
