@@ -217,7 +217,9 @@ window.OZ = {
       topics: ["community"],
       version: "1.2.0",
       date: "2026-12-04",
-      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe"
+      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe",
+      highlights: { en: ["English, translation or both — YouTube-style captions", "Keeps working with the browser minimised", "Stays above full-screen PowerPoint; runs from the tray"],
+                    zh: ["英文、翻译或双语——YouTube 式字幕", "浏览器最小化后照常显示", "显示在全屏 PowerPoint 之上，在托盘后台运行"] }
     },
     {
       id: "live-subtitle",
@@ -229,7 +231,9 @@ window.OZ = {
       topics: ["community"],
       version: "1.0.0",
       date: "2026-12-04",
-      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/live-subtitle-v1.0.0/LiveSubtitle-Setup-1.0.0.exe"
+      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/live-subtitle-v1.0.0/LiveSubtitle-Setup-1.0.0.exe",
+      highlights: { en: ["Fully offline — audio never leaves the PC", "Microphone and/or the computer's own sound", "Stays above full-screen PowerPoint; runs from the tray"],
+                    zh: ["完全离线——声音不离开电脑", "支持麦克风和/或电脑播放的声音", "显示在全屏 PowerPoint 之上，在托盘后台运行"] }
     }
   ]
 };

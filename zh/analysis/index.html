@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/analysis/">
   <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/analysis/">
   <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=202612052331">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=202612052336">
 </head>
 <body data-root="../../" data-section="analysis">
   <header class="site-header">
@@ -32,18 +32,40 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="page-head">
-      <div class="eyebrow">// RESEARCH</div>
-      <h1>研究</h1>
-      <p>期刊论文、存档的研究软件和开源代码，按研究方向分类。每一项都链接到论文或存档（DOI），有代码的同时链接代码库。</p>
-      <div class="profile-links" data-render="profile-links"></div>
+  <main>
+    <section class="hero hero-sub">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">// RESEARCH</div>
+          <h1>研究<span class="grad-text">与论文。</span></h1>
+          <p class="lead">期刊论文、存档的研究软件和开源代码，按研究方向分类。每一项都链接到论文或存档（DOI），有代码的同时链接代码库。</p>
+          <div class="profile-links" data-render="profile-links"></div>
+        </div>
+        <aside class="hero-panel">
+          <div class="eyebrow">// 一览</div>
+          <div class="stats" data-render="stats">
+            <div><b data-stat="papers">0</b>期刊论文</div>
+            <div><b data-stat="software">0</b>研究软件</div>
+            <div><b data-stat="repos">0</b>附开源代码</div>
+            <div><b data-stat="themes">0</b>研究方向</div>
+          </div>
+          <div class="panel-row"><span class="label">期刊</span><span>Land Degradation &amp; Development · Sustainability · Land</span></div>
+          <div class="panel-row"><span class="label">存档</span><span>Zenodo（DOI）· GitHub</span></div>
+        </aside>
+      </div>
     </section>
-    <div data-render="research"></div>
 
-    <section class="section" data-optional style="padding-top:12px">
-      <div class="section-head"><h2><span class="kicker">// ANALYSIS</span>分析文章</h2></div>
-      <div data-render="latest" data-limit="12"></div>
+    <section class="section" style="padding-top:8px">
+      <div class="container">
+        <div data-render="research"></div>
+      </div>
+    </section>
+
+    <section class="section" data-optional style="padding-top:0">
+      <div class="container">
+        <div class="section-head"><h2><span class="kicker">// ANALYSIS</span>分析文章</h2></div>
+        <div data-render="latest" data-limit="12"></div>
+      </div>
     </section>
   </main>
 
@@ -62,8 +84,8 @@
     </div>
   </footer>
 
-  <script src="../../assets/js/content.js?v=202612052331"></script>
-  <script src="../../assets/js/render.js?v=202612052331"></script>
-  <script src="../../assets/js/main.js?v=202612052331"></script>
+  <script src="../../assets/js/content.js?v=202612052336"></script>
+  <script src="../../assets/js/render.js?v=202612052336"></script>
+  <script src="../../assets/js/main.js?v=202612052336"></script>
 </body>
 </html>

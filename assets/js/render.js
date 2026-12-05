@@ -68,6 +68,20 @@
       '<div class="tags">' + (t.platforms || []).map(function (p) { return '<span class="tag violet">' + esc(L(OZ.platforms[p]) || p) + '</span>'; }).join('') + '</div>' +
       '<div class="meta"><span>' + UI.version + esc(t.version || '') + '</span><span>' + fmtDate(t.date) + '</span></div></a>';
   }
+  function toolCardFull(t) {
+    var icon = t.iconImg
+      ? '<img class="tool-icon img" src="' + root + 'tools/' + t.id + '/' + t.iconImg + '" alt="">'
+      : '<div class="tool-icon">' + esc(t.icon || t.id.slice(0, 2).toUpperCase()) + '</div>';
+    var hl = t.highlights ? (t.highlights[lang] || t.highlights.en || []) : [];
+    return '<div class="card tool-card-full reveal">' +
+      '<div class="tool-card-head">' + icon + '<div><h3><a href="' + toolUrl(t.id) + '">' + esc(L(t.name)) + '</a></h3>' +
+        '<div class="tags">' + (t.platforms || []).map(function (p) { return '<span class="tag violet">' + esc(L(OZ.platforms[p]) || p) + '</span>'; }).join('') + '</div></div></div>' +
+      '<p>' + esc(L(t.summary)) + '</p>' +
+      (hl.length ? '<ul class="highlights">' + hl.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') +
+      '<div class="tool-card-foot"><span class="meta">' + UI.version + esc(t.version || '') + ' · ' + fmtDate(t.date) + '</span>' +
+        '<span class="actions" style="margin:0"><a class="btn btn-ghost btn-sm" href="' + toolUrl(t.id) + '">' + UI.details + ' →</a>' +
+        (t.download ? '<a class="btn btn-primary btn-sm" href="' + t.download + '">' + UI.download + ' ↓</a>' : '') + '</span></div></div>';
+  }
   function grid(html) { return html ? '<div class="grid">' + html + '</div>' : '<div class="empty">' + UI.noResults + '</div>'; }
   function hideOptional(el) { var box = el.closest('[data-optional]'); if (box) box.style.display = 'none'; }
 
@@ -213,7 +227,9 @@
                 firstAuthor: OZ.research.filter(function (r) { return r.type === 'paper' && r.first; }).length,
                 software: OZ.research.filter(function (r) { return r.type === 'software'; }).length,
                 repos: OZ.research.filter(function (r) { return r.code; }).length,
-                themes: Object.keys(OZ.themes).length };
+                themes: Object.keys(OZ.themes).length,
+                code: OZ.research.filter(function (r) { return r.type === 'code'; }).length,
+                platforms: (function () { var u = {}; OZ.tools.forEach(function (t) { (t.platforms || []).forEach(function (p) { u[p] = 1; }); }); return Object.keys(u).length; })() };
       el.querySelectorAll('[data-stat]').forEach(function (s) { s.textContent = v[s.getAttribute('data-stat')]; });
     },
     topics: function (el) {
@@ -261,7 +277,7 @@
       function draw() {
         var list = OZ.tools.filter(function (t) { return !fp.value || (t.platforms || []).indexOf(fp.value) > -1; }).sort(byDate);
         el.querySelector('.count').textContent = UI.results(list.length);
-        el.querySelector('.list').innerHTML = grid(list.map(toolCard).join(''));
+        el.querySelector('.list').innerHTML = grid(list.map(toolCardFull).join(''));
         if (window.ozReveal) window.ozReveal();
       }
       fp.addEventListener('change', draw); draw();
