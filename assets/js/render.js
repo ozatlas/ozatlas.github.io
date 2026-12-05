@@ -119,7 +119,7 @@
     'research-featured': function (el) {
       var list = OZ.research.filter(function (r) { return r.featured; }).sort(byResearch).slice(0, +(el.getAttribute('data-limit') || 4));
       if (!list.length) return hideOptional(el);
-      el.innerHTML = grid(list.map(function (r, i) { return researchCard(r, i === 0); }).join(''));
+      el.innerHTML = '<div class="grid grid-4">' + list.map(function (r, i) { return researchCard(r, i === 0); }).join('') + '</div>';
     },
     /* Home: research theme chips with counts */
     'research-themes': function (el) {
