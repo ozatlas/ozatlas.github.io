@@ -82,7 +82,7 @@
     var label = esc(L(OZ.themes[r.theme]) || r.theme);
     return link ? '<a class="tag plain" href="' + listUrl('#theme=' + r.theme) + '">' + label + '</a>' : '<span class="tag plain">' + label + '</span>';
   }
-  function authorsHtml(a) { return esc(a || '').replace('Philip', '<b>Philip</b>'); }
+  function authorsHtml(a) { return esc(a || '').replace('Fei Liu', '<b>Fei Liu</b>'); }
   function venueHtml(r) { return '<i>' + esc(r.venue || '') + '</i>' + (r.cite ? ' ' + esc(r.cite) : ''); }
   function linkButtons(r) {
     var b = [];
@@ -181,8 +181,9 @@
     'profile-links': function (el) {
       var p = OZ.profile, out = [];
       if (p.orcid) out.push('<a class="btn btn-ghost btn-sm" href="' + p.orcid + '">ORCID ↗</a>');
-      if (p.github) out.push('<a class="btn btn-ghost btn-sm" href="' + p.github + '">GitHub ↗</a>');
+      if (p.datacite) out.push('<a class="btn btn-ghost btn-sm" href="' + p.datacite + '">DataCite ↗</a>');
       if (p.linkedin) out.push('<a class="btn btn-ghost btn-sm" href="' + p.linkedin + '">LinkedIn ↗</a>');
+      if (p.github) out.push('<a class="btn btn-ghost btn-sm" href="' + p.github + '">GitHub ↗</a>');
       el.innerHTML = out.join('');
     },
     featured: function (el) {
