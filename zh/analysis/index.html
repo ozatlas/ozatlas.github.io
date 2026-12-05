@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>分析 — OzAtlas</title>
-  <meta name="description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <title>研究 — OzAtlas</title>
+  <meta name="description" content="Fei (Phil) Liu 的遥感研究：土壤侵蚀、生态评估与空间建模，附开源代码和实用工具。">
   <meta name="theme-color" content="#070b14">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OzAtlas">
-  <meta property="og:title" content="分析 — OzAtlas">
-  <meta property="og:description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <meta property="og:title" content="研究 — OzAtlas">
+  <meta property="og:description" content="Fei (Phil) Liu 的遥感研究：土壤侵蚀、生态评估与空间建模，附开源代码和实用工具。">
   <meta property="og:url" content="https://ozatlas.github.io/zh/analysis/">
   <link rel="canonical" href="https://ozatlas.github.io/zh/analysis/">
   <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/analysis/">
   <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/analysis/">
   <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=202612052300">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=202612052313">
 </head>
 <body data-root="../../" data-section="analysis">
   <header class="site-header">
@@ -24,7 +24,7 @@
       <button class="nav-toggle" aria-expanded="false">菜单</button>
       <nav class="nav">
         <a href="../../zh/index.html" data-section="home">首页</a>
-        <a href="../../zh/analysis/index.html" data-section="analysis">分析</a>
+        <a href="../../zh/analysis/index.html" data-section="analysis">研究</a>
         <a href="../../zh/tools/index.html" data-section="tools">工具</a>
         <a href="../../zh/about/index.html" data-section="about">关于</a>
       </nav>
@@ -34,19 +34,25 @@
 
   <main class="container">
     <section class="page-head">
-      <div class="eyebrow">// ANALYSIS</div>
-      <h1>分析</h1>
-      <p>每个问题是怎样分析的、数据说明了什么、得出了哪些地图和图表。可按主题或地区筛选。</p>
+      <div class="eyebrow">// RESEARCH</div>
+      <h1>研究</h1>
+      <p>期刊论文、存档的研究软件和开源代码，按研究方向分类。每一项都链接到论文或存档（DOI），有代码的同时链接代码库。</p>
+      <div class="profile-links" data-render="profile-links"></div>
     </section>
-    <div data-render="analysis-list"></div>
+    <div data-render="research"></div>
+
+    <section class="section" data-optional style="padding-top:12px">
+      <div class="section-head"><h2><span class="kicker">// ANALYSIS</span>分析文章</h2></div>
+      <div data-render="latest" data-limit="12"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div><b style="color:#e6edf6">OzAtlas</b> · 用地理视角分析澳洲社会数据。<br>© <span data-year></span> OzAtlas</div>
+      <div><b style="color:#e6edf6">OzAtlas</b> · 遥感、空间建模与实用工具。<br>© <span data-year></span> OzAtlas</div>
       <nav>
         <a href="../../zh/index.html" data-x="home">首页</a>
-        <a href="../../zh/analysis/index.html" data-x="analysis">分析</a>
+        <a href="../../zh/analysis/index.html" data-x="analysis">研究</a>
         <a href="../../zh/tools/index.html" data-x="tools">工具</a>
         <a href="../../zh/about/index.html" data-x="about">关于</a>
         <a href="https://github.com/ozatlas">GitHub</a>
@@ -56,8 +62,8 @@
     </div>
   </footer>
 
-  <script src="../../assets/js/content.js?v=202612052300"></script>
-  <script src="../../assets/js/render.js?v=202612052300"></script>
-  <script src="../../assets/js/main.js?v=202612052300"></script>
+  <script src="../../assets/js/content.js?v=202612052313"></script>
+  <script src="../../assets/js/render.js?v=202612052313"></script>
+  <script src="../../assets/js/main.js?v=202612052313"></script>
 </body>
 </html>

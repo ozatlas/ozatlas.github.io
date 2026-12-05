@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>关于 — OzAtlas</title>
-  <meta name="description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <title>关于我 — Fei (Phil) Liu — OzAtlas</title>
+  <meta name="description" content="Fei (Phil) Liu 的遥感研究：土壤侵蚀、生态评估与空间建模，附开源代码和实用工具。">
   <meta name="theme-color" content="#070b14">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OzAtlas">
-  <meta property="og:title" content="关于 — OzAtlas">
-  <meta property="og:description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <meta property="og:title" content="关于我 — Fei (Phil) Liu — OzAtlas">
+  <meta property="og:description" content="Fei (Phil) Liu 的遥感研究：土壤侵蚀、生态评估与空间建模，附开源代码和实用工具。">
   <meta property="og:url" content="https://ozatlas.github.io/zh/about/">
   <link rel="canonical" href="https://ozatlas.github.io/zh/about/">
   <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/about/">
   <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/about/">
   <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=202612052300">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=202612052313">
 </head>
 <body data-root="../../" data-section="about">
   <header class="site-header">
@@ -24,7 +24,7 @@
       <button class="nav-toggle" aria-expanded="false">菜单</button>
       <nav class="nav">
         <a href="../../zh/index.html" data-section="home">首页</a>
-        <a href="../../zh/analysis/index.html" data-section="analysis">分析</a>
+        <a href="../../zh/analysis/index.html" data-section="analysis">研究</a>
         <a href="../../zh/tools/index.html" data-section="tools">工具</a>
         <a href="../../zh/about/index.html" data-section="about">关于</a>
       </nav>
@@ -34,48 +34,60 @@
 
   <main class="article">
     <div class="eyebrow">// ABOUT</div>
-    <h1>关于 OzAtlas</h1>
-    <p class="dek">用地理视角分析澳洲社会数据，并提供实用的生活小工具。</p>
+    <h1>关于我</h1>
+    <p class="dek">Fei (Phil) Liu · 遥感研究者 · 土壤侵蚀、生态评估与空间建模 · 澳大利亚悉尼</p>
+    <div class="profile-links" data-render="profile-links"></div>
 
-    <h2><span class="num">01</span>这是什么</h2>
-    <p>OzAtlas 用地理视角观察澳洲社会数据——比较不同社区、地区和城市，看看日常生活如何因地而异。每篇分析都会说明研究问题、数据和方法，并展示得出的地图和图表。</p>
+    <h2><span class="num">01</span>个人简介</h2>
+    <div class="bio">
+      <p>我是 Fei (Phil) Liu，现居澳大利亚悉尼的遥感研究者，研究方向是生态与环境评估、土壤侵蚀和空间建模。</p>
+      <p>我的研究把卫星影像、高光谱影像和野外测量结合起来，对植被覆盖、土地状况和土地退化进行建模。近期的工作关注青藏高原上道路网络和土地利用变化如何驱动土壤侵蚀和土壤质量退化——我曾作为第二次青藏高原综合科学考察研究的一员在当地开展野外调查。我也研究生态韧性、生境适宜性和景观连通性。</p>
+      <p>在澳大利亚，我把同样的方法用到新的地区：用深度学习把新南威尔士州的 RUSLE 覆盖与管理因子降尺度到 10 米，并诊断植被模型为什么会错估昆士兰的生产力。</p>
+      <p>在地理学研究之外，我在四川从事了十五年教育科研管理工作，并由此开发了一套开源工具，用大语言模型和文献计量方法分析教育研究。</p>
+      <p>我用 Python 和 R 进行分析（包括用于影像分割的深度学习模型），代码全部公开。</p>
+    </div>
 
-    <h2><span class="num">02</span>关于作者</h2>
-    <p>在这里写一段简短的自我介绍：你的背景、兴趣，以及为什么创建这个网站。</p>
-
-    <h2><span class="num">03</span>研究原则</h2>
-    <ul>
-      <li>只使用开放数据，每个来源都附链接。</li>
-      <li>逐步展示方法，每篇分析都配流程图。</li>
-      <li>如实说明局限。</li>
+    <h2><span class="num">02</span>教育经历</h2>
+    <ul class="timeline">
+      <li><span class="when">2021 – 2025</span><b>工学博士，资源与环境遥感</b><br><span class="where">成都理工大学 地理与规划学院</span></li>
+      <li><span class="when">2017 – 2020</span><b>硕士，人文地理学</b><br><span class="where">成都理工大学 旅游与城乡规划学院</span></li>
     </ul>
 
-    <h2><span class="num">04</span>常用数据来源</h2>
-    <ul>
-      <li><a href="https://www.abs.gov.au/">澳大利亚统计局（ABS）</a>——人口普查和官方统计</li>
-      <li><a href="https://data.gov.au/">data.gov.au</a>——澳洲政府开放数据</li>
-      <li>各州和领地的开放数据平台</li>
+    <h2><span class="num">03</span>工作经历</h2>
+    <ul class="timeline">
+      <li><span class="when">2024 – 2025</span><b>教研员</b>，科研管理部门<br><span class="where">四川省教育科学研究院，成都</span></li>
+      <li><span class="when">2010 – 2025</span><b>主任</b>，科研管理部门<br><span class="where">Jingyang District Institute of Educational Sciences（四川德阳旌阳区）</span></li>
+      <li><span class="when">野外工作</span><b>第二次青藏高原综合科学考察研究</b><br><span class="where">青藏高原土壤侵蚀与土壤质量野外调查</span></li>
     </ul>
 
-    <h2><span class="num">05</span>联系方式</h2>
-    <p>GitHub：<a href="https://github.com/ozatlas">github.com/ozatlas</a>。如需公开邮箱，可在这里添加。</p>
+    <h2><span class="num">04</span>研究兴趣</h2>
+    <div class="tags"><span class="tag">遥感</span><span class="tag">土地退化</span><span class="tag">土壤侵蚀</span><span class="tag">空间建模</span><span class="tag">植被动态</span><span class="tag">生态韧性</span><span class="tag">深度学习</span></div>
+    <p style="margin-top:14px">按方向分类的论文、软件和代码：<a href="../analysis/index.html">研究</a>。</p>
 
-    <h2 id="disclaimer"><span class="num">06</span>免责声明</h2>
-    <p>本站内容仅供一般参考。分析结果取决于公开数据的质量，可能存在错误；引用任何数字前，请核对原始来源。工具按现状提供，不作任何保证。</p>
+    <h2><span class="num">05</span>学术服务</h2>
+    <ul>
+      <li>《Ecological Indicators》（Elsevier）审稿人。</li>
+    </ul>
 
-    <h2 id="privacy"><span class="num">07</span>隐私说明</h2>
-    <p>本站不使用 Cookie、统计分析或表单，不收集个人信息。网站托管在 GitHub Pages，GitHub 可能记录 IP 地址等基本技术信息。流程图由从 jsDelivr CDN 加载的脚本绘制。</p>
+    <h2><span class="num">06</span>关于本站</h2>
+    <p>OzAtlas 是我的个人研究网站。<a href="../analysis/index.html">研究</a>栏目按方向列出我的论文、研究软件和代码；<a href="../tools/index.html">工具</a>栏目提供我开发的 Windows 小程序；之后的分析文章会一步步讲解具体研究，并附上方法流程图。</p>
 
-    <h2><span class="num">08</span>版权与许可</h2>
-    <p>© OzAtlas。请为文字、图表和代码选择许可协议，并在这里说明。</p>
+    <h2 id="disclaimer"><span class="num">07</span>免责声明</h2>
+    <p>本站内容仅供一般参考。论文摘要经过简化，引用任何数据前请阅读已发表的原文。工具按现状提供，不作任何保证。</p>
+
+    <h2 id="privacy"><span class="num">08</span>隐私说明</h2>
+    <p>本站不使用 Cookie、统计分析或表单，不收集个人信息。网站托管在 GitHub Pages，GitHub 可能记录 IP 地址等基本技术数据。流程图由从 jsDelivr CDN 加载的脚本绘制。</p>
+
+    <h2><span class="num">09</span>版权与许可</h2>
+    <p>© Fei (Phil) Liu。已发表论文遵循各期刊的许可；代码遵循各代码库中注明的许可。</p>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div><b style="color:#e6edf6">OzAtlas</b> · 用地理视角分析澳洲社会数据。<br>© <span data-year></span> OzAtlas</div>
+      <div><b style="color:#e6edf6">OzAtlas</b> · 遥感、空间建模与实用工具。<br>© <span data-year></span> OzAtlas</div>
       <nav>
         <a href="../../zh/index.html" data-x="home">首页</a>
-        <a href="../../zh/analysis/index.html" data-x="analysis">分析</a>
+        <a href="../../zh/analysis/index.html" data-x="analysis">研究</a>
         <a href="../../zh/tools/index.html" data-x="tools">工具</a>
         <a href="../../zh/about/index.html" data-x="about">关于</a>
         <a href="https://github.com/ozatlas">GitHub</a>
@@ -85,8 +97,8 @@
     </div>
   </footer>
 
-  <script src="../../assets/js/content.js?v=202612052300"></script>
-  <script src="../../assets/js/render.js?v=202612052300"></script>
-  <script src="../../assets/js/main.js?v=202612052300"></script>
+  <script src="../../assets/js/content.js?v=202612052313"></script>
+  <script src="../../assets/js/render.js?v=202612052313"></script>
+  <script src="../../assets/js/main.js?v=202612052313"></script>
 </body>
 </html>

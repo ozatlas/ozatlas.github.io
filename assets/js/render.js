@@ -6,6 +6,7 @@
    ========================================================= */
 (function () {
   var OZ = window.OZ || { analyses: [], tools: [], topics: {}, regions: {}, platforms: {} };
+  OZ.research = OZ.research || []; OZ.themes = OZ.themes || {}; OZ.profile = OZ.profile || {};
   var lang = (document.documentElement.lang || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
   var root = document.body.getAttribute('data-root') || '';
   var pre = lang === 'zh' ? 'zh/' : '';
@@ -13,10 +14,14 @@
   var UI = {
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
-          version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.' },
+          version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.',
+          theme: 'Theme', type: 'Type', firstAuthor: 'First author', paperBtn: 'Paper', codeBtn: 'Code', archiveBtn: 'Archive (DOI)',
+          types: { paper: 'Journal article', software: 'Research software', code: 'Code' } },
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
-          version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。' }
+          version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。',
+          theme: '方向', type: '类型', firstAuthor: '第一作者', paperBtn: '论文', codeBtn: '代码', archiveBtn: '存档（DOI）',
+          types: { paper: '期刊论文', software: '研究软件', code: '代码' } }
   }[lang];
 
   function L(o) { return o ? (o[lang] || o.en || '') : ''; }
@@ -66,7 +71,120 @@
   function grid(html) { return html ? '<div class="grid">' + html + '</div>' : '<div class="empty">' + UI.noResults + '</div>'; }
   function hideOptional(el) { var box = el.closest('[data-optional]'); if (box) box.style.display = 'none'; }
 
+
+  /* ---------- research outputs (papers, software, code) ---------- */
+  var TYPE_CLASS = { paper: '', software: 'violet', code: 'amber' };
+  function year(r) { return (r.date || '').slice(0, 4); }
+  function primaryLink(r) { return r.doi ? 'https://doi.org/' + r.doi : (r.code || '#'); }
+  function rTitle(r) { return lang === 'zh' && r.titleZh ? r.titleZh : r.title; }
+  function typeTag(r) { return '<span class="tag ' + TYPE_CLASS[r.type] + '">' + esc(UI.types[r.type] || r.type) + '</span>'; }
+  function themeTag(r, link) {
+    var label = esc(L(OZ.themes[r.theme]) || r.theme);
+    return link ? '<a class="tag plain" href="' + listUrl('#theme=' + r.theme) + '">' + label + '</a>' : '<span class="tag plain">' + label + '</span>';
+  }
+  function authorsHtml(a) { return esc(a || '').replace('Fei Liu', '<b>Fei Liu</b>'); }
+  function venueHtml(r) { return '<i>' + esc(r.venue || '') + '</i>' + (r.cite ? ' ' + esc(r.cite) : ''); }
+  function linkButtons(r) {
+    var b = [];
+    if (r.doi) b.push('<a class="btn btn-ghost btn-sm" href="https://doi.org/' + r.doi + '">' + (r.type === 'paper' ? UI.paperBtn : UI.archiveBtn) + ' ↗</a>');
+    if (r.code) b.push('<a class="btn btn-ghost btn-sm" href="' + r.code + '">' + UI.codeBtn + ' ↗</a>');
+    if (r.doi) b.push('<span class="doi">doi:' + esc(r.doi) + '</span>');
+    return '<div class="pub-links">' + b.join('') + '</div>';
+  }
+  function researchCard(r, big) {
+    return '<a class="card research-card reveal' + (big ? ' card-featured' : '') + '" href="' + listUrl('#r-' + r.id) + '">' +
+      '<div class="tags">' + typeTag(r) + themeTag(r) + (r.first && r.type === 'paper' ? '<span class="tag plain">' + UI.firstAuthor + '</span>' : '') + '</div>' +
+      '<h3>' + esc(rTitle(r)) + '</h3>' +
+      '<p' + (big ? ' class="finding"' : '') + '>' + esc(L(r.summary)) + '</p>' +
+      '<div class="meta"><span>' + venueHtml(r) + '</span><span>' + year(r) + '</span></div></a>';
+  }
+  function pubItem(r) {
+    return '<article class="pub reveal" id="r-' + r.id + '">' +
+      '<div class="pub-side"><span class="pub-year">' + year(r) + '</span>' + typeTag(r) + '</div>' +
+      '<div class="pub-main">' +
+        '<h3><a href="' + primaryLink(r) + '">' + esc(rTitle(r)) + '</a></h3>' +
+        (lang === 'zh' && r.titleZh ? '<p class="pub-orig">' + esc(r.title) + '</p>' : '') +
+        '<p class="pub-authors">' + authorsHtml(r.authors) + '</p>' +
+        '<p class="pub-venue">' + venueHtml(r) + '</p>' +
+        '<p class="pub-sum">' + esc(L(r.summary)) + '</p>' +
+        '<div class="tags pub-methods">' + (r.methods || []).map(function (m) { return '<span class="tag plain">' + esc(m) + '</span>'; }).join('') + '</div>' +
+        linkButtons(r) +
+      '</div></article>';
+  }
+  function byResearch(a, b) { var o = { paper: 0, software: 1, code: 2 }; return (o[a.type] - o[b.type]) || byDate(a, b); }
+
   var R = {
+
+    /* Home: featured research cards */
+    'research-featured': function (el) {
+      var list = OZ.research.filter(function (r) { return r.featured; }).sort(byResearch).slice(0, +(el.getAttribute('data-limit') || 4));
+      if (!list.length) return hideOptional(el);
+      el.innerHTML = grid(list.map(function (r, i) { return researchCard(r, i === 0); }).join(''));
+    },
+    /* Home: research theme chips with counts */
+    'research-themes': function (el) {
+      el.innerHTML = '<div class="theme-grid">' + Object.keys(OZ.themes).map(function (k) {
+        var items = OZ.research.filter(function (r) { return r.theme === k; });
+        var n = { paper: 0, software: 0, code: 0 }; items.forEach(function (r) { n[r.type]++; });
+        var counts = ['paper', 'software', 'code'].filter(function (t) { return n[t]; })
+          .map(function (t) { return n[t] + ' ' + esc(UI.types[t]); }).join(' · ');
+        return '<a class="theme-card reveal" href="' + listUrl('#theme=' + k) + '"><h3>' + esc(L(OZ.themes[k])) + '</h3>' +
+          '<p>' + esc(L(OZ.themes[k].desc)) + '</p><span class="n">' + counts + '</span></a>';
+      }).join('') + '</div>';
+    },
+    /* Home: most recent outputs as a compact list */
+    'research-recent': function (el) {
+      var list = OZ.research.slice().sort(byDate).slice(0, +(el.getAttribute('data-limit') || 5));
+      if (!list.length) return hideOptional(el);
+      el.innerHTML = '<div class="pub-list">' + list.map(pubItem).join('') + '</div>';
+    },
+    /* Research page: everything, grouped by theme, filter by theme and type */
+    research: function (el) {
+      var used = {}; OZ.research.forEach(function (r) { used[r.type] = 1; });
+      el.innerHTML = '<div class="filters"><label for="f-theme">' + UI.theme + '</label><select id="f-theme"><option value="">' + UI.all + '</option>' +
+        Object.keys(OZ.themes).map(function (k) { return '<option value="' + k + '">' + esc(L(OZ.themes[k])) + '</option>'; }).join('') + '</select>' +
+        '<label for="f-type">' + UI.type + '</label><select id="f-type"><option value="">' + UI.all + '</option>' +
+        ['paper', 'software', 'code'].filter(function (t) { return used[t]; }).map(function (t) { return '<option value="' + t + '">' + esc(UI.types[t]) + '</option>'; }).join('') + '</select>' +
+        '<span class="count"></span></div><div class="list"></div>';
+      var fth = el.querySelector('#f-theme'), fty = el.querySelector('#f-type');
+      function readHash() {
+        var h = {}; location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) h[p[0]] = decodeURIComponent(p[1] || ''); });
+        fth.value = OZ.themes[h.theme] ? h.theme : ''; fty.value = UI.types[h.type] ? h.type : '';
+      }
+      function draw() {
+        var list = OZ.research.filter(function (r) { return (!fth.value || r.theme === fth.value) && (!fty.value || r.type === fty.value); });
+        el.querySelector('.count').textContent = UI.results(list.length);
+        var html = Object.keys(OZ.themes).map(function (k) {
+          var items = list.filter(function (r) { return r.theme === k; }).sort(byResearch);
+          if (!items.length) return '';
+          return '<section class="theme-block" id="theme-' + k + '"><h2>' + esc(L(OZ.themes[k])) + '<span class="n">' + items.length + '</span></h2>' +
+            '<p class="theme-desc">' + esc(L(OZ.themes[k].desc)) + '</p><div class="pub-list">' + items.map(pubItem).join('') + '</div></section>';
+        }).join('');
+        el.querySelector('.list').innerHTML = html || '<div class="empty">' + UI.noResults + '</div>';
+        if (window.ozReveal) window.ozReveal();
+      }
+      function update() {
+        var parts = []; if (fth.value) parts.push('theme=' + fth.value); if (fty.value) parts.push('type=' + fty.value);
+        try { history.replaceState(null, '', parts.length ? '#' + parts.join('&') : location.pathname); } catch (e) { /* file:// in some browsers */ }
+        draw();
+      }
+      function jump() {
+        var m = location.hash.match(/^#r-([\w-]+)$/); if (!m) return;
+        var t = document.getElementById('r-' + m[1]); if (!t) return;
+        t.classList.add('in', 'target'); t.scrollIntoView({ block: 'center' });
+      }
+      fth.addEventListener('change', update); fty.addEventListener('change', update);
+      window.addEventListener('hashchange', function () { readHash(); draw(); jump(); });
+      readHash(); draw(); jump();
+    },
+    /* ORCID / GitHub / LinkedIn buttons */
+    'profile-links': function (el) {
+      var p = OZ.profile, out = [];
+      if (p.orcid) out.push('<a class="btn btn-ghost btn-sm" href="' + p.orcid + '">ORCID ↗</a>');
+      if (p.github) out.push('<a class="btn btn-ghost btn-sm" href="' + p.github + '">GitHub ↗</a>');
+      if (p.linkedin) out.push('<a class="btn btn-ghost btn-sm" href="' + p.linkedin + '">LinkedIn ↗</a>');
+      el.innerHTML = out.join('');
+    },
     featured: function (el) {
       var list = OZ.analyses.filter(function (a) { return a.featured; }).sort(byDate);
       if (!list.length) list = OZ.analyses.slice().sort(byDate);
@@ -89,7 +207,12 @@
     stats: function (el) {
       var regions = {};
       OZ.analyses.forEach(function (a) { (a.regions || []).forEach(function (r) { regions[r] = 1; }); });
-      var v = { analyses: OZ.analyses.length, tools: OZ.tools.length, regions: Object.keys(regions).length, topics: Object.keys(OZ.topics).length };
+      var v = { analyses: OZ.analyses.length, tools: OZ.tools.length, regions: Object.keys(regions).length, topics: Object.keys(OZ.topics).length,
+                papers: OZ.research.filter(function (r) { return r.type === 'paper'; }).length,
+                firstAuthor: OZ.research.filter(function (r) { return r.type === 'paper' && r.first; }).length,
+                software: OZ.research.filter(function (r) { return r.type === 'software'; }).length,
+                repos: OZ.research.filter(function (r) { return r.code; }).length,
+                themes: Object.keys(OZ.themes).length };
       el.querySelectorAll('[data-stat]').forEach(function (s) { s.textContent = v[s.getAttribute('data-stat')]; });
     },
     topics: function (el) {

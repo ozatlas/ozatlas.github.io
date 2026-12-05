@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OzAtlas — 用数据和地图读懂澳洲社会</title>
-  <meta name="description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <title>OzAtlas — Fei (Phil) Liu · 遥感与空间建模</title>
+  <meta name="description" content="Fei (Phil) Liu 的遥感研究：土壤侵蚀、生态评估与空间建模，附开源代码和实用工具。">
   <meta name="theme-color" content="#070b14">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OzAtlas">
-  <meta property="og:title" content="OzAtlas — 用数据和地图读懂澳洲社会">
-  <meta property="og:description" content="用地理视角分析澳洲社会数据，并提供实用的生活小工具。">
+  <meta property="og:title" content="OzAtlas — Fei (Phil) Liu · 遥感与空间建模">
+  <meta property="og:description" content="Fei (Phil) Liu 的遥感研究：土壤侵蚀、生态评估与空间建模，附开源代码和实用工具。">
   <meta property="og:url" content="https://ozatlas.github.io/zh/">
   <link rel="canonical" href="https://ozatlas.github.io/zh/">
   <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/">
   <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/css/style.css?v=202612052300">
+  <link rel="stylesheet" href="../assets/css/style.css?v=202612052313">
 </head>
 <body data-root="../" data-section="home">
   <header class="site-header">
@@ -24,7 +24,7 @@
       <button class="nav-toggle" aria-expanded="false">菜单</button>
       <nav class="nav">
         <a href="../zh/index.html" data-section="home">首页</a>
-        <a href="../zh/analysis/index.html" data-section="analysis">分析</a>
+        <a href="../zh/analysis/index.html" data-section="analysis">研究</a>
         <a href="../zh/tools/index.html" data-section="tools">工具</a>
         <a href="../zh/about/index.html" data-section="about">关于</a>
       </nav>
@@ -35,46 +35,55 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="eyebrow">// GEOSPATIAL · SOCIAL DATA · AI</div>
-        <h1>用数据和地图，<span class="grad-text">读懂澳洲社会。</span></h1>
-        <p class="lead">OzAtlas 从地理视角分析澳洲社会数据——社区、地区和城市——并把分析方法做成实用的小工具。</p>
+        <div class="eyebrow">// 遥感 · 空间建模 · AI</div>
+        <h1>从太空<span class="grad-text">读懂大地。</span></h1>
+        <p class="lead">我是 Fei (Phil) Liu，在悉尼从事遥感研究。我用卫星影像、野外数据和机器学习研究土壤侵蚀、土地退化和生态变化，并在这里分享论文、代码和工具。</p>
         <div class="actions">
-          <a class="btn btn-primary" href="../zh/analysis/index.html">浏览分析 →</a>
-          <a class="btn btn-ghost" href="../zh/tools/index.html">查看工具</a>
+          <a class="btn btn-primary" href="analysis/index.html">研究与论文 →</a>
+          <a class="btn btn-ghost" href="tools/index.html">工具</a>
+          <a class="btn btn-ghost" href="about/index.html">关于我</a>
         </div>
+        <div class="profile-links" data-render="profile-links"></div>
         <div class="stats" data-render="stats">
-          <div><b data-stat="analyses">0</b>篇分析</div>
-          <div><b data-stat="tools">0</b>个工具</div>
-          <div><b data-stat="regions">0</b>个地区</div>
-          <div><b data-stat="topics">0</b>个主题</div>
+          <div><b data-stat="papers">0</b>期刊论文</div>
+          <div><b data-stat="firstAuthor">0</b>第一作者</div>
+          <div><b data-stat="software">0</b>研究软件</div>
+          <div><b data-stat="tools">0</b>工具</div>
         </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head"><h2><span class="kicker">// FEATURED</span>精选成果</h2><a href="../zh/analysis/index.html">全部分析 →</a></div>
-        <div data-render="featured"></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head"><h2><span class="kicker">// TOPICS</span>按主题浏览</h2></div>
-        <div data-render="topics"></div>
       </div>
     </section>
 
     <section class="section" data-optional>
       <div class="container">
-        <div class="section-head"><h2><span class="kicker">// LATEST</span>最新分析</h2><a href="../zh/analysis/index.html">全部分析 →</a></div>
-        <div data-render="latest" data-limit="3" data-exclude-featured></div>
+        <div class="section-head"><h2><span class="kicker">// FEATURED</span>代表性研究</h2><a href="analysis/index.html">全部研究 →</a></div>
+        <div data-render="research-featured" data-limit="4"></div>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="section-head"><h2><span class="kicker">// TOOLS</span>生活小工具</h2><a href="../zh/tools/index.html">全部工具 →</a></div>
+        <div class="section-head"><h2><span class="kicker">// THEMES</span>研究方向</h2></div>
+        <div data-render="research-themes"></div>
+      </div>
+    </section>
+
+    <section class="section" data-optional>
+      <div class="container">
+        <div class="section-head"><h2><span class="kicker">// RECENT</span>最新成果</h2><a href="analysis/index.html">全部研究 →</a></div>
+        <div data-render="research-recent" data-limit="4"></div>
+      </div>
+    </section>
+
+    <section class="section" data-optional>
+      <div class="container">
+        <div class="section-head"><h2><span class="kicker">// ANALYSIS</span>分析文章</h2><a href="analysis/index.html">全部研究 →</a></div>
+        <div data-render="latest" data-limit="3"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2><span class="kicker">// TOOLS</span>工具</h2><a href="tools/index.html">全部工具 →</a></div>
         <div data-render="tools-home" data-limit="3"></div>
       </div>
     </section>
@@ -84,10 +93,10 @@
         <div class="about-strip">
           <div>
             <div class="eyebrow">// ABOUT</div>
-            <h2>为什么关注“地方”</h2>
-            <p>住在哪里，决定了房租、通勤、学校和健康。OzAtlas 把开放数据放到地图上，让这些差异看得见，并公开每篇分析背后用到的工具。</p>
+            <h2>从青藏高原到澳洲大地</h2>
+            <p>资源与环境遥感工学博士。曾参加第二次青藏高原综合科学考察研究，开展土壤侵蚀野外调查；现在把同样的方法和深度学习用于新南威尔士州和昆士兰州。</p>
           </div>
-          <div class="actions" style="margin-top:0"><a class="btn btn-ghost" href="../zh/about/index.html">关于 OzAtlas</a></div>
+          <div class="actions" style="margin-top:0"><a class="btn btn-ghost" href="about/index.html">关于我</a></div>
         </div>
       </div>
     </section>
@@ -95,10 +104,10 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div><b style="color:#e6edf6">OzAtlas</b> · 用地理视角分析澳洲社会数据。<br>© <span data-year></span> OzAtlas</div>
+      <div><b style="color:#e6edf6">OzAtlas</b> · 遥感、空间建模与实用工具。<br>© <span data-year></span> OzAtlas</div>
       <nav>
         <a href="../zh/index.html" data-x="home">首页</a>
-        <a href="../zh/analysis/index.html" data-x="analysis">分析</a>
+        <a href="../zh/analysis/index.html" data-x="analysis">研究</a>
         <a href="../zh/tools/index.html" data-x="tools">工具</a>
         <a href="../zh/about/index.html" data-x="about">关于</a>
         <a href="https://github.com/ozatlas">GitHub</a>
@@ -108,8 +117,8 @@
     </div>
   </footer>
 
-  <script src="../assets/js/content.js?v=202612052300"></script>
-  <script src="../assets/js/render.js?v=202612052300"></script>
-  <script src="../assets/js/main.js?v=202612052300"></script>
+  <script src="../assets/js/content.js?v=202612052313"></script>
+  <script src="../assets/js/render.js?v=202612052313"></script>
+  <script src="../assets/js/main.js?v=202612052313"></script>
 </body>
 </html>
