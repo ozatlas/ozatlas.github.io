@@ -6,7 +6,7 @@
    ========================================================= */
 (function () {
   var OZ = window.OZ || { analyses: [], tools: [], topics: {}, regions: {}, platforms: {} };
-  OZ.research = OZ.research || []; OZ.themes = OZ.themes || {}; OZ.profile = OZ.profile || {};
+  OZ.research = OZ.research || []; OZ.themes = OZ.themes || {}; OZ.studyAreas = OZ.studyAreas || {}; OZ.profile = OZ.profile || {};
   var lang = (document.documentElement.lang || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
   var root = document.body.getAttribute('data-root') || '';
   var pre = lang === 'zh' ? 'zh/' : '';
@@ -15,12 +15,12 @@
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
           version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.',
-          theme: 'Theme', type: 'Type', firstAuthor: 'First author', paperBtn: 'Paper', codeBtn: 'Code', archiveBtn: 'Archive (DOI)',
+          theme: 'Theme', type: 'Type', area: 'Study area', firstAuthor: 'First author', paperBtn: 'Paper', codeBtn: 'Code', archiveBtn: 'Archive (DOI)',
           types: { paper: 'Journal article', software: 'Research software', code: 'Code' } },
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
           version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。',
-          theme: '方向', type: '类型', firstAuthor: '第一作者', paperBtn: '论文', codeBtn: '代码', archiveBtn: '存档（DOI）',
+          theme: '方向', type: '类型', area: '研究区', firstAuthor: '第一作者', paperBtn: '论文', codeBtn: '代码', archiveBtn: '存档（DOI）',
           types: { paper: '期刊论文', software: '研究软件', code: '代码' } }
   }[lang];
 
@@ -96,6 +96,10 @@
     var label = esc(L(OZ.themes[r.theme]) || r.theme);
     return link ? '<a class="tag plain" href="' + listUrl('#theme=' + r.theme) + '">' + label + '</a>' : '<span class="tag plain">' + label + '</span>';
   }
+  function areaTag(r) {
+    var a = OZ.studyAreas[r.area]; if (!a) return '';
+    return '<a class="tag amber" href="' + listUrl('#area=' + r.area) + '">' + esc(L(a)) + '</a>';
+  }
   function authorsHtml(a) { return esc(a || '').replace('Fei Liu', '<b>Fei Liu</b>'); }
   function venueHtml(r) { return '<i>' + esc(r.venue || '') + '</i>' + (r.cite ? ' ' + esc(r.cite) : ''); }
   function linkButtons(r) {
@@ -114,7 +118,7 @@
   }
   function pubItem(r) {
     return '<article class="pub reveal" id="r-' + r.id + '">' +
-      '<div class="pub-side"><span class="pub-year">' + year(r) + '</span>' + typeTag(r) + '</div>' +
+      '<div class="pub-side"><span class="pub-year">' + year(r) + '</span>' + typeTag(r) + areaTag(r) + '</div>' +
       '<div class="pub-main">' +
         '<h3><a href="' + primaryLink(r) + '">' + esc(rTitle(r)) + '</a></h3>' +
         (lang === 'zh' && r.titleZh ? '<p class="pub-orig">' + esc(r.title) + '</p>' : '') +
@@ -154,19 +158,22 @@
     },
     /* Research page: everything, grouped by theme, filter by theme and type */
     research: function (el) {
-      var used = {}; OZ.research.forEach(function (r) { used[r.type] = 1; });
+      var used = {}, usedArea = {}; OZ.research.forEach(function (r) { used[r.type] = 1; if (r.area) usedArea[r.area] = 1; });
+      var areaKeys = Object.keys(OZ.studyAreas).filter(function (k) { return usedArea[k]; });
       el.innerHTML = '<div class="filters"><label for="f-theme">' + UI.theme + '</label><select id="f-theme"><option value="">' + UI.all + '</option>' +
         Object.keys(OZ.themes).map(function (k) { return '<option value="' + k + '">' + esc(L(OZ.themes[k])) + '</option>'; }).join('') + '</select>' +
         '<label for="f-type">' + UI.type + '</label><select id="f-type"><option value="">' + UI.all + '</option>' +
         ['paper', 'software', 'code'].filter(function (t) { return used[t]; }).map(function (t) { return '<option value="' + t + '">' + esc(UI.types[t]) + '</option>'; }).join('') + '</select>' +
+        (areaKeys.length ? '<label for="f-area">' + UI.area + '</label><select id="f-area"><option value="">' + UI.all + '</option>' +
+          areaKeys.map(function (k) { return '<option value="' + k + '">' + esc(L(OZ.studyAreas[k])) + '</option>'; }).join('') + '</select>' : '') +
         '<span class="count"></span></div><div class="list"></div>';
-      var fth = el.querySelector('#f-theme'), fty = el.querySelector('#f-type');
+      var fth = el.querySelector('#f-theme'), fty = el.querySelector('#f-type'), far = el.querySelector('#f-area') || { value: '', addEventListener: function () {} };
       function readHash() {
         var h = {}; location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) h[p[0]] = decodeURIComponent(p[1] || ''); });
-        fth.value = OZ.themes[h.theme] ? h.theme : ''; fty.value = UI.types[h.type] ? h.type : '';
+        fth.value = OZ.themes[h.theme] ? h.theme : ''; fty.value = UI.types[h.type] ? h.type : ''; far.value = OZ.studyAreas[h.area] ? h.area : '';
       }
       function draw() {
-        var list = OZ.research.filter(function (r) { return (!fth.value || r.theme === fth.value) && (!fty.value || r.type === fty.value); });
+        var list = OZ.research.filter(function (r) { return (!fth.value || r.theme === fth.value) && (!fty.value || r.type === fty.value) && (!far.value || r.area === far.value); });
         el.querySelector('.count').textContent = UI.results(list.length);
         var html = Object.keys(OZ.themes).map(function (k) {
           var items = list.filter(function (r) { return r.theme === k; }).sort(byResearch);
@@ -178,7 +185,7 @@
         if (window.ozReveal) window.ozReveal();
       }
       function update() {
-        var parts = []; if (fth.value) parts.push('theme=' + fth.value); if (fty.value) parts.push('type=' + fty.value);
+        var parts = []; if (fth.value) parts.push('theme=' + fth.value); if (fty.value) parts.push('type=' + fty.value); if (far.value) parts.push('area=' + far.value);
         try { history.replaceState(null, '', parts.length ? '#' + parts.join('&') : location.pathname); } catch (e) { /* file:// in some browsers */ }
         draw();
       }
@@ -187,7 +194,7 @@
         var t = document.getElementById('r-' + m[1]); if (!t) return;
         t.classList.add('in', 'target'); t.scrollIntoView({ block: 'center' });
       }
-      fth.addEventListener('change', update); fty.addEventListener('change', update);
+      fth.addEventListener('change', update); fty.addEventListener('change', update); far.addEventListener('change', update);
       window.addEventListener('hashchange', function () { readHash(); draw(); jump(); });
       readHash(); draw(); jump();
     },

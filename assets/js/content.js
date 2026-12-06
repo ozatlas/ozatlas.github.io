@@ -63,13 +63,22 @@ window.OZ = {
                          zh: "用大语言模型和文献计量方法分析中文教育数据的开源工具。" } }
   },
 
+  /* ---------- Study areas 研究区 (home-page globe + research filter) ----------
+     research items carry area = key below; items without a mapped study area have none  */
+  studyAreas: {
+    qtp: { en: "Qinghai–Tibet Plateau", zh: "青藏高原", note: { en: "Three-River Source · northern Qinghai · Qilian Mountains · south-eastern margin", zh: "三江源 · 青海北部 · 祁连山 · 高原东南缘" } },
+    nsw: { en: "New South Wales", zh: "新南威尔士州", note: { en: "Eastern NSW · Sydney", zh: "新州东部 · 悉尼" } },
+    qld: { en: "Queensland", zh: "昆士兰州", note: { en: "OzFlux towers · AusEFlux", zh: "OzFlux 通量塔 · AusEFlux" } },
+    chengdu: { en: "Chengdu, Sichuan", zh: "四川成都", note: { en: "Education research data", zh: "教育研究数据" } }
+  },
+
   /* ---------- Research outputs 研究成果 ----------
      type  = paper (journal article) | software (archived with a DOI) | code (GitHub repository)
-     theme = key in themes · first = true when Fei Liu (Philip) is first author
+     theme = key in themes · area = key in studyAreas · first = true when Fei Liu (Philip) is first author
      featured = true → shown in the home page "Featured research" block  */
   research: [
     {
-      id: "ldd2026-roads", type: "paper", theme: "erosion", date: "2026-08-06", first: true, featured: true,
+      id: "ldd2026-roads", type: "paper", theme: "erosion", area: "qtp", date: "2026-08-06", first: true, featured: true,
       title: "Impact of Road Network Development on the Spatiotemporal Soil Erosion in the Three-River Source Region",
       titleZh: "道路网络发展对三江源区土壤侵蚀时空变化的影响",
       authors: "Fei Liu, Longxi Cao, Lilei Wu, Yunqi Zeng",
@@ -80,7 +89,7 @@ window.OZ = {
                  zh: "用 RUSLE 估算 2014–2022 年土壤侵蚀，用自组织映射划分路网区五类侵蚀格局，再用结构方程模型分析驱动机制：道路扩张和放牧在前期共同加剧侵蚀，护坡、排水、围栏和轮牧等措施在中后期明显抵消了这种影响。" }
     },
     {
-      id: "sust2025-resilience", type: "paper", theme: "ecology", date: "2025-06-12", first: true, featured: true,
+      id: "sust2025-resilience", type: "paper", theme: "ecology", area: "qtp", date: "2025-06-12", first: true, featured: true,
       title: "Ecological Resilience Assessment and Scenario Simulation Considering Habitat Suitability, Landscape Connectivity, and Landscape Diversity",
       titleZh: "考虑生境适宜性、景观连通性与景观多样性的生态韧性评估及情景模拟",
       authors: "Fei Liu, Hong Huang, Fangsen Lei, Ning Liang, Longxi Cao",
@@ -91,7 +100,7 @@ window.OZ = {
                  zh: "以生境适宜性、景观连通性和景观多样性构建生态韧性评估框架：青海北部 2000–2020 年生态韧性下降 6%。FLUS 土地利用情景模拟显示，到 2030 年惯性发展情景下再降 23%，生态保护情景下只降 14%。" }
     },
     {
-      id: "land2024-parcels", type: "paper", theme: "rsai", date: "2024-01-30", first: true,
+      id: "land2024-parcels", type: "paper", theme: "rsai", area: "qtp", date: "2024-01-30", first: true,
       title: "Automatic Extraction for Land Parcels Based on Multi-Scale Segmentation",
       titleZh: "基于多尺度分割的地块自动提取",
       authors: "Fei Liu, Huizhong Lu, Lilei Wu, Rui Li, Xinjun Wang, Longxi Cao",
@@ -102,7 +111,7 @@ window.OZ = {
                  zh: "以青海兴海县为例：与水文分析得到的汇水单元不同，多尺度分割能把坡面和沟道分成独立单元——中尺度划分出 5 类地块、微尺度 15 类，可用于土壤侵蚀和滑坡风险分析。" }
     },
     {
-      id: "land2024-sediment", type: "paper", theme: "erosion", date: "2024-08-19",
+      id: "land2024-sediment", type: "paper", theme: "erosion", area: "qtp", date: "2024-08-19",
       title: "Spatiotemporal Variations in Fingerprinting Sediment Sources in a Watershed Disturbed by Construction",
       titleZh: "工程建设扰动流域泥沙来源指纹识别的时空变化",
       authors: "Baicheng Zhu, Longxi Cao, Sen Yang, Heping Pan, Fei Liu, Yaping Kong",
@@ -113,7 +122,7 @@ window.OZ = {
                  zh: "泥沙指纹识别（Na₂O、Li、Sr、Ce）显示：弃土堆和裸露边坡面积不到流域的 0.3%，但其泥沙贡献率在 2022–2023 年从 27% 上升到 41%。" }
     },
     {
-      id: "land2023-habitat", type: "paper", theme: "ecology", date: "2023-01-06",
+      id: "land2023-habitat", type: "paper", theme: "ecology", area: "qtp", date: "2023-01-06",
       title: "Assessment of Topographic Effect on Habitat Quality in Mountainous Area Using InVEST Model",
       titleZh: "基于 InVEST 模型的山区地形对生境质量影响评估",
       authors: "Qing Xiang, Aike Kan, Xiaoxiang Yu, Fei Liu, Hong Huang, Wei Li, Rong Gao",
@@ -124,7 +133,7 @@ window.OZ = {
                  zh: "2000–2020 年 22% 的区域生境质量显著下降，主要在高海拔地区；低海拔地区受天然林保护、退耕还林等工程带动明显改善。" }
     },
     {
-      id: "lpj-guess-gpp-bias", type: "software", theme: "ecosystem", date: "2026-08-24", first: true, featured: true,
+      id: "lpj-guess-gpp-bias", type: "software", theme: "ecosystem", area: "qld", date: "2026-08-24", first: true, featured: true,
       title: "Diagnosing GPP Prediction Bias in LPJ-GUESS (C–N) over Queensland, Australia: analysis pipeline",
       titleZh: "诊断 LPJ-GUESS（碳氮版）在昆士兰的 GPP 预测偏差：分析流程",
       authors: "Fei Liu",
@@ -136,7 +145,7 @@ window.OZ = {
                  zh: "把植被模型模拟的总初级生产力与 AusEFlux 和 7 个 OzFlux 通量塔对比，用分层 SHAP 归因偏差，再在模型内部追踪原因：信号在植物氮吸收环节断开，导致高生产力森林被低估。" }
     },
     {
-      id: "nsw-cfactor-ai", type: "code", theme: "erosion", date: "2026-05-21", first: true, featured: true,
+      id: "nsw-cfactor-ai", type: "code", theme: "erosion", area: "nsw", date: "2026-05-21", first: true, featured: true,
       title: "NSW C-Factor AI: deep-learning downscaling of the RUSLE C-factor to 10 m with Sentinel-2",
       titleZh: "NSW C 因子 AI：用 Sentinel-2 和深度学习把 RUSLE C 因子降尺度到 10 米",
       authors: "Fei Liu",
@@ -147,7 +156,7 @@ window.OZ = {
                  zh: "用 U-Net（ResNet-34）把 RUSLE 覆盖与管理因子从 500 米（MODIS）降尺度到 10 米（Sentinel-2），覆盖新南威尔士东部——测试集 R² 0.82，随机森林为 0.60。" }
     },
     {
-      id: "geo-foundation-experiments", type: "code", theme: "rsai", date: "2025-12-01", first: true,
+      id: "geo-foundation-experiments", type: "code", theme: "rsai", area: "nsw", date: "2025-12-01", first: true,
       title: "Earth-observation foundation models: Prithvi, Clay and SAM2 on Sydney imagery",
       titleZh: "地球观测基础模型实验：在悉尼影像上测试 Prithvi、Clay 和 SAM2",
       authors: "Fei Liu",
@@ -158,7 +167,7 @@ window.OZ = {
                  zh: "在 Sentinel-2 影像上比较基础模型的三种用法：Prithvi + LoRA 微调做侵蚀分割（只训练 1.5% 参数，IoU 0.64）、Clay 少样本分类（10 个样本准确率 90%）、SAM2 零样本分割。" }
     },
     {
-      id: "edu-interview-nlp", type: "software", theme: "education", date: "2026-07-23", first: true,
+      id: "edu-interview-nlp", type: "software", theme: "education", area: "chengdu", date: "2026-07-23", first: true,
       title: "Chinese Education Interview Sentiment Analysis System: an NLP pipeline for curriculum reform research",
       titleZh: "中文教育访谈情感分析系统：面向课程改革研究的 NLP 流程",
       authors: "Fei Liu",
@@ -170,7 +179,7 @@ window.OZ = {
                  zh: "本地运行的 Qwen2.5-7B 加规则引擎，按六类受访者角色对访谈文本做维度分类和情感判断，并绘制共现网络——数据不离开本机。" }
     },
     {
-      id: "edu-report-summarizer", type: "software", theme: "education", date: "2026-07-22", first: true,
+      id: "edu-report-summarizer", type: "software", theme: "education", area: "chengdu", date: "2026-07-22", first: true,
       title: "EduReport-Summarizer: structured abstract extraction from Chinese educational research reports via QLoRA",
       titleZh: "EduReport-Summarizer：用 QLoRA 微调模型提取中文教育科研报告的结构化摘要",
       authors: "Fei Liu",
@@ -182,7 +191,7 @@ window.OZ = {
                  zh: "QLoRA 微调的 Qwen2.5-7B 结合检索式证据选择，为中文教育科研报告生成五段式结构化摘要。" }
     },
     {
-      id: "teacher-research-analytics", type: "software", theme: "education", date: "2026-07-21", first: true,
+      id: "teacher-research-analytics", type: "software", theme: "education", area: "chengdu", date: "2026-07-21", first: true,
       title: "Teacher Research Analytics Toolkit: bibliometric analysis of teacher research outputs in Chinese K-12 education",
       titleZh: "教师科研分析工具包：中国基础教育教师科研成果的文献计量分析",
       authors: "Fei Liu",
