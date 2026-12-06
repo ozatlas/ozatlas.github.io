@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Translate — OzAtlas</title>
+  <meta name="description" content="Recognises English speech offline and translates it as the speaker talks — bilingual captions on top of any window and on phones via QR code. Free for Windows.">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OzAtlas">
+  <meta property="og:title" content="Live Translate — OzAtlas">
+  <meta property="og:description" content="Recognises English speech offline and translates it as the speaker talks — bilingual captions on top of any window and on phones via QR code. Free for Windows.">
+  <meta property="og:url" content="https://ozatlas.github.io/tools/live-translate/">
+  <link rel="canonical" href="https://ozatlas.github.io/tools/live-translate/">
+  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/live-translate/">
+  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/live-translate/">
+  <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=202612061618">
+</head>
+<body data-root="../../" data-section="tools">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+      <button class="nav-toggle" aria-expanded="false">Menu</button>
+      <nav class="nav">
+        <a href="../../index.html" data-section="home">Home</a>
+        <a href="../../analysis/index.html" data-section="analysis">Research</a>
+        <a href="../../tools/index.html" data-section="tools">Tools</a>
+        <a href="../../about/index.html" data-section="about">About</a>
+      </nav>
+      <a class="lang-switch" href="../../zh/tools/live-translate/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </div>
+  </header>
+
+  <main class="article">
+    <div class="breadcrumb"><a href="../../tools/index.html">Tools</a> / Live Translate</div>
+    <div class="tool-head">
+      <img class="tool-icon img" src="icon.png" alt="Live Translate icon" width="64" height="64">
+      <div>
+        <h1>Live Translate</h1>
+        <p class="dek">Recognises English speech on your PC and translates it as the speaker talks — bilingual captions on top of any window, and on phones that scan a QR code.</p>
+        <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">Real-time translation</span><span class="tag amber">Needs internet + API key</span></div>
+      </div>
+    </div>
+
+    <div class="download-box" data-render="tool-meta" data-id="live-translate">
+      <div class="dl-buttons">
+        <a class="btn btn-primary" data-field="download" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/live-translate-v1.0.0/LiveTranslate-Setup-1.0.0.exe">Download 64-bit ↓</a>
+        <span class="sub">Recommended · 159.3 MB</span>
+        <a class="btn btn-ghost" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/live-translate-v1.0.0/LiveTranslate-Setup-1.0.0-x86.exe">Download 32-bit ↓</a>
+        <span class="sub">156.4 MB</span>
+      </div>
+      <dl>
+        <dt>Version</dt><dd data-field="version"></dd>
+        <dt>Released</dt><dd data-field="date"></dd>
+        <dt>Requires</dt><dd>Windows 10 (1809+) or 11 · no graphics card needed</dd>
+        <dt>Needs</dt><dd>Internet access and an API key from a translation provider (Claude, OpenAI, DeepSeek, DeepL or a compatible service)</dd>
+        <dt>Speech</dt><dd>English, recognised offline on the PC</dd>
+        <dt>Interface</dt><dd>English / 中文</dd>
+      </dl>
+    </div>
+
+    <div class="note"><b>You pay the translation provider.</b> The program is free, but every translation is a request to the provider you choose, billed to your own API account. A ChatGPT or Claude chat subscription cannot be used — an API account (platform.openai.com, console.anthropic.com, …) is needed. A built-in <i>test engine</i> needs no key and lets you try everything except real translation.</div>
+
+    <div class="note"><b>Before installing.</b> The installer asks for administrator permission. It is not code-signed, so Windows SmartScreen may show “Windows protected your PC” — choose <i>More info → Run anyway</i> only if the SHA-256 checksum below matches your download. The 64-bit and 32-bit versions install separately; one is enough. Live Translate can be installed next to Live Subtitle and Subtitle Display.</div>
+
+    <table class="data">
+      <thead><tr><th>File</th><th>SHA-256</th></tr></thead>
+      <tbody>
+        <tr><td>LiveTranslate-Setup-1.0.0.exe</td><td class="hash">57D9C906E4837686C2281F3DCE5B00A4BFDCC7CBF3ECF0F956A482AF66A9313C</td></tr>
+        <tr><td>LiveTranslate-Setup-1.0.0-x86.exe</td><td class="hash">27DE504FA53D2100B2F18C0705B919CB59EA2321CA84A68D42D5ADAACFC96DCC</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:14px">Check in PowerShell: <code>Get-FileHash .\LiveTranslate-Setup-1.0.0.exe</code></p>
+
+    <div class="gallery">
+      <figure class="zoom">
+        <img src="illustration-captions.svg" alt="Illustration: a small English line above larger Chinese translation at the bottom of a slide; the end of the translation is lighter" loading="lazy">
+        <figcaption><b>Illustration.</b> English original (small) above the translation. The lighter end is a draft that may still change; it is replaced by the corrected translation when the sentence ends.</figcaption>
+      </figure>
+      <figure class="zoom">
+        <img src="screenshot-settings.png" alt="Live Translate settings window: target languages, draft and final channels, translation engine" loading="lazy">
+        <figcaption><b>Settings window.</b> Screen language, extra phone languages, and the draft and final channels (Chinese interface, test engine shown).</figcaption>
+      </figure>
+    </div>
+
+    <h2><span class="num">01</span>What it does</h2>
+    <ul>
+      <li><b>Listens to the microphone and/or the computer’s own sound</b> and recognises English speech offline, word by word — the same engine as <a href="../../tools/live-subtitle/index.html">Live Subtitle</a>.</li>
+      <li><b>Translates while the speaker is still talking.</b> A fast model keeps re-translating the sentence in progress; when the sentence ends, a stronger model translates it again with context and replaces the draft.</li>
+      <li><b>Bilingual captions on the big screen</b>: English original (1–3 lines, small) above the translation, on top of any window including full-screen PowerPoint. Original and translation sizes are set separately.</li>
+      <li><b>Phones scan a QR code</b> to follow along on the same Wi-Fi — each person picks a language, text size and whether to show the English. Optionally, a public link lets people watch from anywhere.</li>
+      <li><b>Glossary</b>: fix words the recogniser gets wrong (<code>mel kiss a deck =&gt; Melchizedek</code>), fix how terms are translated (<code>Holy Spirit = 圣灵</code>), and describe the setting and style.</li>
+      <li><b>Records</b>: each session can be saved as a text file (original + all translations) and an SRT subtitle file.</li>
+      <li>Screen language plus up to 19 more for phones (Chinese, Korean, Japanese, Spanish, French, Arabic, Persian, …). Each extra language adds its own requests and cost.</li>
+    </ul>
+
+    <h2><span class="num">02</span>How it works</h2>
+    <p>Speech recognition stays on the PC; only the recognised English text goes out, to the translation provider you choose. Translation runs in <b>two channels</b>, so captions are both fast and accurate.</p>
+    <div class="flow">
+      <pre class="mermaid">
+flowchart TB
+  M["Microphone / computer audio&lt;br/&gt;(WASAPI)"] --> A["Offline recognition&lt;br/&gt;sherpa-onnx · English, word by word"]
+  A --> G["Glossary corrections&lt;br/&gt;wrong =&gt; right"]
+  G --> S{"Sentence end?&lt;br/&gt;. ? ! stable 0.5 s"}
+  S -- "still speaking" --> D["Draft channel (fast)&lt;br/&gt;re-translate every 2 words,&lt;br/&gt;0.35 s pause or comma"]
+  S -- "sentence ends" --> F["Final channel (accurate)&lt;br/&gt;last 3 sentences + glossary"]
+  D --> H["Caption hub&lt;br/&gt;stable part normal · changing tail light&lt;br/&gt;final replaces draft"]
+  F --> H
+  H --> O["Overlay on the big screen&lt;br/&gt;always on top"]
+  H --> W["Phone page&lt;br/&gt;same Wi-Fi: pushed (SSE)"]
+  H --> T["Public link (optional)&lt;br/&gt;Cloudflare quick tunnel · polled every 0.7 s"]
+  H --> R["Records&lt;br/&gt;TXT + SRT"]
+      </pre>
+    </div>
+    <ol class="steps">
+      <li><b>Recognise.</b> Audio from the microphone and/or computer is decoded on the CPU by a streaming English model with a punctuation model, exactly as in Live Subtitle. Nothing is uploaded.</li>
+      <li><b>Correct.</b> Glossary rules such as <code>mel kiss a deck =&gt; Melchizedek</code> fix whole words the recogniser gets wrong (case-insensitive). The speech model has no hot-word support, so names and terms are also given to the translation model so it can correct them from context.</li>
+      <li><b>Split sentences.</b> Within a stretch of speech, a full stop, question mark or exclamation mark followed by two more words that stays unchanged for 0.5 s ends a sentence; that sentence goes straight to the final channel.</li>
+      <li><b>Draft channel.</b> While a sentence is being spoken, it is re-translated every 2 new words, after a 0.35 s pause or at a comma (default model: Claude Haiku 5.5, no extended thinking). Only one draft request per language is in flight; when it returns, the next one is sent with the newest text, so a slow network never builds a queue. The part two drafts agree on is shown normally; the tail that may still change is lighter.</li>
+      <li><b>Final channel.</b> When the sentence ends it is translated again with the previous 3 final sentences and the glossary as context (default model: Claude Opus 5.5) and replaces the draft. A new translation only replaces the shown one if it is not shorter, so captions never jump back and forth.</li>
+      <li><b>Show and share.</b> The caption hub drives the overlay, the phone page and the records. On the same Wi-Fi the phone page receives updates as a stream; through the public link it asks for changes every 0.7 s.</li>
+    </ol>
+
+    <h2><span class="num">03</span>Design decisions and test findings</h2>
+    <table class="data">
+      <thead><tr><th>Question</th><th>What was found</th><th>Decision</th></tr></thead>
+      <tbody>
+        <tr><td>Fast <i>and</i> accurate translation</td><td>A strong model with context is accurate but too slow to follow speech; a fast model alone makes more mistakes</td><td>Two channels: fast draft while speaking, corrected final at each sentence end</td></tr>
+        <tr><td>Names and Bible terms misrecognised</td><td>The speech model has no matching vocabulary file, so hot words cannot be used</td><td>Correction rules (<code>wrong =&gt; right</code>) plus names and terms in the translation prompt</td></tr>
+        <tr><td>Phones not on the same Wi-Fi</td><td>Four options compared (Cloudflare quick tunnel, fixed Cloudflare address, cloud relay, router port forwarding)</td><td>Cloudflare quick tunnel: free, no account, no router changes; a new random address each time</td></tr>
+        <tr><td>Streaming through the quick tunnel</td><td>Tested: any streamed response (even a minimal standard SSE server, over QUIC and HTTP/2) delivered nothing within 40 s; ordinary requests worked, about 280 ms round trip from Australia</td><td>The public page polls every 0.7 s for changes only; same-Wi-Fi phones still get pushed updates</td></tr>
+        <tr><td>Public link shown too early</td><td>Opening the address right after it appears can make the phone’s DNS cache “not found”</td><td>Show it 5 s after the tunnel connection is registered; reconnect automatically (3 s, up to 60 s)</td></tr>
+        <tr><td>Errors (wrong key, no network)</td><td>Retrying at full speed would flood the provider</td><td>Drafts pause 3 s after an error; the reason is shown on the settings page</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:14px">Verified during development (64-bit and 32-bit): the full pipeline with a recording in place of the microphone and the test engine — word-by-word drafts, light tails, one final per sentence; request formats against local mock Claude and OpenAI servers (draft and final models, streaming, retry when a model rejects a parameter, wrong-key handling); the phone page on the same PC; a real Cloudflare quick tunnel opened over the internet, including automatic retry after Cloudflare’s rate limit; cloudflared stopping when the program exits or is killed; TXT and SRT records.</p>
+    <p class="muted" style="font-size:14px"><b>Not yet tested:</b> real translation with a real API key (speed and cost in practice), scanning from a real phone on the local network with the firewall rule, a real microphone, and running the installer on a fresh PC. The cost figures below are estimates, not measurements.</p>
+
+    <h2><span class="num">04</span>How to use</h2>
+    <ol class="steps">
+      <li><b>Install.</b> Optionally tick <i>Let phones on the same network open the caption page</i> — this adds a Windows Firewall rule for LiveTranslate.exe only, removed again on uninstall.</li>
+      <li><b>Translation page</b>: choose the screen language (default Simplified Chinese) and any extra phone languages. Pick an engine and model for each channel, or turn one off (draft only = cheapest; final only = text after each sentence). Paste the API key — it is encrypted on this PC with Windows DPAPI and sent only to that provider — and click <i>Test translation</i>.</li>
+      <li><b>Glossary page</b>: describe the setting (default: a church service, Bible names in the Chinese Union Version) and add one rule per line.</li>
+      <li><b>Speech, Display and Style pages</b>: as in Live Subtitle — pick the microphone and/or computer audio, the screen and position, then the look. Turn on <i>Show English original</i> and set its lines and size.</li>
+      <li><b>Phone page</b>: turn it on to show an address and QR code. For people outside the Wi-Fi, also turn on <i>Allow viewing from the internet</i>; a <code>https://….trycloudflare.com</code> address is ready in about 10 seconds. Anyone with that address can read the captions, and it changes each time.</li>
+      <li><b>Close the window</b> — it keeps running in the notification area; right-click the icon → <i>Exit</i> to quit.</li>
+    </ol>
+    <p><b>Cost (rough estimate for a sermon, not measured):</b> drafts with Haiku 5.5 about US$0.1–0.3 per hour; finals with Opus 5.5 about US$1–2 per hour; each extra language adds the same again.</p>
+    <p><b>Privacy:</b> sound is recognised on the PC and never uploaded. The recognised English text is sent to the translation provider you chose. Records stay on the PC (by default in <i>Documents\Live Translate</i>).</p>
+    <p class="muted" style="font-size:14px">Independent tool: not made by or affiliated with Anthropic, OpenAI, DeepSeek, DeepL or Cloudflare. Their services are used under your own account and their terms.</p>
+
+    <section class="related" data-optional>
+      <h2><span class="num">05</span>Analyses using this tool</h2>
+      <div data-render="tool-analyses" data-id="live-translate"></div>
+    </section>
+
+    <section class="related">
+      <h2><span class="num">06</span>Changelog</h2>
+      <ul class="changelog">
+        <li><span class="v">v1.0.0</span> · 6 Dec 2026 — First public release: 64-bit and 32-bit installers.</li>
+      </ul>
+
+      <h3>Components</h3>
+      <ul>
+        <li>Speech recognition: <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> with the NVIDIA NeMo FastConformer streaming English model (CC-BY-4.0) and a punctuation model · audio: <a href="https://github.com/naudio/NAudio">NAudio</a>.</li>
+        <li>Translation: official Anthropic C# SDK (Claude); OpenAI Responses API; Chat Completions for DeepSeek and compatible services; DeepL.</li>
+        <li>Public link: Cloudflare <code>cloudflared</code> 2026.12.0 (Apache-2.0), official signed release, checksum verified · QR codes: QRCoder.</li>
+        <li>C# · .NET 8 · WPF (runtime included) · installer built with Inno Setup.</li>
+      </ul>
+      <h3>Feedback</h3>
+      <p>Found a problem? <a href="https://github.com/ozatlas/ozatlas.github.io/issues">Open an issue on GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div><b style="color:#e6edf6">OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>© <span data-year></span> OzAtlas</div>
+      <nav>
+        <a href="../../index.html" data-x="home">Home</a>
+        <a href="../../analysis/index.html" data-x="analysis">Research</a>
+        <a href="../../tools/index.html" data-x="tools">Tools</a>
+        <a href="../../about/index.html" data-x="about">About</a>
+        <a href="https://github.com/ozatlas">GitHub</a>
+        <a href="../../about/index.html#disclaimer">Disclaimer</a>
+        <a href="../../about/index.html#privacy">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/content.js?v=202612061618"></script>
+  <script src="../../assets/js/render.js?v=202612061618"></script>
+  <script src="../../assets/js/main.js?v=202612061618"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) mermaid.initialize({
+      startOnLoad: true, theme: 'base', flowchart: { htmlLabels: true },
+      themeVariables: {
+        background: '#0d1320', primaryColor: '#131b2c', primaryBorderColor: '#38d0ff', primaryTextColor: '#e6edf6',
+        secondaryColor: '#131b2c', tertiaryColor: '#0d1320', lineColor: '#93a1b5', textColor: '#e6edf6',
+        fontFamily: 'Segoe UI, Microsoft YaHei, Arial, sans-serif', fontSize: '14px'
+      }
+    });
+  </script>
+</body>
+</html>

@@ -208,6 +208,20 @@ window.OZ = {
      download = GitHub Releases link (upload the file in Releases first)  */
   tools: [
     {
+      id: "live-translate",
+      iconImg: "icon.png",
+      name:    { en: "Live Translate", zh: "实时翻译" },
+      summary: { en: "Recognises English speech offline and translates it as the speaker talks — bilingual captions on screen and on phones via QR code.",
+                 zh: "本机离线识别英文讲话，边说边翻译——双语字幕显示在大屏上，手机扫码也能看。" },
+      platforms: ["windows"],
+      topics: ["community"],
+      version: "1.0.0",
+      date: "2026-12-06",
+      download: "https://github.com/ozatlas/ozatlas.github.io/releases/download/live-translate-v1.0.0/LiveTranslate-Setup-1.0.0.exe",
+      highlights: { en: ["Fast draft while speaking, corrected final at each sentence end", "Phones scan a QR code — same Wi-Fi or from anywhere", "Claude, OpenAI, DeepSeek or DeepL — your own API key"],
+                    zh: ["说话时先出草稿，每句结束后校正定稿", "手机扫码观看——同一 Wi-Fi 或任何地方", "Claude、OpenAI、DeepSeek 或 DeepL——使用你自己的 API 密钥"] }
+    },
+    {
       id: "subtitle-display",
       iconImg: "icon.png",
       name:    { en: "Subtitle Display", zh: "字幕显示器" },

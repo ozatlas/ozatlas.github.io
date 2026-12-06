@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实时翻译 Live Translate — OzAtlas</title>
+  <meta name="description" content="本机离线识别英文讲话，边说边翻译——双语字幕显示在所有窗口之上，手机扫码也能看。Windows 免费工具。">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OzAtlas">
+  <meta property="og:title" content="实时翻译 Live Translate — OzAtlas">
+  <meta property="og:description" content="本机离线识别英文讲话，边说边翻译——双语字幕显示在所有窗口之上，手机扫码也能看。Windows 免费工具。">
+  <meta property="og:url" content="https://ozatlas.github.io/zh/tools/live-translate/">
+  <link rel="canonical" href="https://ozatlas.github.io/zh/tools/live-translate/">
+  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/live-translate/">
+  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/live-translate/">
+  <link rel="icon" href="../../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/style.css?v=202612061618">
+</head>
+<body data-root="../../../" data-section="tools">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../../zh/index.html"><img src="../../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+      <button class="nav-toggle" aria-expanded="false">菜单</button>
+      <nav class="nav">
+        <a href="../../../zh/index.html" data-section="home">首页</a>
+        <a href="../../../zh/analysis/index.html" data-section="analysis">研究</a>
+        <a href="../../../zh/tools/index.html" data-section="tools">工具</a>
+        <a href="../../../zh/about/index.html" data-section="about">关于</a>
+      </nav>
+      <a class="lang-switch" href="../../../tools/live-translate/index.html" lang="en" hreflang="en">English</a>
+    </div>
+  </header>
+
+  <main class="article">
+    <div class="breadcrumb"><a href="../../../zh/tools/index.html">工具</a> / 实时翻译</div>
+    <div class="tool-head">
+      <img class="tool-icon img" src="../../../tools/live-translate/icon.png" alt="实时翻译图标" width="64" height="64">
+      <div>
+        <h1>实时翻译 Live Translate</h1>
+        <p class="dek">在电脑上识别英文讲话，边说边翻译——双语字幕显示在所有窗口之上，手机扫码也能看。</p>
+        <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">实时翻译</span><span class="tag amber">需要联网和 API 密钥</span></div>
+      </div>
+    </div>
+
+    <div class="download-box" data-render="tool-meta" data-id="live-translate">
+      <div class="dl-buttons">
+        <a class="btn btn-primary" data-field="download" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/live-translate-v1.0.0/LiveTranslate-Setup-1.0.0.exe">下载 64 位 ↓</a>
+        <span class="sub">推荐 · 159.3 MB</span>
+        <a class="btn btn-ghost" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/live-translate-v1.0.0/LiveTranslate-Setup-1.0.0-x86.exe">下载 32 位 ↓</a>
+        <span class="sub">156.4 MB</span>
+      </div>
+      <dl>
+        <dt>版本</dt><dd data-field="version"></dd>
+        <dt>发布日期</dt><dd data-field="date"></dd>
+        <dt>系统要求</dt><dd>Windows 10（1809 及以上）或 11 · 不需要显卡</dd>
+        <dt>使用条件</dt><dd>能上网，并有翻译服务商的 API 密钥（Claude、OpenAI、DeepSeek、DeepL 或兼容服务）</dd>
+        <dt>语音</dt><dd>英文，在本机离线识别</dd>
+        <dt>界面语言</dt><dd>中文 / English</dd>
+      </dl>
+    </div>
+
+    <div class="note"><b>翻译费用由你支付给服务商。</b>程序免费，但每次翻译都是向你选择的服务商发出的请求，费用记在你自己的 API 账户上。ChatGPT / Claude 的网页订阅不能给程序用，需要另开 API 账号（platform.openai.com、console.anthropic.com 等）。程序内置“测试引擎”，不需要密钥，除真实翻译外的功能都能试用。</div>
+
+    <div class="note"><b>安装前请注意。</b>安装程序需要管理员权限。安装包没有数字签名，Windows 可能提示“Windows 已保护你的电脑”——请先核对下面的 SHA-256 校验码，一致后再点 <i>更多信息 → 仍要运行</i>。64 位和 32 位版本各自独立安装，同一台电脑装一个即可。可以和 Live Subtitle、字幕显示器同时安装。</div>
+
+    <table class="data">
+      <thead><tr><th>文件</th><th>SHA-256</th></tr></thead>
+      <tbody>
+        <tr><td>LiveTranslate-Setup-1.0.0.exe</td><td class="hash">57D9C906E4837686C2281F3DCE5B00A4BFDCC7CBF3ECF0F956A482AF66A9313C</td></tr>
+        <tr><td>LiveTranslate-Setup-1.0.0-x86.exe</td><td class="hash">27DE504FA53D2100B2F18C0705B919CB59EA2321CA84A68D42D5ADAACFC96DCC</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:14px">在 PowerShell 中核对：<code>Get-FileHash .\LiveTranslate-Setup-1.0.0.exe</code></p>
+
+    <div class="gallery">
+      <figure class="zoom">
+        <img src="../../../tools/live-translate/illustration-captions.svg" alt="示意图：幻灯片底部上方一行较小的英文原文，下方是较大的中文译文，译文末尾颜色较浅" loading="lazy">
+        <figcaption><b>示意图.</b> 英文原文（小字）在上，译文在下。浅色的末尾是还可能变化的草稿，句子结束后被校正后的定稿替换。</figcaption>
+      </figure>
+      <figure class="zoom">
+        <img src="../../../tools/live-translate/screenshot-settings.png" alt="实时翻译设置窗口：翻译语言、草稿通道和定稿通道、翻译引擎" loading="lazy">
+        <figcaption><b>设置窗口.</b> 大屏语言、手机端其他语言、草稿通道和定稿通道（图中为测试引擎）。</figcaption>
+      </figure>
+    </div>
+
+    <h2><span class="num">01</span>功能</h2>
+    <ul>
+      <li><b>收听麦克风和/或电脑播放的声音</b>，在本机离线逐词识别英文——与 <a href="../../../zh/tools/live-subtitle/index.html">Live Subtitle</a> 使用同一个识别引擎。</li>
+      <li><b>讲员还在说，翻译就出来了。</b>快速模型不断重译正在说的句子；句子结束后，更强的模型结合上下文再译一次，替换草稿。</li>
+      <li><b>大屏双语字幕</b>：英文原文（1–3 行，小字）在上、译文在下，显示在所有窗口之上，包括全屏 PowerPoint。原文和译文字号分别调整。</li>
+      <li><b>手机扫码观看</b>：同一 Wi-Fi 下扫码即可，每人可选语言、字号、是否显示英文。也可以打开公网网址，在任何地方观看。</li>
+      <li><b>术语表</b>：纠正识别错的词（<code>mel kiss a deck =&gt; Melchizedek</code>）、固定译法（<code>Holy Spirit = 圣灵</code>），并说明场合和风格。</li>
+      <li><b>保存记录</b>：每次翻译可保存为文本文件（原文 + 所有译文）和 SRT 字幕文件。</li>
+      <li>大屏一种语言，手机端另有 19 种可选（繁体中文、韩语、日语、西班牙语、法语、阿拉伯语、波斯语等）。每多一种语言，请求和费用就多一份。</li>
+    </ul>
+
+    <h2><span class="num">02</span>工作原理（分析流程）</h2>
+    <p>语音识别留在本机，只有识别出的英文文字会发给你选择的翻译服务商。翻译分<b>两个通道</b>进行，字幕既快又准。</p>
+    <div class="flow">
+      <pre class="mermaid">
+flowchart TB
+  M["麦克风 / 电脑声音&lt;br/&gt;(WASAPI)"] --> A["本机离线识别&lt;br/&gt;sherpa-onnx · 英文逐词"]
+  A --> G["术语表纠正&lt;br/&gt;错 =&gt; 对"]
+  G --> S{"句子结束？&lt;br/&gt;句号/问号/叹号稳定 0.5 秒"}
+  S -- "还在说" --> D["草稿通道（快）&lt;br/&gt;每多 2 个词、停顿 0.35 秒&lt;br/&gt;或遇到逗号就重译"]
+  S -- "句子结束" --> F["定稿通道（准）&lt;br/&gt;前 3 句上下文 + 术语表"]
+  D --> H["字幕中心&lt;br/&gt;稳定部分正常 · 可能变的末尾浅色&lt;br/&gt;定稿替换草稿"]
+  F --> H
+  H --> O["大屏字幕窗口&lt;br/&gt;始终置顶"]
+  H --> W["手机网页&lt;br/&gt;同一 Wi-Fi：服务器推送 (SSE)"]
+  H --> T["公网网址（可选）&lt;br/&gt;Cloudflare 快速隧道 · 每 0.7 秒轮询"]
+  H --> R["保存记录&lt;br/&gt;TXT + SRT"]
+      </pre>
+    </div>
+    <ol class="steps">
+      <li><b>识别。</b>麦克风和/或电脑声音在 CPU 上由流式英文模型和标点模型识别，与 Live Subtitle 完全相同，不上传。</li>
+      <li><b>纠正。</b>术语表规则（如 <code>mel kiss a deck =&gt; Melchizedek</code>）按整词、不区分大小写纠正识别错误。当前识别模型不支持热词，所以人名和术语也写进翻译提示词，让模型按上下文纠正。</li>
+      <li><b>断句。</b>在一段话里，句号、问号或叹号后面已有 2 个词且 0.5 秒不变，就算一句结束，立即送去定稿通道。</li>
+      <li><b>草稿通道。</b>句子还在说时，每多 2 个词、停顿 0.35 秒或遇到逗号就整句重译（默认 Claude Haiku 5.5，不开思考）。每种语言同时最多一个草稿请求，回来后立即用最新原文发下一个，网络慢也不会积压。两次草稿一致的部分正常显示，末尾还可能变的部分浅色显示。</li>
+      <li><b>定稿通道。</b>句子结束后，结合前 3 句定稿和术语表再译一次（默认 Claude Opus 5.5），替换草稿。新译文只有不短于旧译文时才替换，字幕不会忽长忽短。</li>
+      <li><b>显示和分享。</b>字幕中心同时驱动大屏字幕、手机网页和记录。同一 Wi-Fi 的手机以推送方式接收更新；经公网网址时每 0.7 秒询问一次变化。</li>
+    </ol>
+
+    <h2><span class="num">03</span>设计决定与测试发现</h2>
+    <table class="data">
+      <thead><tr><th>问题</th><th>调查结果</th><th>决定</th></tr></thead>
+      <tbody>
+        <tr><td>翻译要快，也要准</td><td>强模型结合上下文翻译准确，但跟不上讲话速度；只用快模型错误较多</td><td>双通道：说话时快速出草稿，每句结束时校正定稿</td></tr>
+        <tr><td>人名和圣经术语识别错误</td><td>当前识别模型没有对应的词表文件，热词功能用不了</td><td>识别纠正规则（<code>错 =&gt; 对</code>）+ 把人名和术语写进翻译提示词</td></tr>
+        <tr><td>手机不在同一个 Wi-Fi</td><td>比较了四个方案（Cloudflare 快速隧道、Cloudflare 固定网址、云端中转、路由器端口转发）</td><td>Cloudflare 快速隧道：免费、不需要账号、不改路由器；每次网址随机</td></tr>
+        <tr><td>经快速隧道推送</td><td>实测：任何流式推送响应（包括最简单的标准 SSE 服务器，QUIC 和 HTTP/2 都试过）40 秒内都收不到数据；普通请求正常，澳洲本机往返约 280 毫秒</td><td>公网网页每 0.7 秒轮询一次、只取变化；同一 Wi-Fi 仍是即时推送</td></tr>
+        <tr><td>公网网址出现太早</td><td>网址一出现就打开，可能让手机的 DNS 缓存记成“找不到”</td><td>隧道连接注册后再等 5 秒才显示；断开自动重连（3 秒起，最长 60 秒）</td></tr>
+        <tr><td>出错（密钥错、断网）</td><td>全速重试会向服务商狂发请求</td><td>出错后草稿暂停 3 秒；错误原因显示在设置页</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:14px">开发中已验证（64 位和 32 位）：用录音代替麦克风、配合测试引擎跑完整流程——草稿逐词更新、浅色末尾、每句一次定稿；用本地模拟的 Claude 和 OpenAI 服务器核对请求格式（草稿/定稿模型、流式、模型拒绝参数后自动重试、密钥错误处理）；本机打开手机网页；真实 Cloudflare 快速隧道经互联网打开，包括 Cloudflare 限流后自动重试成功；程序退出或被强制结束时 cloudflared 一起结束；TXT 和 SRT 记录。</p>
+    <p class="muted" style="font-size:14px"><b>尚未测试：</b>使用真实 API 密钥的真实翻译（实际速度和费用）、真实手机在局域网内扫码（含防火墙规则）、真实麦克风、在新电脑上运行安装包。下面的费用是估算，不是实测。</p>
+
+    <h2><span class="num">04</span>使用方法</h2>
+    <ol class="steps">
+      <li><b>安装。</b>可勾选“允许同一网络的手机打开字幕网页”——只为 LiveTranslate.exe 添加一条 Windows 防火墙规则，卸载时删除。</li>
+      <li><b>翻译设置页</b>：选择大屏字幕语言（默认简体中文）和手机端其他语言。为两个通道各选引擎和模型，也可以关掉一个（只开草稿最便宜；只开定稿则每句说完才出译文）。填写 API 密钥——在本机用 Windows DPAPI 加密保存，只发送给对应服务商——然后点“测试翻译”。</li>
+      <li><b>术语表页</b>：填写场景说明（默认：教会讲道/礼拜，圣经用语用和合本译名），每行一条规则。</li>
+      <li><b>语音识别、字幕显示、字幕样式页</b>：与 Live Subtitle 相同——选择麦克风和/或电脑声音、屏幕和位置、样式。打开“显示英文原文”，设置行数和字号。</li>
+      <li><b>手机观看页</b>：打开后显示网址和二维码。Wi-Fi 以外的人观看，再打开“允许外网观看”，约 10 秒后得到 <code>https://….trycloudflare.com</code> 网址。任何拿到网址的人都能看字幕，每次开启网址都会变。</li>
+      <li><b>关闭窗口</b>后程序在右下角托盘继续运行；右键图标 →“退出”才关闭程序。</li>
+    </ol>
+    <p><b>费用（按讲道粗估，未实测）：</b>草稿用 Haiku 5.5 每小时约 0.1–0.3 美元；定稿用 Opus 5.5 每小时约 1–2 美元；每多一种语言再加一份。</p>
+    <p><b>隐私：</b>声音只在本机识别，不上传；识别出的英文文字会发给你选择的翻译服务商；记录只保存在本机（默认在“文档\Live Translate”）。</p>
+    <p class="muted" style="font-size:14px">独立工具：不是 Anthropic、OpenAI、DeepSeek、DeepL 或 Cloudflare 的产品，与它们没有隶属关系。这些服务通过你自己的账户使用，并受其条款约束。</p>
+
+    <section class="related" data-optional>
+      <h2><span class="num">05</span>使用这个工具的分析</h2>
+      <div data-render="tool-analyses" data-id="live-translate"></div>
+    </section>
+
+    <section class="related">
+      <h2><span class="num">06</span>更新日志</h2>
+      <ul class="changelog">
+        <li><span class="v">v1.0.0</span> · 2026 年 12 月 6 日——首次公开发布：64 位和 32 位安装包。</li>
+      </ul>
+
+      <h3>组件</h3>
+      <ul>
+        <li>语音识别：<a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a>，NVIDIA NeMo FastConformer 流式英文模型（CC-BY-4.0）和标点模型 · 音频：<a href="https://github.com/naudio/NAudio">NAudio</a>。</li>
+        <li>翻译：Anthropic 官方 C# SDK（Claude）；OpenAI Responses API；DeepSeek 和兼容服务用 Chat Completions；DeepL。</li>
+        <li>公网网址：Cloudflare 官方签名发布的 <code>cloudflared</code> 2026.12.0（Apache-2.0），已核对校验码 · 二维码：QRCoder。</li>
+        <li>C# · .NET 8 · WPF（运行库已包含）· 安装程序由 Inno Setup 制作。</li>
+      </ul>
+      <h3>问题反馈</h3>
+      <p>发现问题？<a href="https://github.com/ozatlas/ozatlas.github.io/issues">在 GitHub 上提交 Issue</a>。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div><b style="color:#e6edf6">OzAtlas</b> · 遥感、空间建模与实用工具。<br>© <span data-year></span> OzAtlas</div>
+      <nav>
+        <a href="../../../zh/index.html" data-x="home">首页</a>
+        <a href="../../../zh/analysis/index.html" data-x="analysis">研究</a>
+        <a href="../../../zh/tools/index.html" data-x="tools">工具</a>
+        <a href="../../../zh/about/index.html" data-x="about">关于</a>
+        <a href="https://github.com/ozatlas">GitHub</a>
+        <a href="../../../zh/about/index.html#disclaimer">免责声明</a>
+        <a href="../../../zh/about/index.html#privacy">隐私说明</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../../assets/js/content.js?v=202612061618"></script>
+  <script src="../../../assets/js/render.js?v=202612061618"></script>
+  <script src="../../../assets/js/main.js?v=202612061618"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) mermaid.initialize({
+      startOnLoad: true, theme: 'base', flowchart: { htmlLabels: true },
+      themeVariables: {
+        background: '#0d1320', primaryColor: '#131b2c', primaryBorderColor: '#38d0ff', primaryTextColor: '#e6edf6',
+        secondaryColor: '#131b2c', tertiaryColor: '#0d1320', lineColor: '#93a1b5', textColor: '#e6edf6',
+        fontFamily: 'Segoe UI, Microsoft YaHei, Arial, sans-serif', fontSize: '14px'
+      }
+    });
+  </script>
+</body>
+</html>
