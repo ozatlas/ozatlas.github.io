@@ -59,8 +59,8 @@ window.OZ = {
                  desc: { en: "Testing where vegetation models go wrong — and finding out why.",
                          zh: "检验植被模型在哪里出错，并找出原因。" } },
     education: { en: "Education research & NLP", zh: "教育研究与自然语言处理",
-                 desc: { en: "Open tools from fifteen years of educational research management: language models and bibliometrics for Chinese education data.",
-                         zh: "来自十五年教育科研管理工作的开源工具：用大语言模型和文献计量方法分析中文教育数据。" } }
+                 desc: { en: "Open tools that apply language models and bibliometrics to Chinese education data.",
+                         zh: "用大语言模型和文献计量方法分析中文教育数据的开源工具。" } }
   },
 
   /* ---------- Research outputs 研究成果 ----------
