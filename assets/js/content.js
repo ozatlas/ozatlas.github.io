@@ -41,7 +41,8 @@ window.OZ = {
     orcid:    "https://orcid.org/0009-0008-1880-293X",
     github:   "https://github.com/lofophil",
     linkedin: "https://www.linkedin.com/in/fei-liu-766a013b2",
-    datacite: "https://commons.datacite.org/orcid.org/0009-0008-1880-293X"
+    datacite: "https://commons.datacite.org/orcid.org/0009-0008-1880-293X",
+    kofi:     "https://ko-fi.com/ozatlas"     /* optional tips for the free tools — the only official support link */
   },
 
   /* ---------- Research themes 研究方向 ---------- */

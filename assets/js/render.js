@@ -15,11 +15,15 @@
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
           version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.',
+          supportNote: 'Free software · support is optional', supportBtn: 'Support on Ko-fi',
+          thanks: 'Thanks for downloading — your download has started. The tool is free; if it helps you, you can buy me a coffee.',
           theme: 'Theme', type: 'Type', area: 'Study area', firstAuthor: 'First author', paperBtn: 'Paper', codeBtn: 'Code', archiveBtn: 'Archive (DOI)',
           types: { paper: 'Journal article', software: 'Research software', code: 'Code' } },
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
           version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。',
+          supportNote: '免费软件 · 自愿支持', supportBtn: '在 Ko-fi 支持',
+          thanks: '感谢下载，下载已经开始。软件免费；如果它帮到你，可以请我喝杯咖啡。',
           theme: '方向', type: '类型', area: '研究区', firstAuthor: '第一作者', paperBtn: '论文', codeBtn: '代码', archiveBtn: '存档（DOI）',
           types: { paper: '期刊论文', software: '研究软件', code: '代码' } }
   }[lang];
@@ -327,6 +331,21 @@
         else if (k === 'platforms') f.textContent = (t.platforms || []).map(function (p) { return L(OZ.platforms[p]) || p; }).join(' · ');
         else if (k === 'download') f.setAttribute('href', t.download || '#');
       });
+      /* optional Ko-fi link under the download buttons; after a download click it turns into a thank-you line.
+         The download itself is never delayed or blocked. */
+      var kofi = OZ.profile.kofi; if (!kofi) return;
+      var box = document.createElement('div'); box.className = 'support-note';
+      box.innerHTML = '<span class="msg">' + esc(UI.supportNote) + '</span>' +
+        '<a class="btn btn-ghost btn-sm kofi" href="' + kofi + '" rel="noopener">☕ ' + esc(UI.supportBtn) + ' ↗</a>';
+      el.appendChild(box);
+      el.querySelectorAll('a[href*="/releases/download/"]').forEach(function (a) {
+        a.addEventListener('click', function () { box.classList.add('thanks'); box.querySelector('.msg').textContent = UI.thanks; });
+      });
+    },
+    /* About page: Ko-fi button */
+    support: function (el) {
+      var kofi = OZ.profile.kofi; if (!kofi) return hideOptional(el);
+      el.innerHTML = '<a class="btn btn-primary btn-sm" href="' + kofi + '" rel="noopener">☕ ' + esc(UI.supportBtn) + ' ↗</a>';
     }
   };
 
