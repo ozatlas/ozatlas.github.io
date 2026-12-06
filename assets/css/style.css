@@ -230,6 +230,9 @@ table.data td.num { text-align: right; font-family: var(--mono); }
 .support-note.thanks { color: var(--text); }
 .support-note.thanks .msg::before { content: "✓ "; color: var(--cyan); font-weight: 700; }
 .support-note.thanks .kofi { border-color: var(--amber); color: var(--amber); }
+.tool-card-full .support-note { margin-top: 2px; padding-top: 12px; font-size: 13px; animation: note-in .35s ease; }
+.support-note[hidden] { display: none; }
+@keyframes note-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 .changelog { list-style: none; padding-left: 0 !important; }
 .changelog li { border-left: 2px solid var(--border-strong); padding: 0 0 14px 16px; position: relative; }
 .changelog li::before { content: ""; position: absolute; left: -6px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 10px rgba(56,208,255,.6); }

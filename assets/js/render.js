@@ -84,7 +84,14 @@
       (hl.length ? '<ul class="highlights">' + hl.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') +
       '<div class="tool-card-foot"><span class="meta">' + UI.version + esc(t.version || '') + ' · ' + fmtDate(t.date) + '</span>' +
         '<span class="actions" style="margin:0"><a class="btn btn-ghost btn-sm" href="' + toolUrl(t.id) + '">' + UI.details + ' →</a>' +
-        (t.download ? '<a class="btn btn-primary btn-sm" href="' + t.download + '">' + UI.download + ' ↓</a>' : '') + '</span></div></div>';
+        (t.download ? '<a class="btn btn-primary btn-sm" href="' + t.download + '">' + UI.download + ' ↓</a>' : '') + '</span></div>' +
+      (t.download && OZ.profile.kofi ? supportNote(true) : '') + '</div>';
+  }
+  /* optional Ko-fi line; on tool pages it is always shown, on tool cards it appears after a download click */
+  function supportNote(afterClick) {
+    return '<div class="support-note' + (afterClick ? ' thanks' : '') + '"' + (afterClick ? ' hidden' : '') + '><span class="msg">' +
+      esc(afterClick ? UI.thanks : UI.supportNote) + '</span><a class="btn btn-ghost btn-sm kofi" href="' + OZ.profile.kofi + '" rel="noopener">☕ ' +
+      esc(UI.supportBtn) + ' ↗</a></div>';
   }
   function grid(html) { return html ? '<div class="grid">' + html + '</div>' : '<div class="empty">' + UI.noResults + '</div>'; }
   function hideOptional(el) { var box = el.closest('[data-optional]'); if (box) box.style.display = 'none'; }
@@ -292,6 +299,12 @@
         if (window.ozReveal) window.ozReveal();
       }
       fp.addEventListener('change', draw); draw();
+      /* Download on a card: the file downloads as usual and the card shows a thank-you line with the Ko-fi button */
+      el.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href*="/releases/download/"]'); if (!a) return;
+        var note = a.closest('.tool-card-full') && a.closest('.tool-card-full').querySelector('.support-note');
+        if (note) note.hidden = false;
+      });
     },
     // On an analysis page: topic + region tags
     tags: function (el) {
@@ -334,10 +347,8 @@
       /* optional Ko-fi link under the download buttons; after a download click it turns into a thank-you line.
          The download itself is never delayed or blocked. */
       var kofi = OZ.profile.kofi; if (!kofi) return;
-      var box = document.createElement('div'); box.className = 'support-note';
-      box.innerHTML = '<span class="msg">' + esc(UI.supportNote) + '</span>' +
-        '<a class="btn btn-ghost btn-sm kofi" href="' + kofi + '" rel="noopener">☕ ' + esc(UI.supportBtn) + ' ↗</a>';
-      el.appendChild(box);
+      var tmp = document.createElement('div'); tmp.innerHTML = supportNote(false);
+      var box = tmp.firstChild; el.appendChild(box);
       el.querySelectorAll('a[href*="/releases/download/"]').forEach(function (a) {
         a.addEventListener('click', function () { box.classList.add('thanks'); box.querySelector('.msg').textContent = UI.thanks; });
       });
