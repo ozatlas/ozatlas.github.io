@@ -1,9 +1,10 @@
 {
  "note": "自动同步记录，请勿修改",
  "files": {
-  "zh/research/05-c-factor/index.html": "de0a50728b777f41301f2f6b0da1e67f3101e88b",
-  "research/05-c-factor/index.html": "957d79d48db72983f0b413b013a4133901d3c4d9",
-  "zh/research/index.html": "ea387c4103028069272c53834f1a76a134acc05e",
-  "research/index.html": "46fe19c265bf978f63c47301acade28e0902b77c"
+  "zh/research/05-c-factor/index.html": "e279721b7eaf7f85198fcb1aa54856e578972e30",
+  "research/05-c-factor/index.html": "ab2d4bdb8304977ac5360de48fe78a14ec709557",
+  "zh/research/index.html": "eeeee8c2ca5160e61cdaabcefdf3a9f9db874ed6",
+  "research/index.html": "72ffe8a39ac314b82416431344d74e9fc3c15de1",
+  "assets/js/aiwf.js": "ad184419e39fcf45d256221d988d3c3e035c5013"
  }
 }
