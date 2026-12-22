@@ -42,7 +42,7 @@ window.OZ = {
     github:   "https://github.com/lofophil",
     linkedin: "https://www.linkedin.com/in/fei-liu-766a013b2",
     datacite: "https://commons.datacite.org/orcid.org/0009-0008-1880-293X",
-    email:    "",    /* shown on Home, Research, About and in the footer; empty = hidden */
+    email:    "lofocdut@gmail.com",    /* shown on Home, Research, About and in the footer; empty = hidden */
     kofi:     "https://ko-fi.com/ozatlas"     /* optional tips for the free tools — the only official support link */
   },
 
