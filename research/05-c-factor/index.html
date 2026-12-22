@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Continuing the NSW monthly C-factor after MODIS updates cease — OzAtlas</title>
+  <meta name="description" content="After MODIS updates cease, which data can continue the NSW monthly C-factor? How large is the bias after replacement, and how does it affect conclusions…">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OzAtlas">
+  <meta property="og:title" content="Continuing the NSW monthly C-factor after MODIS updates cease — OzAtlas">
+  <meta property="og:description" content="After MODIS updates cease, which data can continue the NSW monthly C-factor? How large is the bias after replacement, and how does it affect conclusions…">
+  <meta property="og:url" content="https://ozatlas.github.io/research/05-c-factor/">
+  <link rel="canonical" href="https://ozatlas.github.io/research/05-c-factor/">
+  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/research/05-c-factor/">
+  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/research/05-c-factor/">
+  <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../" data-section="analysis">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+      <button class="nav-toggle" aria-expanded="false">Menu</button>
+      <nav class="nav">
+        <a href="../../index.html" data-section="home">Home</a>
+        <a href="../../analysis/index.html" data-section="analysis">Research</a>
+        <a href="../../tools/index.html" data-section="tools">Tools</a>
+        <a href="../../about/index.html" data-section="about">About</a>
+      </nav>
+      <a class="lang-switch" href="../../zh/research/05-c-factor/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </div>
+  </header>
+  <main>
+    <article class="article">
+      <div class="breadcrumb"><a href="../index.html">Research projects</a> / C-Factor Continuity Analysis</div>
+      <h1>Continuing the NSW monthly C-factor after MODIS updates cease</h1>
+      <div class="byline"><span>C-Factor Continuity Analysis</span><span>In progress, 4 of 23 steps completed</span><a href="https://github.com/lofophil/research/tree/HEAD/projects/05_C_Factor">GitHub: code, run records and review notes (in Chinese)</a></div>
+      <div class="note">This page is updated automatically and translated from Chinese by AI. The research is in progress and may change; please do not cite results before final acceptance.</div>
+      <h2>1 Core questions</h2>
+<p><strong>Main question</strong>: After MODIS updates cease, which data can continue the NSW monthly C-factor? How large is the bias after replacement, and how does it affect conclusions about hillslope erosion?</p>
+<ul>
+<li><strong>Q1</strong>: How much of the bias is contributed by the source change and how much by resolution?</li>
+<li><strong>Q2</strong>: How should the series be joined so that no spurious trend is produced while the post-drought recovery signal is retained?</li>
+<li><strong>Q3</strong>: In which regions would the erosion conclusions change, making replacement unsuitable?</li>
+</ul>
+<p>This paper does not rank sensors by accuracy.</p>
+<h2>2 Research objectives</h2>
+<ol>
+<li><strong>Screen data</strong> (main question): identify data that can continue the MODIS V310 fractional cover.</li>
+<li><strong>Compare biases</strong> (Q1): first reproduce the SEED C-factor, then quantify the effects of the source change and of resolution separately.</li>
+<li><strong>Test joining methods</strong> (Q2): compare direct splicing, linear correction and non-linear correction.</li>
+<li><strong>Analyse impacts</strong> (Q3): quantify changes in erosion amount, area exceeding the threshold and hotspot locations, and identify primary and backup data sources and areas where replacement is not applicable.</li>
+</ol>
+<h2>3 Research content</h2>
+<p><strong>Content 1: Screen data.</strong> Check each candidate against six criteria to produce a data inventory and a MODIS dependence level for each candidate. Current results are below; month-by-month missing data have not yet been calculated.</p>
+<div style="overflow-x:auto"><table class="data">
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Continuing updates</th>
+<th>Monthly statewide coverage</th>
+<th>Total cover</th>
+<th>Common period with V310</th>
+<th>Does not require current-period MODIS</th>
+<th>Publicly available</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://eo-data.csiro.au/remotesensing/landsat-s2-fc/">CSIRO fusion product</a>, 30 m</td>
+<td>Yes, already to 2026-11</td>
+<td>Monthly, missing data to be checked</td>
+<td>Available</td>
+<td>From 2016-01, sufficient</td>
+<td>Not determined</td>
+<td>Yes, licence not stated</td>
+</tr>
+<tr>
+<td><a href="https://knowledge.dea.ga.gov.au/data/product/dea-fractional-cover-landsat/">DEA Fractional Cover</a>, 30 m</td>
+<td>Yes</td>
+<td>Requires monthly compositing, missing data to be checked</td>
+<td>Available</td>
+<td>From 1986, sufficient</td>
+<td><a href="https://knowledge.dea.ga.gov.au/data/product/dea-surface-reflectance-nbart-landsat-9-oli-tirs/">No, auxiliary dependence</a></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><a href="https://cmr.earthdata.nasa.gov/search/collections.umm_json?short_name=VJ*43IA4&amp;options%5Bshort_name%5D%5Bpattern%5D=true">VIIRS</a>, 500 m</td>
+<td>Yes</td>
+<td>As above</td>
+<td>Requires modelling</td>
+<td>From 2018-01, sufficient</td>
+<td><a href="https://www.umb.edu/spectralmass/viirs-user-guides-c1-and-c2/introduction/">Not determined</a></td>
+<td>Yes, login required</td>
+</tr>
+<tr>
+<td><a href="https://hls.gsfc.nasa.gov/algorithms/">HLS</a>, 30 m, fallback</td>
+<td>Yes</td>
+<td>As above</td>
+<td>Requires retrieval</td>
+<td>From 2015-11, sufficient</td>
+<td>Yes</td>
+<td>Yes, login required</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Fusion product</strong>: The inputs are Landsat 5/7/8 and Sentinel-2A/2B Collection 3 reflectance from Geoscience Australia (GA), composited by medoid (<a href="https://ows.csiro.easi-eo.solutions/wms?service=WMS&amp;version=1.3.0&amp;request=GetCapabilities">layer description</a>). The description does not mention MODIS, but the upstream directional correction uses MCD43A1; the indirect dependence is inferred.</li>
+<li><strong>DEA</strong>: It uses the same GA upstream, so the two cannot serve as independent validation of each other.</li>
+<li><strong>VIIRS (formal candidate at the same scale)</strong>: A fractional cover model is built with VJ143IA4 (NOAA-20), using 2018–2021 for fitting, 2022–2023 for model selection and 2024-01 to 2026-11 for testing. VJ243IA4 (NOAA-21) starts from 2023-02-10 and is tested only for whether it can take over. VNP43 ceased on 2026-11-02 and is used only as a historical comparison. The model uses V310 as its training target, so closeness to V310 is a result of training; it can only indicate consistency and cannot show that VIIRS is better than the 30 m candidates.</li>
+<li><strong>HLS</strong>: Activated if GA confirms that there is no replacement arrangement. Its directional correction uses fixed coefficients, and its ozone and water vapour data changed from MODIS to VIIRS in 2024-05.</li>
+</ul>
+<p><strong>Content 2: Compare biases.</strong> First calculate C using V310 and the method of <a href="https://doi.org/10.1071/SR13297">Yang (2014)</a> and compare it with the SEED rasters; if it cannot be reproduced, describe the gap and report only method sensitivity in the rest of the paper. The published formulas are inconsistent: the <a href="https://www.mdpi.com/2072-4292/12/22/3805">2020 paper</a> multiplies by the current month's share of rainfall erosivity, whereas the <a href="https://www.mdpi.com/2072-4292/14/21/5437">2022 paper</a> does not include this term, so the formula must be selected before the candidates are compared. Each 30 m candidate is calculated twice over the same months and valid pixels: A, aggregate fractional cover first and then calculate C; B, calculate C at 30 m first and then aggregate. A minus V310 is the source-change effect, and B minus A is the resolution effect. For VIIRS, only the source-change effect is calculated, not the resolution effect. &quot;Source change&quot; includes the combined effects of sensor, retrieval algorithm and compositing method. Differences between the old and new versions of V310 are listed separately. This yields biases stratified by season, land use and fractional cover. Accuracy is evaluated only with Australian ground sites not used in modelling; if no such sites can be identified, no improvement in accuracy is claimed.</p>
+<p><strong>Content 3: Test joining methods.</strong> Set multiple hypothetical switch months within the common period, fit the corrections using only pre-switch data, and then compare the results with the unswitched V310 series. This yields the errors of the three methods in step changes, trend direction and post-drought recovery, together with the conditions under which each is applicable.</p>
+<p><strong>Content 4: Analyse impacts.</strong> Hold R, K, LS and P fixed (P is provisionally set to 1, which is an assumption), change only C, and calculate erosion amounts for the whole state. This yields the area exceeding the threshold, the area crossing the threshold after the source change and a hotspot change map, which form the basis for recommending data sources.</p>
+<h2>4 Key hypotheses and innovations</h2>
+<p><strong>Hypotheses</strong></p>
+<ol>
+<li>The source-change bias varies with season and land use and is largest in low-cover periods. The hypothesis is rejected if there are no discernible differences between groups, or if the largest bias does not occur in low-cover periods. The formula itself amplifies errors in low-cover periods, so both the fractional cover bias and the C bias must be tested.</li>
+<li>Even when the statewide mean bias is very small, spurious trends will still appear locally. The hypothesis is rejected if the post-switch trends in all subregions are consistent with the unswitched series.</li>
+<li>A change in resolution will alter the area and location of high-erosion zones. The hypothesis is rejected if the change does not exceed the difference between the old and new versions of V310. By derivation from the formula, the mean C of B will not be lower than that of A, so only the size and location of the change are tested.</li>
+</ol>
+<p><strong>Innovations</strong></p>
+<ol>
+<li>Separate the effects of source change and resolution, and carry the calculation through to the erosion conclusions. Among similar studies, the 2020 paper cited above used three sensors but did not provide statistics on C-factor differences; a <a href="https://www.mdpi.com/2072-4292/18/24/4429">study in Northeast China</a> compared multiplying the factors first with averaging them first, and did not test the aggregation order for fractional cover.</li>
+<li>Test the C-factor series using hypothetical switches with a complete reference. A <a href="https://arxiv.org/html/2611.02212v1">study of the transition from MODIS to Sentinel-3</a> pointed out that consistency in the common period and continuity after splicing should be evaluated separately, but did not carry out this type of test.</li>
+<li>Make the candidate data's own dependence on MODIS a condition for recommendation.</li>
+</ol>
+<p>A small number of searches found no studies of the same kind. &quot;First&quot; and &quot;for the first time&quot; are <strong>not verified</strong> and will not be used until the literature review is complete.</p>
+<h2>5 Supplementary notes on data, validation and scope</h2>
+<p><strong>Validation</strong></p>
+<ul>
+<li>MODIS is used only to evaluate consistency; accuracy is evaluated only with Australian ground sites not used in modelling, with the <a href="https://portal.tern.org.au/metadata/TERN/24a40c29-0d7c-4fe8-bdde-9c4ea495bfb8">SLATS transects</a> as the candidate.</li>
+</ul>
+<p><strong>Scope</strong>: Calculations cover the whole of NSW. The following are excluded: SLMI, future climate scenarios, other SEED products, gully erosion and channel sediment transport, areas outside the state, and new field sampling. All differences from the base document follow the H1 comments; see brief.json.</p>
+<h2>6 Acceptance criteria</h2>
+<ul>
+<li>AC1: The data inventory lists the version, resolution, time period, compositing rules, missing data and evidence for the six criteria. MODIS dependence has three levels: no current-period dependence, auxiliary dependence and direct dependence. Candidates with auxiliary or undetermined dependence can only be &quot;conditionally recommended&quot; and must not be called independent long-term replacements; those with direct dependence are not recommended.</li>
+<li>AC2: The baseline reproduction provides statewide month-by-month difference maps and an error table, and is judged against frozen thresholds; if it does not pass, the whole paper reports only method sensitivity.</li>
+<li>AC3: For the same months and valid pixels, the source-change, resolution and total differences are given for the 30 m candidates, with the first two summing to the total difference; for VIIRS, only the source-change effect is calculated, not the resolution effect; V310 version differences are listed separately.</li>
+<li>AC4: The test years and catchments are not used in modelling or tuning; error thresholds are determined from historical version differences and ground-site errors, and are frozen before the test or switch results are first viewed; no claim is made that operational standards are met.</li>
+<li>AC5: Biases and trends are reported by season, land use and fractional cover, and each of the three hypotheses is judged individually; if there are no qualifying sites, no improvement in accuracy is claimed.</li>
+<li>AC6: The three joining methods are compared at no fewer than 3 hypothetical switch months (in different seasons and including a post-drought recovery period), and the three types of test results are reported with the unswitched V310 series as the reference.</li>
+<li>AC7: With R, K, LS and P held fixed, the following are provided: erosion amount, area exceeding the threshold (annual erosion above 0.5 t/ha, with 0.2 t/ha also used for sensitivity analysis), area crossing the threshold after the source change, and changes in hotspot locations. On this basis, primary and backup data sources and areas where replacement is not applicable are listed; if no product qualifies, this is stated plainly.</li>
+<li>AC8: Deliverables are an English paper (DOCX, PDF, Markdown), figures and tables, code and data cards, review and reproduction reports, and a submission package; the main results are independently reproduced by another role, and claims such as &quot;first&quot; are supported by search records.</li>
+</ul>
+<h2>7 Main risks and matters to be decided</h2>
+<ol>
+<li><strong>MODIS dependence.</strong> There are three levels: no current-period dependence, auxiliary dependence and direct dependence. Candidates with auxiliary or undetermined dependence can only be &quot;conditionally recommended&quot; and must not be called independent long-term replacements; those with direct dependence are not recommended. No replacement arrangement for the directional correction was seen in the titles of GA's 2026 <a href="https://knowledge.dea.ga.gov.au/tech-alerts/">technical alerts</a>.
+<strong>Phil</strong> to confirm future arrangements with CSIRO and GA, and to ask whether the fusion product already incorporates Landsat 9 and Sentinel-2C.</li>
+<li><strong>Whether to request the 2016–2023 monthly C rasters and processing notes from SEED.</strong> The only public monthly rasters found are for <a href="https://datasets.seed.nsw.gov.au/dataset/2024-monthly-cfactor">2024</a>, <a href="https://datasets.seed.nsw.gov.au/dataset/2025-monthly-cfactor">January–September 2025</a> and <a href="https://datasets.seed.nsw.gov.au/dataset/2026-monthly-cfactor">January–October 2026</a>, 31 months in total, all within the test period.
+<strong>Recommended</strong>: request them. If they cannot be obtained, use the <a href="https://datasets.seed.nsw.gov.au/dataset/annual-cfactor">annual C</a> to select the formula, then check it once against these 31 months, without making adjustments on that basis. The annual C may have been calculated from annual mean fractional cover, so it can only partly test the monthly formula.</li>
+<li><strong>Exceedance threshold.</strong> No official error tolerance for the product was found. <strong>Recommended</strong>: use annual erosion of 0.5 t/ha as the main threshold, for which the wording in <a href="https://www.soe.epa.nsw.gov.au/all-themes/land/soil-condition-2024">NSW State of the Environment 2024</a> is &quot;arguably the tolerable erosion rate&quot;; use 0.2 t/ha, from Bui et al. (2011), for sensitivity analysis, and cite it only after checking the original text. Both are erosion limits, not error tolerances. Error thresholds are determined from historical version differences and ground-site errors, and are frozen before the test results are viewed; no claim is made that operational standards are met.</li>
+<li><strong>Who downloads the VIIRS data.</strong> Downloading requires a <a href="https://nasa.github.io/LPDAAC-Data-Resources/guides/bulk_download_using_wget.html">NASA Earthdata account</a>, and the pipeline cannot register accounts or use credentials. <strong>Recommended</strong>: Phil downloads the data and places them in 01_Raw_Data. Without these data, VIIRS can only complete the criteria screening, and no bias results can be obtained.</li>
+</ol>
+<h2>8 Direction approval comments</h2>
+<p>Data that require login, such as VIIRS, are to be downloaded by the download program on the local machine using the account I have linked, and I do not need to download them manually; in all other respects, the research direction document prevails.</p>
+
+      
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container"><div><b style="color:#e6edf6">OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>© <span data-year></span> OzAtlas</div></div></footer>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>
