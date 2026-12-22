@@ -173,7 +173,7 @@
 
   var R = {
 
-    /* Research and course pages: everything the sync has published, right under the menu */
+    /* Research and course pages: everything the sync has published, right after the introduction */
     synced: function (el) {
       var kind = el.getAttribute('data-from');
       synced(kind).then(function (list) {
