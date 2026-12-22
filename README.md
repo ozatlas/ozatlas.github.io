@@ -12,6 +12,8 @@ analysis/index.html              Analysis list (filter by topic / region)
 analysis/<id>/index.html         One analysis — page + its figures in the same folder
 tools/index.html                 Tools list
 tools/<id>/index.html            One tool — details, screenshots, download (GitHub Releases)
+course/index.html                Courses (reads courses/index.html once the sync has written it)
+research/, courses/              Written by the daily AI Workflow sync, with assets/js/aiwf.js — do not add or edit files there
 about/index.html                 About, disclaimer, privacy
 zh/…                             Chinese version — same paths as English
 assets/css/style.css             Theme (dark tech style)

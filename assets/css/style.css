@@ -112,6 +112,8 @@ a.tag:hover { text-decoration: none; border-color: currentColor; }
 
 /* ---------- sections ---------- */
 .section { padding: 64px 0; }
+.section-top { padding: 36px 0 28px; }
+.section-top .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
 .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 26px; flex-wrap: wrap; }
 .section-head h2 { font-size: 28px; letter-spacing: -.01em; }
 .section-head .kicker { display: block; font-family: var(--mono); font-size: 12.5px; color: var(--muted); letter-spacing: .06em; margin-bottom: 4px; font-weight: 400; }

@@ -14,6 +14,7 @@
   var UI = {
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
+          email: 'Email', synced: { research: 'See the project list', courses: 'No courses have been published yet.' },
           version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.',
           supportNote: 'Free software · support is optional', supportBtn: 'Support on Ko-fi',
           thanks: 'Thanks for downloading — your download has started. The tool is free; if it helps you, you can buy me a coffee.',
@@ -21,6 +22,7 @@
           types: { paper: 'Journal article', software: 'Research software', code: 'Code' } },
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
+          email: '邮箱', synced: { research: '查看项目列表', courses: '还没有已发布的课程。' },
           version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。',
           supportNote: '免费软件 · 自愿支持', supportBtn: '在 Ko-fi 支持',
           thanks: '感谢下载，下载已经开始。软件免费；如果它帮到你，可以请我喝杯咖啡。',
@@ -142,7 +144,58 @@
   }
   function byResearch(a, b) { var o = { paper: 0, software: 1, code: 2 }; return (o[a.type] - o[b.type]) || byDate(a, b); }
 
+  /* ---------- content written by the daily sync (AI Workflow) ----------
+     The sync owns research/, courses/ and assets/js/aiwf.js. These blocks only read its list pages,
+     so new projects, papers and courses appear without editing this site. */
+  var syncedLists = {};
+  function folderNo(c) { var m = c.url.pathname.split('/').slice(-2)[0].match(/^\d+/); return m ? +m[0] : Infinity; }
+  function synced(kind) {
+    if (syncedLists[kind]) return syncedLists[kind];
+    var base = new URL(root + pre + kind + '/index.html', location.href);
+    return syncedLists[kind] = fetch(base).then(function (r) {
+      if (r.status === 404) return '';
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    }).then(function (html) {
+      var doc = new DOMParser().parseFromString(html, 'text/html');
+      return [].slice.call(doc.querySelectorAll('main a.card')).map(function (a) {
+        var text = function (q) { var n = a.querySelector(q); return n ? n.textContent.trim() : ''; };
+        return { url: new URL(a.getAttribute('href'), base), tag: text('.tag'), title: text('h3'), summary: text('p'), meta: text('.meta') };
+      }).filter(function (c) { return c.url.origin === base.origin && c.title; })
+        /* numbered project folders (05-c-factor): the highest number is the newest */
+        .sort(function (x, y) { var p = folderNo(x), q = folderNo(y); return p === q ? 0 : q > p ? 1 : -1; });
+    });
+  }
+  function syncedCard(c) {
+    return '<a class="card reveal" href="' + esc(c.url.href) + '">' + (c.tag ? '<div class="tags"><span class="tag">' + esc(c.tag) + '</span></div>' : '') +
+      '<h3>' + esc(c.title) + '</h3><p>' + esc(c.summary) + '</p><div class="meta"><span>' + esc(c.meta) + '</span></div></a>';
+  }
+
   var R = {
+
+    /* Research and course pages: everything the sync has published, right under the menu */
+    synced: function (el) {
+      var kind = el.getAttribute('data-from');
+      synced(kind).then(function (list) {
+        el.innerHTML = list.length ? grid(list.map(syncedCard).join('')) : '<div class="empty">' + UI.synced[kind] + '</div>';
+        if (window.ozReveal) window.ozReveal();
+        var t = document.querySelector('.pub.target'); if (t) t.scrollIntoView({ block: 'center' });
+      }).catch(function () {
+        el.innerHTML = '<div class="empty"><a href="' + root + pre + kind + '/index.html">' + UI.synced[kind] + '</a></div>';
+      });
+    },
+    /* Home: one item of each kind first (research, software, course), then more research and software */
+    'latest-synced': function (el) {
+      var n = +(el.getAttribute('data-limit') || 3);
+      var none = function () { return []; };
+      Promise.all([synced('research').catch(none), synced('courses').catch(none)]).then(function (got) {
+        var research = got[0].map(syncedCard), courses = got[1].map(syncedCard), tools = OZ.tools.slice().sort(byDate).map(toolCard), out = [];
+        for (var i = 0; out.length < n && i < n; i++) [research, tools, courses].forEach(function (k) { if (k[i]) out.push(k[i]); });
+        if (!out.length) return hideOptional(el);
+        el.innerHTML = grid(out.slice(0, n).join(''));
+        if (window.ozReveal) window.ozReveal();
+      });
+    },
 
     /* Home: featured research cards */
     'research-featured': function (el) {
@@ -212,6 +265,7 @@
     /* ORCID / GitHub / LinkedIn buttons */
     'profile-links': function (el) {
       var p = OZ.profile, out = [];
+      if (p.email) out.push('<a class="btn btn-ghost btn-sm" href="mailto:' + esc(p.email) + '">' + UI.email + ' · ' + esc(p.email) + '</a>');
       if (p.orcid) out.push('<a class="btn btn-ghost btn-sm" href="' + p.orcid + '">ORCID ↗</a>');
       if (p.datacite) out.push('<a class="btn btn-ghost btn-sm" href="' + p.datacite + '">DataCite ↗</a>');
       if (p.linkedin) out.push('<a class="btn btn-ghost btn-sm" href="' + p.linkedin + '">LinkedIn ↗</a>');
@@ -359,6 +413,13 @@
       el.innerHTML = '<a class="btn btn-primary btn-sm" href="' + kofi + '" rel="noopener">☕ ' + esc(UI.supportBtn) + ' ↗</a>';
     }
   };
+
+  /* aiwf.js adds published courses under the tools list; they have their own page now */
+  var extra = document.querySelector('body[data-section="tools"] #courses'); if (extra) extra.remove();
+
+  /* Email in the footer, next to GitHub */
+  var foot = document.querySelector('.site-footer nav');
+  if (foot && OZ.profile.email) foot.insertAdjacentHTML('beforeend', '<a href="mailto:' + esc(OZ.profile.email) + '">' + UI.email + '</a>');
 
   document.querySelectorAll('[data-render]').forEach(function (el) {
     var fn = R[el.getAttribute('data-render')];

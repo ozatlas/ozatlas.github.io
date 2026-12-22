@@ -3,8 +3,19 @@
 (function () {
   var body = document.body;
 
-  // Active nav item: <body data-section="home|analysis|tools|about">
+  // Active nav item: <body data-section="home|analysis|tools|courses|about">
   var section = body.getAttribute('data-section');
+  if (/\/courses\//.test(location.pathname)) section = 'courses';
+
+  // Pages written by the daily sync carry the older menu without Courses: add it here
+  var toolsLink = document.querySelector('.nav a[data-section="tools"]');
+  if (toolsLink && !document.querySelector('.nav a[data-section="courses"]')) {
+    var link = toolsLink.cloneNode(false);
+    link.setAttribute('href', toolsLink.getAttribute('href').replace('tools/index.html', 'course/index.html'));
+    link.setAttribute('data-section', 'courses');
+    link.textContent = document.documentElement.lang.indexOf('zh') === 0 ? '课程' : 'Courses';
+    toolsLink.after(link);
+  }
   document.querySelectorAll('.nav a[data-section]').forEach(function (a) {
     if (a.getAttribute('data-section') === section) a.classList.add('active');
   });
