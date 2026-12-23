@@ -4,6 +4,9 @@
   var OZ = window.OZ; if (!OZ) return;
   var tools = [];
   var courses = {};
+  tools.forEach(function (t) {  // a newer version of a tool that content.js describes
+    if (t.update) (OZ.tools || []).forEach(function (x) { if (x.id === t.id) ['summary', 'version', 'date', 'download'].forEach(function (k) { if (t[k]) x[k] = t[k]; }); });
+  });
   OZ.tools = (OZ.tools || []).concat(tools.filter(function (t) { return !(OZ.tools || []).some(function (x) { return x.id === t.id; }); }));
   var list = document.querySelector('[data-render="tools-list"]'), zh = document.documentElement.lang.indexOf('zh') === 0;
   if (!list || !courses.en) return;
