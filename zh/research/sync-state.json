@@ -1,10 +1,14 @@
 {
  "note": "自动同步记录，请勿修改",
  "files": {
-  "zh/research/05-c-factor/index.html": "205ab8bfd9a5dae51f0ed657f58342438395d217",
-  "research/05-c-factor/index.html": "fd50106922abf2c18347b785e683da31b965ac5a",
-  "zh/research/index.html": "22c1b3cd547abc13cfd098203c6d05c0370413dd",
-  "research/index.html": "0c2544b1231136fea289cbbc38040424747944c5",
-  "assets/js/aiwf.js": "ad184419e39fcf45d256221d988d3c3e035c5013"
+  "assets/js/aiwf.js": "ad184419e39fcf45d256221d988d3c3e035c5013",
+  "zh/research/05-c-factor/index.html": "c1a421afb855f091929944184467d8fcb72e6b99",
+  "research/05-c-factor/index.html": "4322b92a1431eb9e716c832110db7c8384317714",
+  "zh/research/05-c-factor/figures/region_cover_bias.png": "d4f6de09b8c333c05c9ebef7b4a607bbbab19f5f",
+  "zh/research/05-c-factor/figures/region_erosion.png": "a4a808d33e864f5021ed75f76ed840081f5818b0",
+  "zh/research/05-c-factor/figures/region_suitability.png": "4560ed866dcb9200ca2bd49bde71d94acaeba798",
+  "zh/research/05-c-factor/figures/region_threshold_crossing.png": "a11891923d1e317d287f80a10b976c609752e3fe",
+  "zh/research/index.html": "d431149b27caa13bd687371d251234aff78a6e51",
+  "research/index.html": "53c9ce2d969ccacd262f52d0676c26ce245978cf"
  }
 }
