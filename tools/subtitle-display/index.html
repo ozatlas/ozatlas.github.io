@@ -1,204 +1,219 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Subtitle Display — OzAtlas</title>
-  <meta name="description" content="Shows a Sunflower session’s live English transcript and translation as YouTube-style captions on top of any window. Free for Windows.">
-  <meta name="theme-color" content="#070b14">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="OzAtlas">
-  <meta property="og:title" content="Subtitle Display — OzAtlas">
-  <meta property="og:description" content="Shows a Sunflower session’s live English transcript and translation as YouTube-style captions on top of any window. Free for Windows.">
-  <meta property="og:image" content="https://ozatlas.github.io/assets/img/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="OzAtlas — Philip: remote sensing research, open code and free tools, with a globe of the study areas">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:url" content="https://ozatlas.github.io/tools/subtitle-display/">
-  <link rel="canonical" href="https://ozatlas.github.io/tools/subtitle-display/">
-  <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/subtitle-display/">
-  <link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/subtitle-display/">
-  <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=202612221900">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subtitle Display — OzAtlas</title>
+<meta name="description" content="Shows Sunflower's live English transcript and translation as desktop subtitles, and as a transparent source in OBS. Free for Windows.">
+<meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OzAtlas">
+<meta property="og:title" content="Subtitle Display — OzAtlas">
+<meta property="og:description" content="Shows Sunflower's live English transcript and translation as desktop subtitles, and as a transparent source in OBS. Free for Windows.">
+<meta property="og:image" content="https://ozatlas.github.io/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OzAtlas — Philip: remote sensing research, open code and free tools, with a globe of the study areas">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://ozatlas.github.io/tools/subtitle-display/">
+<link rel="canonical" href="https://ozatlas.github.io/tools/subtitle-display/">
+<link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/subtitle-display/">
+<link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/subtitle-display/">
+<link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=202612221900">
 </head>
 <body data-root="../../" data-section="tools">
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
-      <button class="nav-toggle" aria-expanded="false">Menu</button>
-      <nav class="nav">
-        <a href="../../index.html" data-section="home">Home</a>
-        <a href="../../analysis/index.html" data-section="analysis">Research</a>
-        <a href="../../tools/index.html" data-section="tools">Tools</a>
-        <a href="../../course/index.html" data-section="courses">Courses</a>
-        <a href="../../about/index.html" data-section="about">About</a>
-      </nav>
-      <a class="lang-switch" href="../../zh/tools/subtitle-display/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+    <button class="nav-toggle" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a href="../../index.html" data-section="home">Home</a>
+      <a href="../../analysis/index.html" data-section="analysis">Research</a>
+      <a href="../../tools/index.html" data-section="tools">Tools</a>
+      <a href="../../course/index.html" data-section="courses">Courses</a>
+      <a href="../../about/index.html" data-section="about">About</a>
+    </nav>
+    <a class="lang-switch" href="../../zh/tools/subtitle-display/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="../../tools/index.html">Tools</a> / Subtitle Display</div>
+
+  <div class="tool-head">
+    <img class="tool-icon img" src="icon.png" alt="Subtitle Display icon" width="64" height="64">
+    <div>
+      <h1>Subtitle Display</h1>
+      <p class="dek">Bilingual Sunflower captions for OBS and for your desktop. Add one transparent source to your OBS scenes, and the subtitles stay when you switch between a camera, another computer and slides.</p>
+      <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">Bilingual captions</span><span class="tag">OBS source</span><span class="tag amber">Needs internet</span></div>
     </div>
-  </header>
+  </div>
 
-  <main class="article">
-    <div class="breadcrumb"><a href="../../tools/index.html">Tools</a> / Subtitle Display</div>
-    <div class="tool-head">
-      <img class="tool-icon img" src="icon.png" alt="Subtitle Display icon" width="64" height="64">
-      <div>
-        <h1>Subtitle Display</h1>
-        <p class="dek">Shows the live English transcript and translation from a Sunflower session as YouTube-style captions on your screen — on top of any window, including full-screen PowerPoint.</p>
-        <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">Bilingual captions</span><span class="tag amber">Needs internet</span></div>
-      </div>
+  <div class="download-box">
+    <div class="dl-buttons">
+      <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe">Download 1.3.0</a>
+      <span class="sub">64-bit installer recommended · 59.0 MB</span>
+      <a class="btn btn-ghost" href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.0">All files</a>
+      <span class="sub">32-bit installer · portable zip</span>
     </div>
+    <dl>
+      <dt>Version</dt><dd>1.3.0</dd>
+      <dt>Released</dt><dd>December 2026</dd>
+      <dt>Requires</dt><dd>Windows 10 (1809+), 11 or Server 2019+</dd>
+      <dt>Needs</dt><dd>A running Sunflower session · internet access to app.sunflowerai.io · OBS, for subtitles in a broadcast</dd>
+      <dt>Runtime</dt><dd>.NET included · the installer adds Microsoft WebView2 if it is missing</dd>
+      <dt>Interface</dt><dd>English / 中文</dd>
+      <dt>Licence</dt><dd>MIT for our own code · <a href="https://github.com/lofophil/software/tree/main/subtitle-display">source code</a></dd>
+    </dl>
+  </div>
 
-    <div class="download-box" data-render="tool-meta" data-id="subtitle-display">
-      <div class="dl-buttons">
-        <a class="btn btn-primary" data-field="download" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe">Download 64-bit ↓</a>
-        <span class="sub">Recommended · 48.8 MB</span>
-        <a class="btn btn-ghost" href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0-x86.exe">Download 32-bit ↓</a>
-        <span class="sub">44.2 MB</span>
-      </div>
-      <dl>
-        <dt>Version</dt><dd data-field="version"></dd>
-        <dt>Released</dt><dd data-field="date"></dd>
-        <dt>Requires</dt><dd>Windows 10 (1809+), 11 or Server 2019+ · Chrome or Edge</dd>
-        <dt>Needs</dt><dd>A running Sunflower session · internet access to app.sunflowerai.io</dd>
-        <dt>Runtime</dt><dd>.NET included · Microsoft WebView2 is installed automatically if missing</dd>
-        <dt>Interface</dt><dd>English / 中文</dd>
-      </dl>
-    </div>
+  <div class="note"><b>Independent tool.</b> Subtitle Display is not made by, affiliated with or endorsed by Sunflower AI, OBS or Zoom. It only reads captions and does not change the web page, OBS or Zoom. Sunflower does the speech recognition and translation, and you need your own Sunflower session.</div>
 
-    <div class="note"><b>Independent tool.</b> Subtitle Display is not made by, affiliated with or endorsed by Sunflower. It only <i>reads</i> the captions of a session you can already open — it never changes the web page or your browser. Sunflower itself does the speech recognition and translation.</div>
+  <div class="note"><b>Tested with simulated captions only.</b> Version 1.3.0 has been tested on 64-bit Windows Server 2022. Live Sunflower sessions, OBS, Zoom, two computers on a local network, Windows 10 and 11, the 32-bit version, and installing, upgrading and uninstalling have not yet been confirmed on real equipment. Rehearse the full setup before a real broadcast.</div>
 
-    <div class="note"><b>Before installing.</b> The installer asks for administrator permission. It is not code-signed, so Windows SmartScreen may show “Windows protected your PC” — choose <i>More info → Run anyway</i> only if the SHA-256 checksum below matches your download. The 64-bit and 32-bit versions install separately; one is enough.</div>
+  <div class="note"><b>Before installing.</b> The installer asks for administrator permission. The files are not digitally signed, so Windows may show <i>Unknown publisher</i> or <i>Windows protected your PC</i>. If the SHA-256 below matches your download, choose <i>More info → Run anyway</i>; if not, do not run the file. Install only one version.</div>
 
-    <table class="data">
-      <thead><tr><th>File</th><th>SHA-256</th></tr></thead>
-      <tbody>
-        <tr><td>SubtitleDisplay-Setup-1.2.0.exe</td><td class="hash">C1BA2BCCE07F68F3F24B771CB2B98FB4788C1089C1E94ED6F5BC74EC3B48465F</td></tr>
-        <tr><td>SubtitleDisplay-Setup-1.2.0-x86.exe</td><td class="hash">BE51DD9DDD0F51FF8B6B0B0A1E45A70FF4CBE0DD2D1B78C6832D17BA1F87E0A8</td></tr>
-      </tbody>
-    </table>
-    <p class="muted" style="font-size:14px">Check in PowerShell: <code>Get-FileHash .\SubtitleDisplay-Setup-1.2.0.exe</code></p>
+  <table class="data">
+    <thead><tr><th>File</th><th>SHA-256</th></tr></thead>
+    <tbody>
+      <tr><td>SubtitleDisplay-Setup-1.3.0.exe<br>64-bit · 59.0 MB</td><td class="hash">66ADE90B2ADF3B7678D66CD36556630DB6D5CF41C7D6ADE92887E880FE911659</td></tr>
+      <tr><td>SubtitleDisplay-Setup-1.3.0-x86.exe<br>32-bit · 53.5 MB</td><td class="hash">45481147F3306A7ABC5A057DFC75B6C5E0852AB13DDB3A92C607EB3003F3E40E</td></tr>
+      <tr><td>SubtitleDisplay-Portable-1.3.0-x64.zip<br>64-bit, no installation · 76.4 MB</td><td class="hash">FC3F9012E68D362E71D8AB9F96A88F11E9BC6E56BE6307B0E0691F51B3F63683</td></tr>
+    </tbody>
+  </table>
+  <p class="muted" style="font-size:14px">To check a file in PowerShell: <code>Get-FileHash .\SubtitleDisplay-Setup-1.3.0.exe</code></p>
 
+  <figure class="zoom">
+    <img src="illustration-bilingual.svg" alt="Illustration: an English line and its Chinese translation at the bottom of a slide" loading="lazy">
+    <figcaption><b>Illustration.</b> The default style: English on top, the translation below, white text on a dark background.</figcaption>
+  </figure>
+
+  <h2><span class="num">01</span>What it does</h2>
+  <ul>
+    <li><b>Subtitles in OBS.</b> A transparent subtitle page opens in the browser source that comes with OBS. No plugin is needed.</li>
+    <li><b>Subtitles on your desktop.</b> They stay on top of other windows, including full-screen PowerPoint. You can drag them to any screen.</li>
+    <li><b>One text, two places.</b> Both use the same text, colours and font, and you can turn each on or off. OBS subtitles have their own size, width and position.</li>
+    <li><b>English, the translation, or both.</b> Choose which is on top and pick a translation language from those set up for the room.</li>
+    <li><b>Rolling captions.</b> Two lines per language by default, hidden 2 seconds after speech stops.</li>
+    <li><b>Clear status.</b> See whether Sunflower and OBS are connected, and send a test subtitle before going live.</li>
+    <li><b>Runs in the notification area.</b> Closing the window does not stop the subtitles, and the program can start with Windows.</li>
+    <li><b>Subtitle text is not saved to disk.</b></li>
+  </ul>
+
+  <div class="gallery">
     <figure class="zoom">
-      <img src="illustration-bilingual.svg" alt="Illustration: an English line and its Chinese translation shown in a caption box at the bottom of a slide" loading="lazy">
-      <figcaption><b>Illustration.</b> Bilingual captions (English on top, translation below) at the bottom of a full-screen slide, in the default style. Font, size, colours, background and order are all adjustable.</figcaption>
+      <img src="obs-output-en.png" alt="OBS output tab with the subtitle address, connection status and test button" width="744" height="821" loading="lazy">
+      <figcaption><b>OBS output.</b> Copy the address into OBS and send a test subtitle. Your port number may differ.</figcaption>
     </figure>
+    <figure class="zoom">
+      <img src="style-en.png" alt="Content and style tab with language, line, font and colour settings" width="744" height="821" loading="lazy">
+      <figcaption><b>Content and style.</b> These settings apply to both desktop and OBS subtitles.</figcaption>
+    </figure>
+  </div>
 
-    <h2><span class="num">01</span>What it does</h2>
-    <ul>
-      <li><b>Turns a Sunflower session into on-screen captions.</b> Sunflower recognises English speech and translates it (for example into Chinese, Korean, Persian or Spanish); this program shows that text as subtitles on the screen you choose — such as the projector.</li>
-      <li><b>English, translation or both.</b> Pick the translation language from the languages set up for the room, and choose which one goes on top.</li>
-      <li><b>YouTube-style rolling captions</b>: only newly spoken words, up to a set number of lines (default 2), hidden after 2 seconds of silence, 80% of the screen width.</li>
-      <li><b>Stays on top of everything</b>, including full-screen PowerPoint. Drag the caption box anywhere, or onto another screen.</li>
-      <li><b>The browser can be minimised.</b> After the session page has been opened once, captions keep coming even if Chrome/Edge is minimised, on another tab, or covered by a slideshow.</li>
-      <li><b>Runs in the notification area</b>; closing the window does not stop the captions. Can start with Windows.</li>
-      <li>Caption style: font, size, translation size, bold, colours, opacity, background and character edge (modelled on YouTube). Interface in English or Chinese.</li>
+  <h2><span class="num">02</span>Choose a setup</h2>
+  <table class="data">
+    <thead><tr><th></th><th>This computer (preferred)</th><th>Local network (backup)</th></tr></thead>
+    <tbody>
+      <tr><td>Program runs on</td><td>The OBS computer</td><td>Another computer</td></tr>
+      <tr><td>OBS computer</td><td>Needs the program installed</td><td>Nothing to install</td></tr>
+      <tr><td>Firewall</td><td>No change</td><td>Opens one port after you agree, for private networks only</td></tr>
+      <tr><td>Who can read it</td><td>This computer only</td><td>Anyone on the local network who has the address with its access code</td></tr>
+    </tbody>
+  </table>
+  <p>Local network access is off by default. Its address is not encrypted, so use it only on a network you trust.</p>
+
+  <h2><span class="num">03</span>How to use</h2>
+  <ol class="steps">
+    <li><b>Install and open the program.</b> For the portable version, extract the zip to a permanent folder first.</li>
+    <li><b>Enter the room code</b> on the Sunflower tab. It is the letters and numbers after <code>/speaker/</code> in the session address. You do not need to keep the session page open.</li>
+    <li><b>Turn on OBS output</b> and copy the address.</li>
+    <li><b>Add a Browser source in OBS.</b> Paste the address and set the width and height to match your canvas, such as 1920 × 1080.</li>
+    <li><b>Send a test subtitle.</b> Viewers can see it too, so do this before going live.</li>
+    <li><b>Add the same source to your other scenes</b> with <i>Add Existing</i>, and keep it at the top. Subtitles do not appear in a scene until you add the source there.</li>
+  </ol>
+  <p>If OBS also captures the screen with the desktop subtitles, turn those off; otherwise viewers see two sets.</p>
+  <p>The <a href="https://github.com/lofophil/software/blob/main/subtitle-display/docs/manual.md">user manual</a> covers both setups step by step, common problems and a checklist before going live.</p>
+
+  <h2><span class="num">04</span>How it works</h2>
+  <ol class="steps">
+    <li><b>Read.</b> The program opens Sunflower's caption pages for English and the translation in hidden WebView2 windows, and picks up new words as they appear.</li>
+    <li><b>Fallback.</b> If those pages cannot be reached, it reads the session page open in Chrome or Edge. That tab must stay visible.</li>
+    <li><b>Build the captions.</b> It wraps new text into lines, limits how many are shown, and hides them after a pause.</li>
+    <li><b>Show.</b> The same captions go to the desktop and to a small web page inside the program, which OBS opens as a source.</li>
+  </ol>
+
+  <h2><span class="num">05</span>What was tested (v1.3.0)</h2>
+  <p>All tests used simulated captions on one computer, with a headless Edge browser standing in for OBS.</p>
+  <table class="data">
+    <thead><tr><th>Test</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>Two 120-minute runs, one with planned disconnections</td><td>No missing, repeated or out-of-order sentences outside the planned disconnections</td></tr>
+      <tr><td>Delay from text arriving to appearing on the page, one or two new lines</td><td>52 ms at most, in 420 samples</td></tr>
+      <tr><td>Page background at 1920×1080 and 1280×720</td><td>Fully transparent outside the captions</td></tr>
+      <tr><td>Default style over white, black and busy pictures</td><td>Contrast of at least 9.3:1</td></tr>
+      <tr><td>Sunflower connection stalls without closing</td><td><b>Not solved.</b> The status stays green, and old sentences are shown quickly afterwards</td></tr>
+    </tbody>
+  </table>
+  <p class="muted" style="font-size:14px">The delay does not include Sunflower's recognition, OBS or Zoom. Delay between two computers has not been measured.</p>
+
+  <h2><span class="num">06</span>Known limitations</h2>
+  <ul>
+    <li>If the network stalls without disconnecting, there may be no warning. During a broadcast, check that the subtitles keep updating, not only that the status is green.</li>
+    <li>After a reconnection, one old sentence may appear, or the first one or two new sentences may be missing.</li>
+    <li>If the other computer's address changes in the local network setup, you must update it in OBS yourself.</li>
+    <li>The program depends on how Sunflower's pages are built. If they change, it may need an update.</li>
+    <li>It uses .NET 8, which Microsoft stopped supporting in November 2026.</li>
+  </ul>
+
+  <section class="related" data-optional>
+    <h2><span class="num">07</span>Analyses using this tool</h2>
+    <div data-render="tool-analyses" data-id="subtitle-display"></div>
+  </section>
+
+  <section class="related">
+    <h2><span class="num">08</span>Changelog</h2>
+    <ul class="changelog">
+      <li><span class="v">v1.3.0</span> · Dec 2026 — Transparent subtitles for OBS, on the same computer or over the local network; separate OBS size and position; connection status and test subtitle; portable version. New lines appear sooner, a lost translation connection is reported, and a room code you type is no longer replaced.</li>
+      <li><span class="v">v1.2.0</span> · 4 Dec 2026 — Reads Sunflower’s live caption page, so the browser can be minimised; faster updates; runs in the notification area with optional start with Windows; stays above full-screen slideshows.<br>Download: <a href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe">64-bit</a> (48.8 MB) · <a href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0-x86.exe">32-bit</a> (44.2 MB)<br><span class="hash">64-bit SHA-256: C1BA2BCCE07F68F3F24B771CB2B98FB4788C1089C1E94ED6F5BC74EC3B48465F</span><br><span class="hash">32-bit SHA-256: BE51DD9DDD0F51FF8B6B0B0A1E45A70FF4CBE0DD2D1B78C6832D17BA1F87E0A8</span></li>
+      <li><span class="v">v1.1.0</span> · Nov 2026 — English interface alongside Chinese; separate 32-bit build.</li>
+      <li><span class="v">v1.0.0</span> · Nov 2026 — First version: reads the open browser page.</li>
     </ul>
 
-    <h2><span class="num">02</span>How it works</h2>
-    <p>The program never touches the speech itself — Sunflower has already turned it into text. The work is in <b>getting that text out quickly and reliably</b>, then <b>laying it out as captions</b>.</p>
-    <div class="flow">
-      <pre class="mermaid">
-flowchart TB
-  S["Sunflower session&lt;br/&gt;speech → English text → translation"] --> P
-  B["Speaker page open in Chrome / Edge&lt;br/&gt;/speaker/ROOM"] -- "read address only&lt;br/&gt;(UI Automation)" --> R["Room number&lt;br/&gt;saved for next time"]
-  R --> P{"Live caption page&lt;br/&gt;reachable?"}
-  P -- "yes (default)" --> F["Hidden WebView2&lt;br/&gt;/caption/ROOM/en-US&lt;br/&gt;/caption/ROOM/translation"]
-  F -- "MutationObserver:&lt;br/&gt;each new word pushed" --> C
-  P -- "no" --> U["Fallback: read the browser page&lt;br/&gt;UI Automation, every 0.12 s&lt;br/&gt;browser must stay visible"]
-  U --> C["Caption stream&lt;br/&gt;new text only · wrap · N lines · 2 s hold"]
-  C --> O["Transparent overlay&lt;br/&gt;always on top · click-through"]
-      </pre>
-    </div>
-    <ol class="steps">
-      <li><b>Find the room.</b> When the Sunflower speaker page (<code>app.sunflowerai.io/speaker/…</code>) is open in Chrome or Edge, the program reads the room number from the address bar through Windows UI Automation — read-only, no browser extension, no script injected — and remembers it. It can also be typed in.</li>
-      <li><b>Subscribe to the live captions.</b> Sunflower offers a caption page for embedding (<code>/caption/room/language</code>). The program opens it for English and for the chosen translation in two hidden WebView2 windows of its own, so it behaves like any other caption viewer. The list of translation languages comes from the room settings that page loads.</li>
-      <li><b>Push, don’t poll.</b> A <code>MutationObserver</code> inside each hidden page reports every text change the moment it happens, including words still being recognised. A watchdog reconnects if a channel goes quiet or drops.</li>
-      <li><b>Fallback.</b> If the caption page cannot be reached, the program reads the <i>Transcript</i> and <i>Translation</i> panels of the open browser page instead, every 0.12 s in a single cached request. This only works while that tab is visible.</li>
-      <li><b>Build captions.</b> The growing text is turned into rolling lines: text that was already on the page when it connected is not replayed; Chinese breaks by character and English by word, and punctuation never starts a line; when several lines arrive at once they roll up one at a time; if the display falls too far behind it jumps forward to keep up with the speaker.</li>
-      <li><b>Display.</b> A transparent, click-through window on the chosen screen draws the lines with the chosen style. Whenever another program comes to the front (for example a slideshow starting), the caption window is raised again immediately, and it is re-checked every second.</li>
-    </ol>
+    <h3>Components and licence</h3>
+    <ul>
+      <li>C# · .NET 8 · WPF (runtime included in the download).</li>
+      <li>Microsoft Edge WebView2 runtime, for reading the live caption page.</li>
+      <li>Installer built with Inno Setup.</li>
+      <li>Our own code is under the MIT License. Third-party components keep their own licences; see the <a href="https://github.com/lofophil/software/blob/main/subtitle-display/THIRD_PARTY_NOTICES.md">third-party notices</a>.</li>
+      <li><a href="https://github.com/lofophil/software/tree/main/subtitle-display">Source code on GitHub</a></li>
+    </ul>
 
-    <h2><span class="num">03</span>What testing changed (v1.2.0)</h2>
-    <p>The first versions read the text straight from the browser window. Real use exposed four problems; each was investigated before it was fixed.</p>
-    <table class="data">
-      <thead><tr><th>Problem</th><th>What was found</th><th>Fix</th></tr></thead>
-      <tbody>
-        <tr><td>Captions stop when the browser is minimised or on another tab</td><td>Tested: Chrome and Edge stop updating the page text that Windows accessibility tools can read once the tab is hidden — no reading method can work around that</td><td>Read Sunflower’s own live caption page in a hidden WebView2 owned by the program, independent of the browser</td></tr>
-        <tr><td>Captions noticeably behind the speaker</td><td>Polling the browser meant reading every text element one by one, which slowed down as the transcript grew</td><td>Push-based updates (each new word arrives immediately); the fallback reads the whole panel in one request every 0.12 s</td></tr>
-        <tr><td>Captions disappear after closing the window</td><td>Closing the settings window used to exit the program</td><td>Closing or minimising now hides to the notification area; <i>Exit</i> is in the tray menu; optional start with Windows</td></tr>
-        <tr><td>Captions hidden behind a PowerPoint slideshow</td><td>Tested with a real full-screen slideshow: the caption window was already above it, but other programs can take the top position</td><td>Re-raise the captions whenever the foreground window changes, plus a check every second</td></tr>
-      </tbody>
-    </table>
-    <p class="muted" style="font-size:14px">Verified during development: connecting to a real Sunflower room on both 64-bit and 32-bit builds, reading the room’s language list, word-by-word display and translation following on a simulated caption page, line rolling, 2-second hiding, bilingual order, second-screen display, and captions above a full-screen PowerPoint slideshow.</p>
+    <h3>Feedback</h3>
+    <p>Found a problem? <a href="https://github.com/lofophil/software/issues">Open an issue on GitHub</a>. Please leave out room codes, subtitle addresses and access codes.</p>
+  </section>
+</main>
 
-    <h2><span class="num">04</span>How to use</h2>
-    <ol class="steps">
-      <li><b>Install</b> and choose the installer language. Optionally tick <i>Start with Windows</i>. If the PC lacks the Microsoft WebView2 runtime (Windows 11 has it; most Windows 10 PCs do), the installer downloads it.</li>
-      <li><b>Open the Sunflower speaker page</b> (<code>app.sunflowerai.io/speaker/…</code>) in Chrome or Edge, as you normally would.</li>
-      <li><b>Open Subtitle Display.</b> It picks up the room number and connects; the status shows <i>Connected to Sunflower live captions</i>. You can now minimise the browser.</li>
-      <li><b>Choose what to show</b>: translation language, English / translation / both, and the order.</li>
-      <li><b>Place the captions</b>: pick the screen (<i>Identify screens</i> shows a number on each), click <i>Adjust position</i> and drag the box. Set lines, hold time and width, then the style.</li>
-      <li><b>Close the window</b> — captions keep running from the notification area (it may be inside the “^” overflow). Right-click the icon → <i>Exit</i> to quit.</li>
-    </ol>
-    <p><b>Status not connected?</b> Check the internet connection to app.sunflowerai.io. Without it the program falls back to reading the browser page, and then the Sunflower tab must stay in front and not minimised. On a new PC, open the speaker page once (or type the room number) so the program learns the room.</p>
-    <p><b>Known limitation:</b> the program depends on how Sunflower’s pages are built. If Sunflower changes them, an update of this tool may be needed.</p>
-
-    <section class="related" data-optional>
-      <h2><span class="num">05</span>Analyses using this tool</h2>
-      <div data-render="tool-analyses" data-id="subtitle-display"></div>
-    </section>
-
-    <section class="related">
-      <h2><span class="num">06</span>Changelog</h2>
-      <ul class="changelog">
-        <li><span class="v">v1.2.0</span> · 4 Dec 2026 — Reads Sunflower’s live caption page, so the browser can be minimised; faster updates; runs in the notification area with optional start with Windows; stays above full-screen slideshows.</li>
-        <li><span class="v">v1.1.0</span> · Nov 2026 — English interface alongside Chinese; separate 32-bit build.</li>
-        <li><span class="v">v1.0.0</span> · Nov 2026 — First version: reads the open browser page.</li>
-      </ul>
-
-      <h3>Components</h3>
-      <ul>
-        <li>C# · .NET 8 · WPF (runtime included in the installer).</li>
-        <li>Microsoft Edge WebView2 runtime, for reading the live caption page.</li>
-        <li>Installer built with Inno Setup.</li>
-      </ul>
-      <h3>Feedback</h3>
-      <p>Found a problem? <a href="https://github.com/ozatlas/ozatlas.github.io/issues">Open an issue on GitHub</a>.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div><b style="color:#e6edf6">OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>© <span data-year></span> OzAtlas</div>
-      <nav>
-        <a href="../../index.html" data-x="home">Home</a>
-        <a href="../../analysis/index.html" data-x="analysis">Research</a>
-        <a href="../../tools/index.html" data-x="tools">Tools</a>
-        <a href="../../course/index.html" data-x="courses">Courses</a>
-        <a href="../../about/index.html" data-x="about">About</a>
-        <a href="https://github.com/ozatlas">GitHub</a>
-        <a href="../../about/index.html#disclaimer">Disclaimer</a>
-        <a href="../../about/index.html#privacy">Privacy</a>
-        <a href="../../about/index.html#support">Support</a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="../../assets/js/content.js?v=202612221900"></script>
-  <script src="../../assets/js/aiwf.js"></script>
-  <script src="../../assets/js/render.js?v=202612221900"></script>
-  <script src="../../assets/js/main.js?v=202612221900"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
-  <script>
-    if (window.mermaid) mermaid.initialize({
-      startOnLoad: true, theme: 'base', flowchart: { htmlLabels: true },
-      themeVariables: {
-        background: '#0d1320', primaryColor: '#131b2c', primaryBorderColor: '#38d0ff', primaryTextColor: '#e6edf6',
-        secondaryColor: '#131b2c', tertiaryColor: '#0d1320', lineColor: '#93a1b5', textColor: '#e6edf6',
-        fontFamily: 'Segoe UI, Microsoft YaHei, Arial, sans-serif', fontSize: '14px'
-      }
-    });
-  </script>
+<footer class="site-footer">
+  <div class="container">
+    <div><b style="color:#e6edf6">OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>© <span data-year></span> OzAtlas</div>
+    <nav>
+      <a href="../../index.html" data-x="home">Home</a>
+      <a href="../../analysis/index.html" data-x="analysis">Research</a>
+      <a href="../../tools/index.html" data-x="tools">Tools</a>
+      <a href="../../course/index.html" data-x="courses">Courses</a>
+      <a href="../../about/index.html" data-x="about">About</a>
+      <a href="https://github.com/ozatlas">GitHub</a>
+      <a href="../../about/index.html#disclaimer">Disclaimer</a>
+      <a href="../../about/index.html#privacy">Privacy</a>
+      <a href="../../about/index.html#support">Support</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/js/content.js?v=202612221900"></script>
+<script src="../../assets/js/aiwf.js"></script>
+<script src="../../assets/js/render.js?v=202612221900"></script>
+<script src="../../assets/js/main.js?v=202612221900"></script>
 </body>
 </html>

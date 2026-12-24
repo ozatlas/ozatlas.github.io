@@ -1,0 +1,14 @@
+{
+  "run": "S-20261222-165504",
+  "version": 1,
+  "files": {
+    "tools/subtitle-display/icon.png": "b18ef88d85c453ef6a16ffbe797a1a6c3467a11e",
+    "tools/subtitle-display/illustration-bilingual.svg": "b9119f07ca076dc683a72f872e01d00535e7dde2",
+    "tools/subtitle-display/index.html": "5f8b080812c2b739f6a3aab0c929287227731665",
+    "tools/subtitle-display/obs-output-en.png": "98888bc766d70cd8a403d8e9cf2eadcba4200dc9",
+    "tools/subtitle-display/obs-output-zh.png": "d3c936ff061b63cb1c47c416644f8a83430e6b89",
+    "tools/subtitle-display/style-en.png": "81cfe4786ec8ebb451e98e821c5a17b6b2564530",
+    "tools/subtitle-display/style-zh.png": "acc7f5657ebfe3b5542df0b1ef207aa901fb9f95",
+    "zh/tools/subtitle-display/index.html": "35654b8b80b62fdc452e37ebb635b70402842ffb"
+  }
+}
