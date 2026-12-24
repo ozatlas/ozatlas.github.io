@@ -2,7 +2,27 @@
    Loaded by tools/index.html and zh/tools/index.html between content.js and render.js. */
 (function () {
   var OZ = window.OZ; if (!OZ) return;
-  var tools = [];
+  var tools = [
+  {
+    "id": "subtitle-display",
+    "name": {
+      "en": "Subtitle Display",
+      "zh": "字幕显示器"
+    },
+    "summary": {
+      "en": "Free Windows tool that shows a Sunflower session's English transcript and translation as desktop subtitles, and as a transparent source in OBS. Version 1.3.0 has been tested with simulated captions only.",
+      "zh": "免费的 Windows 工具，把 Sunflower 会场的英文识别和翻译显示成桌面字幕，也可作为透明来源加到 OBS 画面。1.3.0 目前只用模拟字幕测试过。"
+    },
+    "platforms": [
+      "windows"
+    ],
+    "version": "1.3.0",
+    "date": "2026-12-24",
+    "iconImg": "icon.png",
+    "download": "https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe",
+    "update": true
+  }
+];
   var courses = {};
   tools.forEach(function (t) {  // a newer version of a tool that content.js describes
     if (t.update) (OZ.tools || []).forEach(function (x) { if (x.id === t.id) ['summary', 'version', 'date', 'download'].forEach(function (k) { if (t[k]) x[k] = t[k]; }); });
