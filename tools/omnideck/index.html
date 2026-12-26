@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniDeck — OzAtlas</title>
+<meta name="description" content="A Windows app that shows the official web pages of X, Facebook, Instagram, Truth Social and TikTok side by side and keeps your favorites on your own computer.">
+<meta name="theme-color" content="#070b14">
+<link rel="canonical" href="https://ozatlas.github.io/tools/omnideck/">
+<link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
+<link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/omnideck/">
+<link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=202612221900">
+</head>
+<body data-root="../../" data-section="tools">
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+    <button class="nav-toggle" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a href="../../index.html" data-section="home">Home</a>
+      <a href="../../analysis/index.html" data-section="analysis">Research</a>
+      <a href="../../tools/index.html" data-section="tools">Tools</a>
+      <a href="../../course/index.html" data-section="courses">Courses</a>
+      <a href="../../about/index.html" data-section="about">About</a>
+    </nav>
+    <a class="lang-switch" href="../../zh/tools/omnideck/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </div>
+</header>
+
+<main>
+    <article class="article prose">
+      <div class="breadcrumb"><a href="../../tools/index.html">Tools</a> / OmniDeck</div>
+      <div class="tool-head">
+        <div class="tool-icon" aria-hidden="true">OD</div>
+        <div>
+          <h1>OmniDeck</h1>
+          <p class="lead">Five social platforms side by side in one window, with your layouts and favorites kept on your own computer.</p>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag violet">Windows</span>
+        <span class="tag plain">Free</span>
+        <span class="tag plain">English / 中文</span>
+        <span class="tag plain">1.0.0</span>
+      </div>
+
+      <div class="download-box">
+        <div class="dl-buttons">
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v1.0.0/OmniDeck-1.0.0-setup.exe">Download OmniDeck</a>
+          <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">Source code</a>
+        </div>
+        <dl>
+          <dt>Version</dt><dd>1.0.0</dd>
+          <dt>System</dt><dd>64-bit Windows</dd>
+          <dt>All files</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v1.0.0">Release page</a></dd>
+          <dt>License</dt><dd>MIT</dd>
+        </dl>
+      </div>
+
+      <div class="note">
+        <strong>Windows may show "Unknown publisher".</strong> The installer is not digitally signed. Compare the file with <code>SHA256SUMS.txt</code> on the release page before you run it. The release page also has a portable zip.
+      </div>
+
+      <figure class="zoom">
+        <img src="main.png" alt="OmniDeck with X, Facebook and Instagram in columns, signed out">
+        <figcaption>The first start, with one column per platform. The interface starts in Chinese and can be switched to English.</figcaption>
+      </figure>
+
+      <h2>What it does</h2>
+      <ul class="highlights">
+        <li>Shows the official pages of X, Facebook, Instagram, Truth Social and TikTok in columns. Any <code>https</code> address can be a column too.</li>
+        <li>Runs two accounts of the same platform side by side, with separate sign-ins.</li>
+        <li>Switches between Columns, Main and Grid layouts without reloading pages.</li>
+        <li>Saves columns, widths, zoom and accounts in workspaces, and restores them after a normal close or a crash.</li>
+        <li>Saves pages, links and selected text with tags and notes. Search in Chinese or English and export to CSV.</li>
+        <li>Pauses workspaces you cannot see. If one page crashes, the others keep running.</li>
+      </ul>
+
+      <div class="gallery">
+        <figure class="zoom">
+          <img src="layout-en.png" loading="lazy" alt="Main layout: one large column on the left and two stacked on the right">
+          <figcaption>Main layout, shown with test pages. A page that fails can be reloaded on its own.</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="favorites-en.png" loading="lazy" alt="Favorites panel in the dark theme with a search box and an Export CSV button">
+          <figcaption>Favorites in the dark theme, shown with test pages.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Requirements</h2>
+      <ul>
+        <li>64-bit Windows 10 or 11</li>
+        <li><a href="https://developer.microsoft.com/microsoft-edge/webview2/consumer/">Microsoft Edge WebView2 Runtime</a>, included in Windows 11 and already on most Windows 10 computers</li>
+        <li>.NET is included</li>
+      </ul>
+
+      <h2>Not yet confirmed on a real PC</h2>
+      <p>Testing used test pages and signed-out public pages on 64-bit Windows Server 2022. These points are still open:</p>
+      <ul>
+        <li>Windows 10 and 11</li>
+        <li>Signing in to the five real platforms and playing their videos</li>
+        <li>Installing, installing over an older copy and uninstalling</li>
+        <li>Three screens at once, and use over remote desktop</li>
+        <li>Zooming with Ctrl and the mouse wheel, the tray icon with its menu, and the line that marks the new position while you drag a column</li>
+      </ul>
+      <p>Google is likely to refuse "Sign in with Google" in embedded pages. Use the platform's own password, or open the page in your browser.</p>
+
+      <h2>Privacy</h2>
+      <p>OmniDeck does not collect passwords or upload your data. It does not scrape platforms, post for you, block ads or change platform pages.</p>
+      <p>Microsoft SmartScreen is on, so some addresses are sent to Microsoft to be checked. The WebView2 component also sends required diagnostic data to Microsoft.</p>
+
+      <h2>Help and license</h2>
+      <p>The <a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.md">manual</a> covers installing, first use, common questions and uninstalling.</p>
+      <p>OmniDeck's own code is under the MIT License. Third-party components keep their own licenses. OmniDeck is not affiliated with the platforms it shows; their names and logos belong to their owners.</p>
+    </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div><b>OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>© <span data-year>2026</span> OzAtlas</div>
+    <nav>
+      <a href="../../index.html">Home</a>
+      <a href="../../analysis/index.html">Research</a>
+      <a href="../../tools/index.html">Tools</a>
+      <a href="../../course/index.html">Courses</a>
+      <a href="../../about/index.html">About</a>
+      <a href="https://github.com/ozatlas">GitHub</a>
+      <a href="../../about/index.html#disclaimer">Disclaimer</a>
+      <a href="../../about/index.html#privacy">Privacy</a>
+      <a href="../../about/index.html#support">Support</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../../assets/js/content.js?v=202612221900"></script>
+<script src="../../assets/js/aiwf.js"></script>
+<script src="../../assets/js/render.js?v=202612221900"></script>
+<script src="../../assets/js/main.js?v=202612221900"></script>
+</body>
+</html>

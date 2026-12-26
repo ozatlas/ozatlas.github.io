@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniDeck — OzAtlas</title>
+<meta name="description" content="把 X、Facebook、Instagram、Truth Social、TikTok 的官方网页并排放在一个窗口中，并把重要内容收藏到本机的 Windows 软件。">
+<meta name="theme-color" content="#070b14">
+<link rel="canonical" href="https://ozatlas.github.io/zh/tools/omnideck/">
+<link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
+<link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/omnideck/">
+<link rel="icon" href="../../../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=202612221900">
+</head>
+<body data-root="../../../" data-section="tools">
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../../zh/index.html"><img src="../../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+    <button class="nav-toggle" aria-expanded="false">菜单</button>
+    <nav class="nav">
+      <a href="../../../zh/index.html" data-section="home">首页</a>
+      <a href="../../../zh/analysis/index.html" data-section="analysis">研究</a>
+      <a href="../../../zh/tools/index.html" data-section="tools">工具</a>
+      <a href="../../../zh/course/index.html" data-section="courses">课程</a>
+      <a href="../../../zh/about/index.html" data-section="about">关于</a>
+    </nav>
+    <a class="lang-switch" href="../../../tools/omnideck/index.html" lang="en" hreflang="en">English</a>
+  </div>
+</header>
+
+<main>
+    <article class="article prose">
+      <div class="breadcrumb"><a href="../../../zh/tools/index.html">工具</a> / OmniDeck</div>
+      <div class="tool-head">
+        <div class="tool-icon" aria-hidden="true">OD</div>
+        <div>
+          <h1>OmniDeck</h1>
+          <p class="lead">在一个窗口中并排查看五个社交平台，布局和收藏都保存在本机。</p>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag violet">Windows</span>
+        <span class="tag plain">免费</span>
+        <span class="tag plain">中文 / English</span>
+        <span class="tag plain">1.0.0</span>
+      </div>
+
+      <div class="download-box">
+        <div class="dl-buttons">
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v1.0.0/OmniDeck-1.0.0-setup.exe">下载 OmniDeck</a>
+          <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">源代码</a>
+        </div>
+        <dl>
+          <dt>版本</dt><dd>1.0.0</dd>
+          <dt>系统</dt><dd>64 位 Windows</dd>
+          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v1.0.0">发布页</a></dd>
+          <dt>许可</dt><dd>MIT</dd>
+        </dl>
+      </div>
+
+      <div class="note">
+        <strong>Windows 可能提示“未知发布者”。</strong>安装包没有数字签名。运行前，请用发布页的 <code>SHA256SUMS.txt</code> 核对文件。发布页也提供便携版 zip。
+      </div>
+
+      <figure class="zoom">
+        <img src="main.png" alt="OmniDeck 并排显示未登录的 X、Facebook 和 Instagram">
+        <figcaption>第一次打开时，五个平台各有一列。</figcaption>
+      </figure>
+
+      <h2>功能</h2>
+      <ul class="highlights">
+        <li>并排显示 X、Facebook、Instagram、Truth Social、TikTok 的官方网页，也可以把任意 <code>https</code> 网址新增为栏目。</li>
+        <li>同一平台的两个账号可以并排使用，登录互不影响。</li>
+        <li>多列、主次、四宫格三种布局，切换时网页不重新加载。</li>
+        <li>工作空间保存栏目、宽度、缩放和账号，正常关闭或异常退出后都能恢复。</li>
+        <li>收藏网页、链接和选中的文字，可以加标签和备注，支持中英文搜索和导出 CSV。</li>
+        <li>看不见的工作空间自动暂停；一个网页崩溃时，其他网页继续运行。</li>
+      </ul>
+
+      <div class="gallery">
+        <figure class="zoom">
+          <img src="layout-zh.png" loading="lazy" alt="四宫格布局，一屏显示四个栏目">
+          <figcaption>四宫格布局，图中是测试网页。</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="favorites-zh.png" loading="lazy" alt="收藏栏，有搜索框和“导出 CSV”按钮">
+          <figcaption>收藏和搜索，图中是测试网页。</figcaption>
+        </figure>
+      </div>
+
+      <h2>系统要求</h2>
+      <ul>
+        <li>64 位 Windows 10 或 11</li>
+        <li><a href="https://developer.microsoft.com/microsoft-edge/webview2/consumer/">Microsoft Edge WebView2 运行时</a>：Windows 11 自带，大多数 Windows 10 电脑也已安装</li>
+        <li>已包含 .NET，不需要另外安装</li>
+      </ul>
+
+      <h2>尚未在真机上确认</h2>
+      <p>测试在 64 位 Windows Server 2022 上进行，只用了测试网页和未登录的公开页面。以下内容还没有确认：</p>
+      <ul>
+        <li>Windows 10 和 11</li>
+        <li>五个平台的真实登录和视频播放</li>
+        <li>安装、覆盖安装和卸载</li>
+        <li>三块屏幕同时使用，以及通过远程桌面使用</li>
+        <li>用 Ctrl+滚轮缩放、托盘图标和它的菜单，以及拖动栏目时标出插入位置的竖线</li>
+      </ul>
+      <p>“用 Google 登录”在内嵌网页中很可能被 Google 拒绝。请用平台自己的密码登录，或在外部浏览器打开。</p>
+
+      <h2>隐私</h2>
+      <p>OmniDeck 不收集密码，不上传您的数据，不抓取平台内容，不自动发帖，不拦截广告，也不改动平台网页。</p>
+      <p>网页保留了微软的 SmartScreen 检查，部分网址会发送给微软。网页组件 WebView2 也会向微软发送必要的诊断数据。</p>
+
+      <h2>帮助和许可</h2>
+      <p><a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md">使用手册</a>包括安装、第一次使用、常见问题和卸载。</p>
+      <p>OmniDeck 自己的代码使用 MIT 许可，第三方组件保留各自的许可。OmniDeck 与所显示的平台没有关联，它们的名称和标志归各自所有者所有。</p>
+    </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div><b>OzAtlas</b> · 遥感、空间建模与实用工具。<br>© <span data-year>2026</span> OzAtlas</div>
+    <nav>
+      <a href="../../../zh/index.html">首页</a>
+      <a href="../../../zh/analysis/index.html">研究</a>
+      <a href="../../../zh/tools/index.html">工具</a>
+      <a href="../../../zh/course/index.html">课程</a>
+      <a href="../../../zh/about/index.html">关于</a>
+      <a href="https://github.com/ozatlas">GitHub</a>
+      <a href="../../../zh/about/index.html#disclaimer">免责声明</a>
+      <a href="../../../zh/about/index.html#privacy">隐私说明</a>
+      <a href="../../../zh/about/index.html#support">支持</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../../../assets/js/content.js?v=202612221900"></script>
+<script src="../../../assets/js/aiwf.js"></script>
+<script src="../../../assets/js/render.js?v=202612221900"></script>
+<script src="../../../assets/js/main.js?v=202612221900"></script>
+</body>
+</html>
