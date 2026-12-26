@@ -45,22 +45,21 @@
     <img class="tool-icon img" src="icon.png" alt="Subtitle Display icon" width="64" height="64">
     <div>
       <h1>Subtitle Display</h1>
-      <p class="dek">Bilingual Sunflower captions for OBS and for your desktop. Add one transparent source to your OBS scenes, and the subtitles stay when you switch between a camera, another computer and slides.</p>
+      <p class="dek">Display English and translated Sunflower captions on your Windows desktop or add the transparent page to OBS. Use Add Existing to share one subtitle source across camera, computer and slide scenes.</p>
       <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">Bilingual captions</span><span class="tag">OBS source</span><span class="tag amber">Needs internet</span></div>
     </div>
   </div>
 
   <div class="download-box">
     <div class="dl-buttons">
-      <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe">Download 1.3.0</a>
-      <span class="sub">64-bit installer recommended · 59.0 MB</span>
-      <a class="btn btn-ghost" href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.0">All files</a>
-      <span class="sub">32-bit installer · portable zip</span>
+      <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.1/SubtitleDisplay-Setup-1.3.1.exe">Download 1.3.1</a>
+      <span class="sub">64-bit and 32-bit installers · 64-bit portable zip</span>
+      <a class="btn btn-ghost" href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.1">All files</a>
     </div>
     <dl>
-      <dt>Version</dt><dd>1.3.0</dd>
+      <dt>Version</dt><dd>1.3.1</dd>
       <dt>Released</dt><dd>December 2026</dd>
-      <dt>Requires</dt><dd>Windows 10 (1809+), 11 or Server 2019+</dd>
+      <dt>Requires</dt><dd>Windows 10 (1809+) or Windows 11</dd>
       <dt>Needs</dt><dd>A running Sunflower session · internet access to app.sunflowerai.io · OBS, for subtitles in a broadcast</dd>
       <dt>Runtime</dt><dd>.NET included · the installer adds Microsoft WebView2 if it is missing</dd>
       <dt>Interface</dt><dd>English / 中文</dd>
@@ -70,19 +69,21 @@
 
   <div class="note"><b>Independent tool.</b> Subtitle Display is not made by, affiliated with or endorsed by Sunflower AI, OBS or Zoom. It only reads captions and does not change the web page, OBS or Zoom. Sunflower does the speech recognition and translation, and you need your own Sunflower session.</div>
 
-  <div class="note"><b>Tested with simulated captions only.</b> Version 1.3.0 has been tested on 64-bit Windows Server 2022. Live Sunflower sessions, OBS, Zoom, two computers on a local network, Windows 10 and 11, the 32-bit version, and installing, upgrading and uninstalling have not yet been confirmed on real equipment. Rehearse the full setup before a real broadcast.</div>
+  <div class="note"><b>Upgrading from 1.3.0?</b> In that version, direct reading could leave both languages blank. If you cleared <i>Read Sunflower's live captions directly</i> because of this, select it again after upgrading and check live speech.</div>
+
+  <div class="note"><b>Not yet confirmed on real equipment.</b> Version 1.3.1 was tested with simulated captions on 64-bit Windows Server 2022. In a real Sunflower session both languages connected, but no text arrived during the check. Real speech, minimising or switching tabs during speech, OBS, virtual camera output, Zoom, a two-computer network and firewall changes are untested. Windows 10 and 11, 32-bit operation, installation, upgrades and removal also await testing. Rehearse the full setup before a real broadcast.</div>
 
   <div class="note"><b>Before installing.</b> The installer asks for administrator permission. The files are not digitally signed, so Windows may show <i>Unknown publisher</i> or <i>Windows protected your PC</i>. If the SHA-256 below matches your download, choose <i>More info → Run anyway</i>; if not, do not run the file. Install only one version.</div>
 
   <table class="data">
     <thead><tr><th>File</th><th>SHA-256</th></tr></thead>
     <tbody>
-      <tr><td>SubtitleDisplay-Setup-1.3.0.exe<br>64-bit · 59.0 MB</td><td class="hash">66ADE90B2ADF3B7678D66CD36556630DB6D5CF41C7D6ADE92887E880FE911659</td></tr>
-      <tr><td>SubtitleDisplay-Setup-1.3.0-x86.exe<br>32-bit · 53.5 MB</td><td class="hash">45481147F3306A7ABC5A057DFC75B6C5E0852AB13DDB3A92C607EB3003F3E40E</td></tr>
-      <tr><td>SubtitleDisplay-Portable-1.3.0-x64.zip<br>64-bit, no installation · 76.4 MB</td><td class="hash">FC3F9012E68D362E71D8AB9F96A88F11E9BC6E56BE6307B0E0691F51B3F63683</td></tr>
+      <tr><td>SubtitleDisplay-Setup-1.3.1.exe<br>64-bit · 59.0 MB</td><td class="hash">E131ABF7DE5EB78E47C7C6971D485E0491FBAF9A52B1D5A07C8F97690EA9D9A1</td></tr>
+      <tr><td>SubtitleDisplay-Setup-1.3.1-x86.exe<br>32-bit · 53.5 MB</td><td class="hash">A6C67B0F48FF4896296AAE5E279C36A6EABDD3EADA26390EEF288D8761F33B76</td></tr>
+      <tr><td>SubtitleDisplay-Portable-1.3.1-x64.zip<br>64-bit, no installation · 76.4 MB</td><td class="hash">EEFE77123100F048948CCB259A424D317B675199A6DAC550FD27303622729F77</td></tr>
     </tbody>
   </table>
-  <p class="muted" style="font-size:14px">To check a file in PowerShell: <code>Get-FileHash .\SubtitleDisplay-Setup-1.3.0.exe</code></p>
+  <p class="muted" style="font-size:14px">To check a file in PowerShell: <code>Get-FileHash .\SubtitleDisplay-Setup-1.3.1.exe</code></p>
 
   <figure class="zoom">
     <img src="illustration-bilingual.svg" alt="Illustration: an English line and its Chinese translation at the bottom of a slide" loading="lazy">
@@ -92,12 +93,13 @@
   <h2><span class="num">01</span>What it does</h2>
   <ul>
     <li><b>Subtitles in OBS.</b> A transparent subtitle page opens in the browser source that comes with OBS. No plugin is needed.</li>
-    <li><b>Subtitles on your desktop.</b> They stay on top of other windows, including full-screen PowerPoint. You can drag them to any screen.</li>
+    <li><b>Desktop subtitles.</b> Choose a display and adjust the width and position.</li>
     <li><b>One text, two places.</b> Both use the same text, colours and font, and you can turn each on or off. OBS subtitles have their own size, width and position.</li>
     <li><b>English, the translation, or both.</b> Choose which is on top and pick a translation language from those set up for the room.</li>
-    <li><b>Rolling captions.</b> Two lines per language by default, hidden 2 seconds after speech stops.</li>
-    <li><b>Clear status.</b> See whether Sunflower and OBS are connected, and send a test subtitle before going live.</li>
-    <li><b>Runs in the notification area.</b> Closing the window does not stop the subtitles, and the program can start with Windows.</li>
+    <li><b>Rolling captions.</b> Two lines per language by default, hidden 2 seconds after updates stop.</li>
+    <li><b>Direct and backup reading.</b> Direct reading uses WebView2. Keep the session tab visible in the browser whenever <i>Backup source</i> appears.</li>
+    <li><b>Clear status.</b> See whether Sunflower and OBS are connected and when text last arrived, and send a test subtitle before going live.</li>
+    <li><b>Notification area.</b> Use the tray icon to reopen settings or exit after closing the window.</li>
     <li><b>Subtitle text is not saved to disk.</b></li>
   </ul>
 
@@ -127,44 +129,52 @@
   <h2><span class="num">03</span>How to use</h2>
   <ol class="steps">
     <li><b>Install and open the program.</b> For the portable version, extract the zip to a permanent folder first.</li>
-    <li><b>Enter the room code</b> on the Sunflower tab. It is the letters and numbers after <code>/speaker/</code> in the session address. You do not need to keep the session page open.</li>
-    <li><b>Turn on OBS output</b> and copy the address.</li>
+    <li><b>Connect to Sunflower.</b> Select <i>Read Sunflower's live captions directly</i>. Enter the code after <code>/speaker/</code> in the session address, press Enter and choose Simplified Chinese. Check for fresh text in both languages during speech.</li>
+    <li><b>Turn on OBS output.</b> Select <i>This computer</i> on the OBS machine. On another computer select <i>Local network</i> and check the adapter and private network permission. Copy the full address.</li>
     <li><b>Add a Browser source in OBS.</b> Paste the address and set the width and height to match your canvas, such as 1920 × 1080.</li>
     <li><b>Send a test subtitle.</b> Viewers can see it too, so do this before going live.</li>
     <li><b>Add the same source to your other scenes</b> with <i>Add Existing</i>, and keep it at the top. Subtitles do not appear in a scene until you add the source there.</li>
   </ol>
+  <figure class="zoom">
+    <img src="sunflower-en.png" alt="Sunflower tab with the direct reading option ticked, a room code, and the time text last arrived for each language" width="744" height="821" loading="lazy">
+    <figcaption><b>Sunflower connection.</b> The option for direct reading is ticked, and both languages show when text last arrived. The room code and captions are simulated.</figcaption>
+  </figure>
+  <p><b>No subtitles during speech?</b> Check both <i>last text</i> timers. If both feeds have stopped, click <i>Retry</i> and keep the session tab visible. If only translation stops, check the language and retry. Translation alone does not trigger fallback. If <i>Retry</i> is greyed out, untick direct reading and tick it again, or restart the program.</p>
   <p>If OBS also captures the screen with the desktop subtitles, turn those off; otherwise viewers see two sets.</p>
   <p>The <a href="https://github.com/lofophil/software/blob/main/subtitle-display/docs/manual.md">user manual</a> covers both setups step by step, common problems and a checklist before going live.</p>
 
   <h2><span class="num">04</span>How it works</h2>
   <ol class="steps">
-    <li><b>Read.</b> The program opens Sunflower's caption pages for English and the translation in hidden WebView2 windows, and picks up new words as they appear.</li>
-    <li><b>Fallback.</b> If those pages cannot be reached, it reads the session page open in Chrome or Edge. That tab must stay visible.</li>
+    <li><b>Read.</b> The program opens Sunflower's caption pages for English and the translation in hidden WebView2 windows, and reads incoming text.</li>
+    <li><b>Fallback.</b> When neither feed delivers text, the app can switch to the same session in a visible Chrome or Edge tab. It switches back when direct reading recovers.</li>
     <li><b>Build the captions.</b> It wraps new text into lines, limits how many are shown, and hides them after a pause.</li>
     <li><b>Show.</b> The same captions go to the desktop and to a small web page inside the program, which OBS opens as a source.</li>
   </ol>
 
-  <h2><span class="num">05</span>What was tested (v1.3.0)</h2>
-  <p>All tests used simulated captions on one computer, with a headless Edge browser standing in for OBS.</p>
+  <h2><span class="num">05</span>What was tested (v1.3.1)</h2>
+  <p>All tests used simulated captions on one computer, with a headless Edge browser standing in for OBS. The long runs were made on the previous build, which differs from 1.3.1 only in its version number. Some other results come from earlier builds.</p>
   <table class="data">
-    <thead><tr><th>Test</th><th>Result</th></tr></thead>
+    <thead><tr><th>Check</th><th>Result</th></tr></thead>
     <tbody>
-      <tr><td>Two 120-minute runs, one with planned disconnections</td><td>No missing, repeated or out-of-order sentences outside the planned disconnections</td></tr>
-      <tr><td>Delay from text arriving to appearing on the page, one or two new lines</td><td>52 ms at most, in 420 samples</td></tr>
+      <tr><td>Two 120-minute runs, one with planned interruptions</td><td>No missing, repeated or out-of-order sentences outside the interruptions. The page reconnected afterwards</td></tr>
+      <tr><td>Delay from text arriving to appearing on the page, same computer, one or two new lines</td><td>264 ms at most during a 120-minute run (25,912 samples); 60 ms at most in a separate short test (420 samples)</td></tr>
+      <tr><td>The same delay when more than two lines arrive at once</td><td>678 ms at most (980 samples)</td></tr>
       <tr><td>Page background at 1920×1080 and 1280×720</td><td>Fully transparent outside the captions</td></tr>
       <tr><td>Default style over white, black and busy pictures</td><td>Contrast of at least 9.3:1</td></tr>
-      <tr><td>Sunflower connection stalls without closing</td><td><b>Not solved.</b> The status stays green, and old sentences are shown quickly afterwards</td></tr>
+      <tr><td>Both feeds disconnected</td><td>The app switched to the visible session tab and switched back when direct reading recovered</td></tr>
     </tbody>
   </table>
   <p class="muted" style="font-size:14px">The delay does not include Sunflower's recognition, OBS or Zoom. Delay between two computers has not been measured.</p>
 
   <h2><span class="num">06</span>Known limitations</h2>
   <ul>
-    <li>If the network stalls without disconnecting, there may be no warning. During a broadcast, check that the subtitles keep updating, not only that the status is green.</li>
+    <li>A network stall of up to about 9 seconds, or a stall of the caption channel alone, may give no warning and can replay earlier lines on recovery. During a broadcast, watch <i>last text … s ago</i> on the Sunflower tab, not only the green status.</li>
+    <li>If only the translation stops arriving, the program does not switch to the browser. English continues.</li>
     <li>After a reconnection, one old sentence may appear, or the first one or two new sentences may be missing.</li>
     <li>If the other computer's address changes in the local network setup, you must update it in OBS yourself.</li>
     <li>The program depends on how Sunflower's pages are built. If they change, it may need an update.</li>
     <li>It uses .NET 8, which Microsoft stopped supporting in November 2026.</li>
+    <li>If you start OBS first, you may need to click <i>Refresh cache of current page</i> in the source properties once.</li>
   </ul>
 
   <section class="related" data-optional>
@@ -174,8 +184,9 @@
 
   <section class="related">
     <h2><span class="num">08</span>Changelog</h2>
-    <ul class="changelog">
-      <li><span class="v">v1.3.0</span> · Dec 2026 — Transparent subtitles for OBS, on the same computer or over the local network; separate OBS size and position; connection status and test subtitle; portable version. New lines appear sooner, a lost translation connection is reported, and a room code you type is no longer replaced.</li>
+    <ul class="changelog" id="history">
+      <li><span class="v">v1.3.1</span> · Dec 2026 — Fixes direct reading, which could leave both languages blank; shows when each language last received text; switches to a visible session tab when neither language delivers text; no longer stays green or replays old sentences after a network stall of more than about 9 seconds. Tested with simulated captions; live speech is untested.</li>
+      <li><span class="v">v1.3.0</span> · 24 Dec 2026 — Transparent subtitles for OBS, on the same computer or over the local network; separate OBS size and position; connection status and test subtitle; portable version. New lines appear sooner, a lost translation connection is reported, and a room code you type is no longer replaced.<br>Download: <a href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe">64-bit</a> (59.0 MB) · <a href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.0">all 1.3.0 files</a><br><span class="hash">64-bit SHA-256: 66ADE90B2ADF3B7678D66CD36556630DB6D5CF41C7D6ADE92887E880FE911659</span><br><span class="hash">32-bit SHA-256: 45481147F3306A7ABC5A057DFC75B6C5E0852AB13DDB3A92C607EB3003F3E40E</span><br><span class="hash">Portable SHA-256: FC3F9012E68D362E71D8AB9F96A88F11E9BC6E56BE6307B0E0691F51B3F63683</span></li>
       <li><span class="v">v1.2.0</span> · 4 Dec 2026 — Reads Sunflower’s live caption page, so the browser can be minimised; faster updates; runs in the notification area with optional start with Windows; stays above full-screen slideshows.<br>Download: <a href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe">64-bit</a> (48.8 MB) · <a href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0-x86.exe">32-bit</a> (44.2 MB)<br><span class="hash">64-bit SHA-256: C1BA2BCCE07F68F3F24B771CB2B98FB4788C1089C1E94ED6F5BC74EC3B48465F</span><br><span class="hash">32-bit SHA-256: BE51DD9DDD0F51FF8B6B0B0A1E45A70FF4CBE0DD2D1B78C6832D17BA1F87E0A8</span></li>
       <li><span class="v">v1.1.0</span> · Nov 2026 — English interface alongside Chinese; separate 32-bit build.</li>
       <li><span class="v">v1.0.0</span> · Nov 2026 — First version: reads the open browser page.</li>

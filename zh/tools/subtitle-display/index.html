@@ -45,22 +45,21 @@
     <img class="tool-icon img" src="../../../tools/subtitle-display/icon.png" alt="字幕显示器图标" width="64" height="64">
     <div>
       <h1>字幕显示器 Subtitle Display</h1>
-      <p class="dek">把 Sunflower 双语字幕叠加到 OBS 画面，也可以显示在桌面上。在各个 OBS 场景中加入同一个透明来源后，切换摄像头、另一台电脑和幻灯片时，字幕都在。</p>
+      <p class="dek">把 Sunflower 的英文和翻译显示在 Windows 桌面上，或把透明字幕页加到 OBS。用“添加现有”让摄像头、另一台电脑和 PPT 场景共用同一个字幕来源。</p>
       <div class="tags" style="margin-top:10px"><span class="tag violet">Windows</span><span class="tag">双语字幕</span><span class="tag">OBS 来源</span><span class="tag amber">需要联网</span></div>
     </div>
   </div>
 
   <div class="download-box">
     <div class="dl-buttons">
-      <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe">下载 1.3.0</a>
-      <span class="sub">推荐 64 位安装包 · 59.0 MB</span>
-      <a class="btn btn-ghost" href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.0">全部文件</a>
-      <span class="sub">32 位安装包 · 便携版 zip</span>
+      <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.1/SubtitleDisplay-Setup-1.3.1.exe">下载 1.3.1</a>
+      <span class="sub">64 位安装包 · 32 位安装包 · 64 位便携 zip</span>
+      <a class="btn btn-ghost" href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.1">全部文件</a>
     </div>
     <dl>
-      <dt>版本</dt><dd>1.3.0</dd>
+      <dt>版本</dt><dd>1.3.1</dd>
       <dt>发布日期</dt><dd>2026 年 12 月</dd>
-      <dt>系统要求</dt><dd>Windows 10（1809 及以上）、11 或 Server 2019+</dd>
+      <dt>系统要求</dt><dd>Windows 10（1809 及以上）或 Windows 11</dd>
       <dt>使用条件</dt><dd>正在进行的 Sunflower 会场 · 能访问 app.sunflowerai.io · 直播时另需 OBS</dd>
       <dt>运行库</dt><dd>已包含 .NET · 缺少 Microsoft WebView2 时安装程序自动安装</dd>
       <dt>界面语言</dt><dd>中文 / English</dd>
@@ -70,19 +69,21 @@
 
   <div class="note"><b>独立工具。</b>字幕显示器不是 Sunflower AI、OBS 或 Zoom 的官方产品，与它们没有隶属或合作关系。它只读取字幕，不修改网页、OBS 或 Zoom。语音识别和翻译由 Sunflower 完成，您需要有自己的 Sunflower 会场。</div>
 
-  <div class="note"><b>目前只用模拟字幕测试过。</b>1.3.0 在 64 位 Windows Server 2022 上测试。真实的 Sunflower 会场、OBS、Zoom、两台电脑之间的局域网、Windows 10 / 11、32 位版，以及安装、升级和卸载，都尚未在真机上确认。正式直播前，请完整试一遍。</div>
+  <div class="note"><b>从 1.3.0 升级？</b>1.3.0 直接读取时，两种语言可能都没有文字。以前为此取消过“直接读取 Sunflower 实时字幕”的，升级后请重新勾选并试讲。</div>
+
+  <div class="note"><b>尚未在真机上确认。</b>1.3.1 在 64 位 Windows Server 2022 上用模拟字幕测试。在真实会场，英文和翻译都能连接，但检查时没有收到文字。真实讲话、最小化浏览器和切换标签时的双语字幕、OBS、虚拟摄像头、Zoom、双机局域网和防火墙均未测试。Windows 10 / 11、32 位版运行、安装、升级和卸载也未测试。正式直播前，请完整试一遍。</div>
 
   <div class="note"><b>安装前请看。</b>安装程序需要管理员权限。文件没有数字签名，Windows 可能显示<i>“未知发布者”</i>或<i>“Windows 已保护你的电脑”</i>。下面的 SHA-256 与下载的文件一致时，点<i>“更多信息” → “仍要运行”</i>；不一致时不要运行。同一台电脑只装一个版本。</div>
 
   <table class="data">
     <thead><tr><th>文件</th><th>SHA-256</th></tr></thead>
     <tbody>
-      <tr><td>SubtitleDisplay-Setup-1.3.0.exe<br>64 位 · 59.0 MB</td><td class="hash">66ADE90B2ADF3B7678D66CD36556630DB6D5CF41C7D6ADE92887E880FE911659</td></tr>
-      <tr><td>SubtitleDisplay-Setup-1.3.0-x86.exe<br>32 位 · 53.5 MB</td><td class="hash">45481147F3306A7ABC5A057DFC75B6C5E0852AB13DDB3A92C607EB3003F3E40E</td></tr>
-      <tr><td>SubtitleDisplay-Portable-1.3.0-x64.zip<br>64 位，不需要安装 · 76.4 MB</td><td class="hash">FC3F9012E68D362E71D8AB9F96A88F11E9BC6E56BE6307B0E0691F51B3F63683</td></tr>
+      <tr><td>SubtitleDisplay-Setup-1.3.1.exe<br>64 位 · 59.0 MB</td><td class="hash">E131ABF7DE5EB78E47C7C6971D485E0491FBAF9A52B1D5A07C8F97690EA9D9A1</td></tr>
+      <tr><td>SubtitleDisplay-Setup-1.3.1-x86.exe<br>32 位 · 53.5 MB</td><td class="hash">A6C67B0F48FF4896296AAE5E279C36A6EABDD3EADA26390EEF288D8761F33B76</td></tr>
+      <tr><td>SubtitleDisplay-Portable-1.3.1-x64.zip<br>64 位，不需要安装 · 76.4 MB</td><td class="hash">EEFE77123100F048948CCB259A424D317B675199A6DAC550FD27303622729F77</td></tr>
     </tbody>
   </table>
-  <p class="muted" style="font-size:14px">在 PowerShell 中核对文件：<code>Get-FileHash .\SubtitleDisplay-Setup-1.3.0.exe</code></p>
+  <p class="muted" style="font-size:14px">在 PowerShell 中核对文件：<code>Get-FileHash .\SubtitleDisplay-Setup-1.3.1.exe</code></p>
 
   <figure class="zoom">
     <img src="../../../tools/subtitle-display/illustration-bilingual.svg" alt="示意图：幻灯片下方显示一行英文和对应的中文翻译" loading="lazy">
@@ -92,12 +93,13 @@
   <h2><span class="num">01</span>功能</h2>
   <ul>
     <li><b>OBS 字幕。</b>用 OBS 自带的浏览器来源打开透明的字幕页面，不需要插件。</li>
-    <li><b>桌面字幕。</b>显示在其他窗口之上，包括全屏 PowerPoint，可以拖到任意屏幕。</li>
+    <li><b>桌面字幕。</b>选择显示器并调整字幕的位置和宽度。</li>
     <li><b>一份内容，两处显示。</b>两种字幕的文字、颜色和字体相同，可以分别开关。OBS 字幕的字号、宽度和位置单独设置。</li>
     <li><b>只显示英文、只显示翻译，或双语。</b>可选上下顺序；翻译语言来自该会场的语言设置。</li>
-    <li><b>滚动字幕。</b>默认每种语言最多两行，停止讲话 2 秒后隐藏。</li>
-    <li><b>状态清楚。</b>可以看到 Sunflower 和 OBS 是否已连接，开播前可发送测试字幕。</li>
-    <li><b>在右下角托盘运行。</b>关闭窗口不会停止字幕，可以开机自动启动。</li>
+    <li><b>滚动字幕。</b>默认每种语言最多两行，停止更新 2 秒后隐藏。</li>
+    <li><b>直接读取与备用读取。</b>直接读取使用 WebView2。显示“备用读取”时，保持浏览器中的会场标签页可见。</li>
+    <li><b>状态清楚。</b>可以看到 Sunflower 和 OBS 是否已连接、最近几秒前收到文字，开播前可发送测试字幕。</li>
+    <li><b>托盘运行。</b>关闭设置窗口后，从托盘图标重新打开设置或退出。</li>
     <li><b>字幕文字不写入磁盘。</b></li>
   </ul>
 
@@ -127,44 +129,52 @@
   <h2><span class="num">03</span>使用方法</h2>
   <ol class="steps">
     <li><b>安装并打开软件。</b>便携版请先解压到固定的文件夹。</li>
-    <li><b>填写房间号。</b>在“Sunflower”标签页中填写会场网址里 <code>/speaker/</code> 后面的字母和数字。之后不需要一直开着会场网页。</li>
-    <li><b>打开“OBS 输出”</b>，复制网址。</li>
+    <li><b>连接 Sunflower。</b>勾选“直接读取 Sunflower 实时字幕”，填写会场网址中 <code>/speaker/</code> 后的房间号，按 Enter 并选择简体中文。请人讲话，确认英文和翻译都在更新。</li>
+    <li><b>打开“OBS 输出”。</b>在 OBS 电脑上选“本机”。如在另一台电脑运行，选“局域网”，核对网卡和专用网络权限，再复制完整网址。</li>
     <li><b>在 OBS 中添加“浏览器”来源。</b>粘贴网址，宽度和高度与画布相同，例如 1920 × 1080。</li>
     <li><b>发送测试字幕。</b>观众也会看到，请在开播前使用。</li>
     <li><b>把同一来源加到其他场景。</b>选择“添加现有”，并放在最上层。没有加入来源的场景不会出现字幕。</li>
   </ol>
+  <figure class="zoom">
+    <img src="../../../tools/subtitle-display/sunflower-zh.png" alt="“Sunflower”标签页：已勾选直接读取，显示房间号和两种语言最近收到文字的时间" width="744" height="821" loading="lazy">
+    <figcaption><b>Sunflower 连接。</b>已勾选直接读取，两种语言都显示最近几秒前收到文字。图中的房间号和字幕都是模拟的。</figcaption>
+  </figure>
+  <p><b>有人讲话却没有字幕？</b>查看两路“最近收到文字”。若两路都停住，点“重试”，再让同一会场的浏览器标签页保持可见。若仅翻译停住，软件不会自动改读浏览器，请核对翻译语言后重试。“重试”是灰色时，取消勾选“直接读取”再重新勾选，或重启软件。</p>
   <p>如果 OBS 同时采集了显示桌面字幕的屏幕，请关闭桌面字幕，否则观众会看到两份字幕。</p>
   <p>两种用法的分步设置、常见问题和直播前检查清单，见<a href="https://github.com/lofophil/software/blob/main/subtitle-display/docs/manual.zh-CN.md">用户手册</a>。</p>
 
   <h2><span class="num">04</span>工作原理</h2>
   <ol class="steps">
-    <li><b>读取。</b>软件在隐藏的 WebView2 窗口中打开 Sunflower 的英文和翻译字幕页面，出现新词时立即取得。</li>
-    <li><b>备用。</b>打不开这些页面时，改为读取 Chrome 或 Edge 中的会场页面，这时该标签页要保持可见。</li>
+    <li><b>读取。</b>软件在隐藏的 WebView2 窗口中打开 Sunflower 的英文和翻译字幕页面，读取新出现的文字。</li>
+    <li><b>备用。</b>两路都收不到文字时，软件可改读 Chrome 或 Edge 中可见的同一会场。直接读取恢复后自动切回。</li>
     <li><b>整理。</b>把新文字分行，限制行数，停顿后隐藏。</li>
     <li><b>显示。</b>同一份字幕送到桌面，也送到软件内置的网页，由 OBS 作为来源打开。</li>
   </ol>
 
-  <h2><span class="num">05</span>测试结果（v1.3.0）</h2>
-  <p>全部测试都在一台电脑上用模拟字幕进行，并用无界面的 Edge 浏览器代替 OBS。</p>
+  <h2><span class="num">05</span>测试结果（v1.3.1）</h2>
+  <p>全部测试都在一台电脑上用模拟字幕进行，并用无界面的 Edge 浏览器代替 OBS。长时间运行在上一次构建上完成，它与 1.3.1 只有版本号不同；其他结果有一部分来自更早的构建。</p>
   <table class="data">
-    <thead><tr><th>测试</th><th>结果</th></tr></thead>
+    <thead><tr><th>项目</th><th>结果</th></tr></thead>
     <tbody>
-      <tr><td>两轮各运行 120 分钟，其中一轮包含计划内的断开</td><td>计划内断开以外，没有缺少、重复或错序</td></tr>
-      <tr><td>新增一两行时，从收到文字到页面显示的时间</td><td>420 个样本，最长 52 毫秒</td></tr>
+      <tr><td>两轮各 120 分钟，其中一轮模拟中断</td><td>计划中断以外没有漏句、重复或错序。页面在中断后重新连接</td></tr>
+      <tr><td>本机新增一两行时，从收到文字到页面显示的时间</td><td>120 分钟运行中最长 264 毫秒（25,912 个样本）；另一次短测最长 60 毫秒（420 个样本）</td></tr>
+      <tr><td>同时新增超过两行时的同一时间</td><td>最长 678 毫秒（980 个样本）</td></tr>
       <tr><td>1920×1080 和 1280×720 下的页面背景</td><td>字幕以外完全透明</td></tr>
       <tr><td>默认样式叠加在白色、黑色和复杂画面上</td><td>对比度不低于 9.3:1</td></tr>
-      <tr><td>与 Sunflower 的连接卡住但没有断开</td><td><b>尚未解决。</b>状态仍为绿色，恢复后旧句子会快速显示一遍</td></tr>
+      <tr><td>两路都断开</td><td>软件切到可见的浏览器页面，直接读取恢复后切回</td></tr>
     </tbody>
   </table>
   <p class="muted" style="font-size:14px">以上时间不包括 Sunflower 识别、OBS 和 Zoom 的延迟。两台电脑之间的延迟尚未测量。</p>
 
   <h2><span class="num">06</span>已知限制</h2>
   <ul>
-    <li>网络卡住但没有断开时，可能没有提示。直播中请留意字幕是否在更新，不要只看绿色状态。</li>
+    <li>网络停住不足约 9 秒，或只有字幕通道停住时，可能没有提示，恢复后可能快速补播。直播中请看“Sunflower”标签页的“最近收到文字：几秒前”，不要只看绿色状态。</li>
+    <li>只有翻译没有送来时，不会改读浏览器；英文继续显示。</li>
     <li>重新连接后，可能多显示一句旧话，或少显示最先的一两句新话。</li>
     <li>使用局域网时，如果另一台电脑的地址变了，需要您在 OBS 中更换网址。</li>
     <li>软件依赖 Sunflower 网页的结构，Sunflower 改版后可能需要更新。</li>
     <li>软件使用 .NET 8，微软已在 2026 年 11 月停止支持。</li>
+    <li>如果先开 OBS 后开字幕显示器，第一次载入可能需要在来源属性中点“刷新当前页面缓存”。</li>
   </ul>
 
   <section class="related" data-optional>
@@ -174,8 +184,9 @@
 
   <section class="related">
     <h2><span class="num">08</span>更新日志</h2>
-    <ul class="changelog">
-      <li><span class="v">v1.3.0</span> · 2026 年 12 月——新增 OBS 透明字幕，可在本机或通过局域网使用；OBS 字幕的大小和位置单独设置；显示连接状态，可发送测试字幕；新增便携版。新字幕显示更快；翻译断开时会提示；手动填写的房间号不再被改掉。</li>
+    <ul class="changelog" id="history">
+      <li><span class="v">v1.3.1</span> · 2026 年 12 月——修正直接读取时两种语言都没有文字的问题；分别显示最近收到英文和翻译的时间；两路都收不到文字时，自动改读可见的会场页面；网络停住超过约 9 秒时不再一直显示绿色，恢复后不补播旧句子。已用模拟字幕测试，真实讲话未测试。</li>
+      <li><span class="v">v1.3.0</span> · 2026 年 12 月 24 日——新增 OBS 透明字幕，可在本机或通过局域网使用；OBS 字幕的大小和位置单独设置；显示连接状态，可发送测试字幕；新增便携版。新字幕显示更快；翻译断开时会提示；手动填写的房间号不再被改掉。<br>下载：<a href="https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe">64 位</a>（59.0 MB）· <a href="https://github.com/lofophil/software/releases/tag/subtitle-display-v1.3.0">1.3.0 全部文件</a><br><span class="hash">64 位 SHA-256：66ADE90B2ADF3B7678D66CD36556630DB6D5CF41C7D6ADE92887E880FE911659</span><br><span class="hash">32 位 SHA-256：45481147F3306A7ABC5A057DFC75B6C5E0852AB13DDB3A92C607EB3003F3E40E</span><br><span class="hash">便携版 SHA-256：FC3F9012E68D362E71D8AB9F96A88F11E9BC6E56BE6307B0E0691F51B3F63683</span></li>
       <li><span class="v">v1.2.0</span> · 2026 年 12 月 4 日——读取 Sunflower 实时字幕页面，浏览器可以最小化；字幕更新更快；在托盘运行，可开机启动；始终显示在全屏放映之上。<br>下载：<a href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0.exe">64 位</a>（48.8 MB）· <a href="https://github.com/ozatlas/ozatlas.github.io/releases/download/subtitle-display-v1.2.0/SubtitleDisplay-Setup-1.2.0-x86.exe">32 位</a>（44.2 MB）<br><span class="hash">64 位 SHA-256：C1BA2BCCE07F68F3F24B771CB2B98FB4788C1089C1E94ED6F5BC74EC3B48465F</span><br><span class="hash">32 位 SHA-256：BE51DD9DDD0F51FF8B6B0B0A1E45A70FF4CBE0DD2D1B78C6832D17BA1F87E0A8</span></li>
       <li><span class="v">v1.1.0</span> · 2026 年 11 月——增加英文界面；单独的 32 位版本。</li>
       <li><span class="v">v1.0.0</span> · 2026 年 11 月——第一版：读取打开的浏览器页面。</li>
