@@ -1,14 +1,17 @@
 {
   "run": "S-20261224-154938",
-  "version": 1,
+  "version": 2,
   "files": {
-    "tools/omnideck/favorites-en.png": "d9f60aa1433559c5bfddc548a62c88833dcafe31",
-    "tools/omnideck/index.html": "9ca305ed5246c0afccf223ccc7a1dae2542082b0",
-    "tools/omnideck/layout-en.png": "5029b44cfc5320a58cff34be1c73ad3536092612",
-    "tools/omnideck/main.png": "e7a6ddc6f6ea05996d5467b2a68220d89ec78244",
-    "zh/tools/omnideck/favorites-zh.png": "c17c3256eaa29ec416a60c41648c5c165c273a16",
-    "zh/tools/omnideck/index.html": "087b5298d258fdd002fa101e32f3e42838cedf71",
-    "zh/tools/omnideck/layout-zh.png": "04a1a85131cccca40effbbf01c03cc8e1b3dd8f2",
-    "zh/tools/omnideck/main.png": "e7a6ddc6f6ea05996d5467b2a68220d89ec78244"
+    "tools/omnideck/ask-en.png": "0b278f46ebff38fc2e5c7742e5a8150bff9db9a0",
+    "tools/omnideck/favorites-en.png": "81ba49fb51eb01f854bf51c1e50381d6db01159b",
+    "tools/omnideck/index.html": "b11da59a6175d5a8ff6853c1feaa3e052b01d7bb",
+    "tools/omnideck/main.png": "c7a6915770556fc53494eb8ef930937e713c06f2",
+    "tools/omnideck/translate.png": "87d4dfb225ff4bf1705ee4991a93fb2b28f26ec1",
+    "zh/tools/omnideck/ask-zh.png": "db7b9c243258c64a588c6b460dd65b15e5eee990",
+    "zh/tools/omnideck/favorites-zh.png": "e4126ab791355d589f2ca00c2e6658e48359df92",
+    "zh/tools/omnideck/index.html": "dc5244eafa28f74efee178d74879ea9e7e236c0b",
+    "zh/tools/omnideck/layout-zh.png": "e08c2a95c628f90e8bcd950cc55322144c3d727b",
+    "zh/tools/omnideck/main.png": "c7a6915770556fc53494eb8ef930937e713c06f2",
+    "zh/tools/omnideck/translate.png": "87d4dfb225ff4bf1705ee4991a93fb2b28f26ec1"
   }
 }

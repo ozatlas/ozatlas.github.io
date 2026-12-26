@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniDeck — OzAtlas</title>
-<meta name="description" content="把 X、Facebook、Instagram、Truth Social、TikTok 的官方网页并排放在一个窗口中，并把重要内容收藏到本机的 Windows 软件。">
+<meta name="description" content="把 16 个社交平台的官方网页并排放在一个窗口中，把重要内容收藏到本机，并能用自己的 AI 接口总结和翻译的 Windows 软件。">
 <meta name="theme-color" content="#070b14">
 <link rel="canonical" href="https://ozatlas.github.io/zh/tools/omnideck/">
 <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
@@ -36,25 +36,25 @@
         <div class="tool-icon" aria-hidden="true">OD</div>
         <div>
           <h1>OmniDeck</h1>
-          <p class="lead">在一个窗口中并排查看五个社交平台，布局和收藏都保存在本机。</p>
+          <p class="lead">在一个窗口中并排查看各个社交平台，还可以用 AI 助手向所有平台提问。</p>
         </div>
       </div>
       <div class="tags">
         <span class="tag violet">Windows</span>
         <span class="tag plain">免费</span>
         <span class="tag plain">中文 / English</span>
-        <span class="tag plain">1.0.0</span>
+        <span class="tag plain">2.0.0</span>
       </div>
 
       <div class="download-box">
         <div class="dl-buttons">
-          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v1.0.0/OmniDeck-1.0.0-setup.exe">下载 OmniDeck</a>
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.0.0/OmniDeck-2.0.0-setup.exe">下载 OmniDeck</a>
           <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">源代码</a>
         </div>
         <dl>
-          <dt>版本</dt><dd>1.0.0</dd>
+          <dt>版本</dt><dd>2.0.0</dd>
           <dt>系统</dt><dd>64 位 Windows</dd>
-          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v1.0.0">发布页</a></dd>
+          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.0.0">发布页</a></dd>
           <dt>许可</dt><dd>MIT</dd>
         </dl>
       </div>
@@ -65,12 +65,12 @@
 
       <figure class="zoom">
         <img src="main.png" alt="OmniDeck 并排显示未登录的 X、Facebook 和 Instagram">
-        <figcaption>第一次打开时，五个平台各有一列。</figcaption>
+        <figcaption>第一次打开时，已有五个平台各一列。</figcaption>
       </figure>
 
       <h2>功能</h2>
       <ul class="highlights">
-        <li>并排显示 X、Facebook、Instagram、Truth Social、TikTok 的官方网页，也可以把任意 <code>https</code> 网址新增为栏目。</li>
+        <li>并排显示 16 个平台：X、Facebook、Instagram、Truth Social、TikTok、YouTube、微信、QQ 空间、微博、小红书、抖音、哔哩哔哩、知乎、Threads、Reddit、LinkedIn，也可以把任意 <code>https</code> 网址新增为栏目。</li>
         <li>同一平台的两个账号可以并排使用，登录互不影响。</li>
         <li>多列、主次、四宫格三种布局，切换时网页不重新加载。</li>
         <li>工作空间保存栏目、宽度、缩放和账号，正常关闭或异常退出后都能恢复。</li>
@@ -78,14 +78,30 @@
         <li>看不见的工作空间自动暂停；一个网页崩溃时，其他网页继续运行。</li>
       </ul>
 
+      <h2>AI 助手（可选）</h2>
+      <ul class="highlights">
+        <li><strong>提问总结：</strong>输入一个问题，在所有工作空间中勾选的平台上搜索，得到综合结论和每个平台的小结。</li>
+        <li><strong>翻译讲解：</strong>右键一句话，得到中文译文、句子结构、语法讲解、词语和表达。</li>
+        <li><strong>使用自己的接口：</strong>可以接入 ChatGPT、Claude、DeepSeek、Gemini、Kimi、通义千问、智谱 GLM 或自定义接口，费用由你的 API 账号承担。</li>
+      </ul>
+      <p>AI 功能只用本机的替代服务测试过，没有连接过真实的 AI 公司。AI 的回答可能有错，重要内容请核对原文。</p>
+
       <div class="gallery">
+        <figure class="zoom">
+          <img src="ask-zh.png" loading="lazy" alt="AI 助手面板，列出所有工作空间的栏目">
+          <figcaption>一个问题，可以勾选所有工作空间的栏目。</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="translate.png" loading="lazy" alt="一个英文句子的中文译文、句子结构、语法讲解和词语">
+          <figcaption>翻译并讲解一个句子。图中的回答是替代服务的示例文字。</figcaption>
+        </figure>
         <figure class="zoom">
           <img src="layout-zh.png" loading="lazy" alt="四宫格布局，一屏显示四个栏目">
           <figcaption>四宫格布局，图中是测试网页。</figcaption>
         </figure>
         <figure class="zoom">
           <img src="favorites-zh.png" loading="lazy" alt="收藏栏，有搜索框和“导出 CSV”按钮">
-          <figcaption>收藏和搜索，图中是测试网页。</figcaption>
+          <figcaption>收藏和搜索，图中是测试内容。</figcaption>
         </figure>
       </div>
 
@@ -94,26 +110,29 @@
         <li>64 位 Windows 10 或 11</li>
         <li><a href="https://developer.microsoft.com/microsoft-edge/webview2/consumer/">Microsoft Edge WebView2 运行时</a>：Windows 11 自带，大多数 Windows 10 电脑也已安装</li>
         <li>已包含 .NET，不需要另外安装</li>
+        <li>只有使用 AI 助手时，才需要你自己的 API 密钥</li>
       </ul>
 
       <h2>尚未在真机上确认</h2>
       <p>测试在 64 位 Windows Server 2022 上进行，只用了测试网页和未登录的公开页面。以下内容还没有确认：</p>
       <ul>
         <li>Windows 10 和 11</li>
-        <li>五个平台的真实登录和视频播放</li>
+        <li>各平台的真实登录和视频播放</li>
+        <li>各家真实的 AI 公司，以及登录后 AI 助手能从各平台读到多少内容</li>
         <li>安装、覆盖安装和卸载</li>
         <li>三块屏幕同时使用，以及通过远程桌面使用</li>
         <li>用 Ctrl+滚轮缩放、托盘图标和它的菜单，以及拖动栏目时标出插入位置的竖线</li>
       </ul>
-      <p>“用 Google 登录”在内嵌网页中很可能被 Google 拒绝。请用平台自己的密码登录，或在外部浏览器打开。</p>
+      <p>“用 Google 登录”在内嵌网页中可能被 Google 拒绝。请用平台自己的密码登录，或在外部浏览器打开。使用 AI 助手前请先登录：没有登录时，它可能把登录页也算作已总结。</p>
 
       <h2>隐私</h2>
-      <p>OmniDeck 不收集密码，不上传您的数据，不抓取平台内容，不自动发帖，不拦截广告，也不改动平台网页。</p>
+      <p>OmniDeck 不收集平台密码，不自动滚动、点击或发帖，不拦截广告，也不改动平台网页。</p>
+      <p>AI 接口默认没有设置。设置后，只在你点击时，把问题、所勾选栏目中的文字或所选的句子发给你选的公司。API 密钥加密保存在本机。</p>
       <p>网页保留了微软的 SmartScreen 检查，部分网址会发送给微软。网页组件 WebView2 也会向微软发送必要的诊断数据。</p>
 
       <h2>帮助和许可</h2>
-      <p><a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md">使用手册</a>包括安装、第一次使用、常见问题和卸载。</p>
-      <p>OmniDeck 自己的代码使用 MIT 许可，第三方组件保留各自的许可。OmniDeck 与所显示的平台没有关联，它们的名称和标志归各自所有者所有。</p>
+      <p><a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md">使用手册</a>包括安装、第一次使用、AI 助手、常见问题和卸载。</p>
+      <p>OmniDeck 自己的代码使用 MIT 许可，第三方组件保留各自的许可。OmniDeck 与所显示的平台和可以接入的 AI 公司没有关联，它们的名称和标志归各自所有者所有。</p>
     </article>
 </main>
 
