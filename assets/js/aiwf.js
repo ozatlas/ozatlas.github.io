@@ -4,6 +4,23 @@
   var OZ = window.OZ; if (!OZ) return;
   var tools = [
   {
+    "id": "omnideck",
+    "name": {
+      "en": "OmniDeck",
+      "zh": "OmniDeck"
+    },
+    "summary": {
+      "en": "A Windows app that shows the official web pages of X, Facebook, Instagram, Truth Social and TikTok side by side, saves layouts as workspaces, and keeps your favorites on your own computer.",
+      "zh": "把 X、Facebook、Instagram、Truth Social、TikTok 的官方网页并排放在一个窗口中，按工作空间保存布局，并把重要内容收藏到本机的 Windows 软件。"
+    },
+    "platforms": [
+      "windows"
+    ],
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "download": "https://github.com/lofophil/software/releases/download/omnideck-v1.0.0/OmniDeck-1.0.0-setup.exe"
+  },
+  {
     "id": "subtitle-display",
     "name": {
       "en": "Subtitle Display",
