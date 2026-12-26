@@ -10,15 +10,15 @@
       "zh": "OmniDeck"
     },
     "summary": {
-      "en": "A Windows app that shows the official web pages of X, Facebook, Instagram, Truth Social and TikTok side by side, saves layouts as workspaces, and keeps your favorites on your own computer.",
-      "zh": "把 X、Facebook、Instagram、Truth Social、TikTok 的官方网页并排放在一个窗口中，按工作空间保存布局，并把重要内容收藏到本机的 Windows 软件。"
+      "en": "A Windows app that shows the official web pages of 16 social platforms side by side and keeps layouts and favorites on your own computer. With your own AI key, it can summarize your platforms and explain sentences in Chinese.",
+      "zh": "把 16 个社交平台的官方网页并排放在一个窗口中，布局和收藏保存在本机的 Windows 软件。接入自己的 AI 接口后，可以总结各平台的内容，并翻译讲解句子。"
     },
     "platforms": [
       "windows"
     ],
-    "version": "1.0.0",
-    "date": "2026-12-26",
-    "download": "https://github.com/lofophil/software/releases/download/omnideck-v1.0.0/OmniDeck-1.0.0-setup.exe"
+    "version": "2.0.0",
+    "date": "2026-12-27",
+    "download": "https://github.com/lofophil/software/releases/download/omnideck-v2.0.0/OmniDeck-2.0.0-setup.exe"
   },
   {
     "id": "subtitle-display",
@@ -27,16 +27,16 @@
       "zh": "字幕显示器"
     },
     "summary": {
-      "en": "Free Windows tool that shows a Sunflower session's English transcript and translation as desktop subtitles, and as a transparent source in OBS. Version 1.3.0 has been tested with simulated captions only.",
-      "zh": "免费的 Windows 工具，把 Sunflower 会场的英文识别和翻译显示成桌面字幕，也可作为透明来源加到 OBS 画面。1.3.0 目前只用模拟字幕测试过。"
+      "en": "Display English and translated Sunflower captions on Windows, with a transparent page for OBS on the same computer or a local network. Live speech, two computers, OBS and Zoom have yet to be confirmed on real equipment.",
+      "zh": "Windows 双语字幕工具，可在桌面显示 Sunflower 的英文和翻译，并为 OBS 提供透明字幕页面。支持本机或局域网设置。真实讲话、双机和 OBS、Zoom 尚未在真机上确认。"
     },
     "platforms": [
       "windows"
     ],
-    "version": "1.3.0",
-    "date": "2026-12-24",
+    "version": "1.3.1",
+    "date": "2026-12-27",
     "iconImg": "icon.png",
-    "download": "https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.0/SubtitleDisplay-Setup-1.3.0.exe",
+    "download": "https://github.com/lofophil/software/releases/download/subtitle-display-v1.3.1/SubtitleDisplay-Setup-1.3.1.exe",
     "update": true
   }
 ];
