@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniDeck — OzAtlas</title>
-<meta name="description" content="A Windows app that shows the official web pages of 16 social platforms side by side, keeps your favorites on your own computer, and can summarize and translate with your own AI service.">
+<meta name="description" content="A Windows app that shows the official web pages of 16 social platforms side by side, keeps your favorites on your own computer, and can summarize, chart and translate with your own AI service.">
 <meta name="theme-color" content="#070b14">
 <link rel="canonical" href="https://ozatlas.github.io/tools/omnideck/">
 <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
@@ -43,18 +43,18 @@
         <span class="tag violet">Windows</span>
         <span class="tag plain">Free</span>
         <span class="tag plain">English / 中文</span>
-        <span class="tag plain">2.0.0</span>
+        <span class="tag plain">2.1.1</span>
       </div>
 
       <div class="download-box">
         <div class="dl-buttons">
-          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.0.0/OmniDeck-2.0.0-setup.exe">Download OmniDeck</a>
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.1.1/OmniDeck-2.1.1-setup.exe">Download OmniDeck</a>
           <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">Source code</a>
         </div>
         <dl>
-          <dt>Version</dt><dd>2.0.0</dd>
+          <dt>Version</dt><dd>2.1.1</dd>
           <dt>System</dt><dd>64-bit Windows</dd>
-          <dt>All files</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.0.0">Release page</a></dd>
+          <dt>All files</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.1.1">Release page</a></dd>
           <dt>License</dt><dd>MIT</dd>
         </dl>
       </div>
@@ -72,32 +72,51 @@
       <ul class="highlights">
         <li>Shows 16 platforms in columns: X, Facebook, Instagram, Truth Social, TikTok, YouTube, WeChat, Qzone, Weibo, Xiaohongshu, Douyin, Bilibili, Zhihu, Threads, Reddit and LinkedIn. Any <code>https</code> address can be a column too.</li>
         <li>Runs two accounts of the same platform side by side, with separate sign-ins.</li>
-        <li>Switches between Columns, Main and Grid layouts without reloading pages.</li>
-        <li>Saves columns, widths, zoom and accounts in workspaces, and restores them after a normal close or a crash.</li>
+        <li>Switches between Columns, Main and Grid layouts without reloading pages. Drag the lines between pages to change their width and height.</li>
+        <li>Saves columns, sizes, zoom and accounts in workspaces, and restores them after a normal close or a crash.</li>
         <li>Saves pages, links and selected text with tags and notes. Search in Chinese or English and export to CSV.</li>
         <li>Pauses workspaces you cannot see. If one page crashes, the others keep running.</li>
       </ul>
 
       <h2>AI assistant (optional)</h2>
       <ul class="highlights">
-        <li><strong>Ask platforms:</strong> type a question and search the platforms you check in all workspaces. You get an overall answer and a summary for each platform.</li>
+        <li><strong>Ask platforms:</strong> ask with a sentence, which the AI turns into keywords, or type your own keywords. OmniDeck searches the platforms you check in all workspaces and gives you an overall answer and a summary for each platform.</li>
+        <li><strong>Trends and network:</strong> after each summary, see when platforms mention events and how events, people, organizations, places and topics are connected. Color shows time, larger dots mean more influence, and line width and arrows show the connections.</li>
         <li><strong>Translate and explain:</strong> right-click a sentence to get a Chinese translation with its structure, grammar and vocabulary.</li>
+        <li><strong>Room to read:</strong> make the panels wider, or open the assistant and each chart in its own window.</li>
         <li><strong>Your own service:</strong> use your API key for ChatGPT, Claude, DeepSeek, Gemini, Kimi, Qwen, Zhipu GLM or a custom service. Your API account pays for its use.</li>
       </ul>
-      <p>The AI features have only been tested with a stand-in service, not with a real AI company. AI answers can be wrong, so check important points against the original.</p>
+      <p>The AI features have only been tested with a stand-in service, not with a real AI company. AI answers can be wrong, so check important points against the original. The charts show only what the columns had loaded, not whole platforms, and are not kept when you close OmniDeck.</p>
+
+      <figure class="zoom">
+        <img src="network-window.png" loading="lazy" alt="Network diagram in its own window: events from left to right in the order of time, colored from purple to yellow, with larger dots for more influence">
+        <figcaption>The network in its own window, from left to right through time. Chinese interface, with sample text from the stand-in service.</figcaption>
+      </figure>
 
       <div class="gallery">
         <figure class="zoom">
-          <img src="ask-en.png" loading="lazy" alt="Assistant panel with a question and a list of columns from all workspaces">
-          <figcaption>One question for the checked columns of all workspaces.</figcaption>
+          <img src="network-en.png" loading="lazy" alt="Trends panel with a small network, a time scale and a legend">
+          <figcaption>A small network in the panel. The names are sample text in Chinese.</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="trends-en.png" loading="lazy" alt="Bars for each day colored by platform, with a timeline of events below">
+          <figcaption>Mentions of events over time, with sample text.</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="ask-en.png" loading="lazy" alt="Assistant panel with a box for a question or keywords and the columns of all workspaces">
+          <figcaption>One question or a few keywords for the checked columns of all workspaces.</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="layout.png" loading="lazy" alt="Main layout with test pages; the upper pages are taller than the lower ones">
+          <figcaption>The Main layout with the dividing line moved down, shown with test pages.</figcaption>
         </figure>
         <figure class="zoom">
           <img src="translate.png" loading="lazy" alt="Chinese translation, sentence structure, grammar and vocabulary of an English sentence">
-          <figcaption>A sentence explained in Chinese. The answer is sample text from the stand-in service.</figcaption>
+          <figcaption>A sentence explained in Chinese. The answer is sample text. Taken with 2.0.0.</figcaption>
         </figure>
         <figure class="zoom">
           <img src="favorites-en.png" loading="lazy" alt="Favorites panel with a search box and an Export CSV button">
-          <figcaption>Favorites, shown with test pages. A page that fails can be reloaded on its own.</figcaption>
+          <figcaption>Favorites, shown with test pages. Taken with 2.0.0.</figcaption>
         </figure>
       </div>
 
@@ -108,22 +127,30 @@
         <li>.NET is included</li>
         <li>For the AI assistant only: your own API key</li>
       </ul>
+      <p>Upgrading? After that, 2.1.0 and older versions can no longer open your data. <a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.md#upgrade-from-an-older-version">Copy your data folder first</a> if you may want to go back.</p>
 
       <h2>Not yet confirmed on a real PC</h2>
       <p>Testing used test pages and signed-out public pages on 64-bit Windows Server 2022. These points are still open:</p>
       <ul>
         <li>Windows 10 and 11</li>
         <li>Signing in to the real platforms and playing their videos</li>
-        <li>Every real AI company, and how much the assistant can read from each platform once you are signed in</li>
-        <li>Installing, installing over an older copy and uninstalling</li>
+        <li>Every real AI company, the quality of the keywords, the accuracy of the charts, and how much the assistant can read from each platform once you are signed in</li>
+        <li>Installing, installing over an older version and uninstalling</li>
         <li>Three screens at once, and use over remote desktop</li>
         <li>Zooming with Ctrl and the mouse wheel, the tray icon with its menu, and the line that marks the new position while you drag a column</li>
       </ul>
-      <p>Google may refuse "Sign in with Google" in embedded pages. Use the platform's own password, or open the page in your browser. Sign in before you ask the assistant: it may count a sign-in page as summarized.</p>
+
+      <h2>Known issues</h2>
+      <ul>
+        <li>Google may refuse "Sign in with Google" in embedded pages. Use the platform's own password, or open the page in your browser.</li>
+        <li>A platform's own error page, such as the one TikTok sometimes shows, may be summarized as if it were content.</li>
+        <li>With many dots in the network, the text is very small when everything is shown. Zoom in, or use a separate window.</li>
+      </ul>
+      <p>The <a href="https://github.com/lofophil/software/tree/main/omnideck#known-issues">full list</a> is in the README.</p>
 
       <h2>Privacy</h2>
       <p>OmniDeck does not collect the passwords of sites. It does not scroll, click or post for you, block ads or change platform pages.</p>
-      <p>No AI service is set up at first. Once you set one up, your question, the text of the columns you checked or the sentence you picked is sent to the company you chose, only when you ask. API keys are encrypted on your computer.</p>
+      <p>No AI service is set up at first. Once you set one up, text is sent to the company you chose only when you ask: your question, the text of the columns you checked, or the sentence you picked. Asking with a sentence takes one more request to make the keywords, and each summary is followed by one more to make the charts. API keys are encrypted on your computer.</p>
       <p>Microsoft SmartScreen is on, so some addresses are sent to Microsoft to be checked. The WebView2 component also sends required diagnostic data to Microsoft.</p>
 
       <h2>Help and license</h2>

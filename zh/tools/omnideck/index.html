@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniDeck — OzAtlas</title>
-<meta name="description" content="把 16 个社交平台的官方网页并排放在一个窗口中，把重要内容收藏到本机，并能用自己的 AI 接口总结和翻译的 Windows 软件。">
+<meta name="description" content="把 16 个社交平台的官方网页并排放在一个窗口中，把重要内容收藏到本机，并能用自己的 AI 接口总结、画趋势图和翻译的 Windows 软件。">
 <meta name="theme-color" content="#070b14">
 <link rel="canonical" href="https://ozatlas.github.io/zh/tools/omnideck/">
 <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
@@ -43,18 +43,18 @@
         <span class="tag violet">Windows</span>
         <span class="tag plain">免费</span>
         <span class="tag plain">中文 / English</span>
-        <span class="tag plain">2.0.0</span>
+        <span class="tag plain">2.1.1</span>
       </div>
 
       <div class="download-box">
         <div class="dl-buttons">
-          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.0.0/OmniDeck-2.0.0-setup.exe">下载 OmniDeck</a>
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.1.1/OmniDeck-2.1.1-setup.exe">下载 OmniDeck</a>
           <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">源代码</a>
         </div>
         <dl>
-          <dt>版本</dt><dd>2.0.0</dd>
+          <dt>版本</dt><dd>2.1.1</dd>
           <dt>系统</dt><dd>64 位 Windows</dd>
-          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.0.0">发布页</a></dd>
+          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.1.1">发布页</a></dd>
           <dt>许可</dt><dd>MIT</dd>
         </dl>
       </div>
@@ -72,32 +72,47 @@
       <ul class="highlights">
         <li>并排显示 16 个平台：X、Facebook、Instagram、Truth Social、TikTok、YouTube、微信、QQ 空间、微博、小红书、抖音、哔哩哔哩、知乎、Threads、Reddit、LinkedIn，也可以把任意 <code>https</code> 网址新增为栏目。</li>
         <li>同一平台的两个账号可以并排使用，登录互不影响。</li>
-        <li>多列、主次、四宫格三种布局，切换时网页不重新加载。</li>
-        <li>工作空间保存栏目、宽度、缩放和账号，正常关闭或异常退出后都能恢复。</li>
+        <li>多列、主次、四宫格三种布局，切换时网页不重新加载。拖动网页之间的分隔处，可以调整宽度和高度。</li>
+        <li>工作空间保存栏目、大小、缩放和账号，正常关闭或异常退出后都能恢复。</li>
         <li>收藏网页、链接和选中的文字，可以加标签和备注，支持中英文搜索和导出 CSV。</li>
         <li>看不见的工作空间自动暂停；一个网页崩溃时，其他网页继续运行。</li>
       </ul>
 
       <h2>AI 助手（可选）</h2>
       <ul class="highlights">
-        <li><strong>提问总结：</strong>输入一个问题，在所有工作空间中勾选的平台上搜索，得到综合结论和每个平台的小结。</li>
+        <li><strong>提问总结：</strong>可以输入一句话，由 AI 转成关键词，也可以直接输入关键词。软件在所有工作空间中勾选的平台上搜索，给出综合结论和每个平台的小结。</li>
+        <li><strong>趋势图谱：</strong>每次总结后自动生成，显示各平台什么时候提到事件，以及事件、人物、机构、地点和话题之间的关系。颜色表示时间，点越大影响越大，线的粗细和箭头表示关系。</li>
         <li><strong>翻译讲解：</strong>右键一句话，得到中文译文、句子结构、语法讲解、词语和表达。</li>
+        <li><strong>放大查看：</strong>面板可以拉宽；AI 助手和每张图都可以在单独窗口中打开。</li>
         <li><strong>使用自己的接口：</strong>可以接入 ChatGPT、Claude、DeepSeek、Gemini、Kimi、通义千问、智谱 GLM 或自定义接口，费用由你的 API 账号承担。</li>
       </ul>
-      <p>AI 功能只用本机的替代服务测试过，没有连接过真实的 AI 公司。AI 的回答可能有错，重要内容请核对原文。</p>
+      <p>AI 功能只用本机的替代服务测试过，没有连接过真实的 AI 公司。AI 的回答可能有错，重要内容请核对原文。趋势图谱只反映各栏目已经载入的内容，不是整个平台的统计；关闭软件后不会保留。</p>
+
+      <figure class="zoom">
+        <img src="network-window.png" loading="lazy" alt="在单独窗口中打开的网络结构图：事件从左到右按时间排列，颜色从紫到黄，点越大影响越大">
+        <figcaption>在单独窗口中打开的网络结构图，从左到右按时间排列。图中是替代服务的示例文字。</figcaption>
+      </figure>
 
       <div class="gallery">
         <figure class="zoom">
-          <img src="ask-zh.png" loading="lazy" alt="AI 助手面板，列出所有工作空间的栏目">
-          <figcaption>一个问题，可以勾选所有工作空间的栏目。</figcaption>
+          <img src="network-zh.png" loading="lazy" alt="趋势图谱面板中的网络结构图，上方是时间色条和图例">
+          <figcaption>面板中的网络结构。时间不明的事件显示为灰色，排在最后一栏。图中是示例文字。</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="trends-zh.png" loading="lazy" alt="按天显示各平台提到事件的次数，下面是事件时间线">
+          <figcaption>时间趋势。图中的事件是示例文字。</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="ask-zh.png" loading="lazy" alt="单独窗口中的 AI 助手：一个问题已转成中文和英文两组关键词">
+          <figcaption>单独窗口中的 AI 助手（深色）。问题转成的关键词可以修改；图中的关键词来自替代服务。</figcaption>
+        </figure>
+        <figure class="zoom">
+          <img src="layout.png" loading="lazy" alt="用测试网页显示的主次布局，上面的网页比下面的高">
+          <figcaption>主次布局，上下分隔线已向下拖动。图中是测试网页。</figcaption>
         </figure>
         <figure class="zoom">
           <img src="translate.png" loading="lazy" alt="一个英文句子的中文译文、句子结构、语法讲解和词语">
-          <figcaption>翻译并讲解一个句子。图中的回答是替代服务的示例文字。</figcaption>
-        </figure>
-        <figure class="zoom">
-          <img src="layout-zh.png" loading="lazy" alt="四宫格布局，一屏显示四个栏目">
-          <figcaption>四宫格布局，图中是测试网页。</figcaption>
+          <figcaption>翻译并讲解一个句子。图中的回答是示例文字，2.0.0 的截图。</figcaption>
         </figure>
         <figure class="zoom">
           <img src="favorites-zh.png" loading="lazy" alt="收藏栏，有搜索框和“导出 CSV”按钮">
@@ -112,22 +127,30 @@
         <li>已包含 .NET，不需要另外安装</li>
         <li>只有使用 AI 助手时，才需要你自己的 API 密钥</li>
       </ul>
+      <p>从旧版本升级后，2.1.0 和更早的版本不能再打开你的数据。想保留退回旧版本的可能，请<a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md#从旧版本升级">先复制数据文件夹</a>。</p>
 
       <h2>尚未在真机上确认</h2>
       <p>测试在 64 位 Windows Server 2022 上进行，只用了测试网页和未登录的公开页面。以下内容还没有确认：</p>
       <ul>
         <li>Windows 10 和 11</li>
         <li>各平台的真实登录和视频播放</li>
-        <li>各家真实的 AI 公司，以及登录后 AI 助手能从各平台读到多少内容</li>
+        <li>各家真实的 AI 公司、关键词是否合适、趋势图谱是否准确，以及登录后 AI 助手能从各平台读到多少内容</li>
         <li>安装、覆盖安装和卸载</li>
         <li>三块屏幕同时使用，以及通过远程桌面使用</li>
         <li>用 Ctrl+滚轮缩放、托盘图标和它的菜单，以及拖动栏目时标出插入位置的竖线</li>
       </ul>
-      <p>“用 Google 登录”在内嵌网页中可能被 Google 拒绝。请用平台自己的密码登录，或在外部浏览器打开。使用 AI 助手前请先登录：没有登录时，它可能把登录页也算作已总结。</p>
+
+      <h2>已知问题</h2>
+      <ul>
+        <li>“用 Google 登录”在内嵌网页中可能被 Google 拒绝。请用平台自己的密码登录，或在外部浏览器打开。</li>
+        <li>平台自己的出错页（例如 TikTok 的“出错了”）可能被当作内容总结。</li>
+        <li>网络结构图中的节点很多时，整图中的文字很小。请放大，或在单独窗口中看。</li>
+      </ul>
+      <p>全部已知问题见 <a href="https://github.com/lofophil/software/blob/main/omnideck/README.zh-CN.md#已知问题">README</a>。</p>
 
       <h2>隐私</h2>
       <p>OmniDeck 不收集平台密码，不自动滚动、点击或发帖，不拦截广告，也不改动平台网页。</p>
-      <p>AI 接口默认没有设置。设置后，只在你点击时，把问题、所勾选栏目中的文字或所选的句子发给你选的公司。API 密钥加密保存在本机。</p>
+      <p>AI 接口默认没有设置。设置后，只在你操作时，把问题、所勾选栏目中的文字或所选的句子发给你选的公司。用一句话提问时，会多请求一次来转成关键词；每次总结后，还会多请求一次来生成趋势图谱。API 密钥加密保存在本机。</p>
       <p>网页保留了微软的 SmartScreen 检查，部分网址会发送给微软。网页组件 WebView2 也会向微软发送必要的诊断数据。</p>
 
       <h2>帮助和许可</h2>
