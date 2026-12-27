@@ -10,15 +10,15 @@
       "zh": "OmniDeck"
     },
     "summary": {
-      "en": "A Windows app that shows the official web pages of 16 social platforms side by side and keeps layouts and favorites on your own computer. With your own AI key, it can summarize your platforms and explain sentences in Chinese.",
-      "zh": "把 16 个社交平台的官方网页并排放在一个窗口中，布局和收藏保存在本机的 Windows 软件。接入自己的 AI 接口后，可以总结各平台的内容，并翻译讲解句子。"
+      "en": "A Windows app that shows the official web pages of 16 social platforms side by side and keeps layouts and favorites on your own computer. With your own AI key, it can summarize your platforms, chart news and events, and explain sentences in Chinese.",
+      "zh": "把 16 个社交平台的官方网页并排放在一个窗口中，布局和收藏保存在本机的 Windows 软件。接入自己的 AI 接口后，可以总结各平台的内容，用图显示新闻和事件的趋势与关系，并翻译讲解句子。"
     },
     "platforms": [
       "windows"
     ],
-    "version": "2.0.0",
-    "date": "2026-12-27",
-    "download": "https://github.com/lofophil/software/releases/download/omnideck-v2.0.0/OmniDeck-2.0.0-setup.exe"
+    "version": "2.1.1",
+    "date": "2026-12-28",
+    "download": "https://github.com/lofophil/software/releases/download/omnideck-v2.1.1/OmniDeck-2.1.1-setup.exe"
   },
   {
     "id": "subtitle-display",
