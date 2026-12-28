@@ -15,6 +15,7 @@
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
           email: 'Email', synced: { research: 'See the project list', courses: 'No courses have been published yet.' },
+          library: { category: 'Category', full: 'Full episodes', short: 'Shorts', ep: function (n) { return 'Episode ' + n; }, page: 'Course page, handout and exercises', watch: 'Watch on YouTube', play: 'Play', from: 'Available from ', courses: function (n) { return n + (n === 1 ? ' course' : ' courses'); } },
           version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.',
           supportNote: 'Free software · support is optional', supportBtn: 'Support on Ko-fi',
           thanks: 'Thanks for downloading — your download has started. The tool is free; if it helps you, you can buy me a coffee.',
@@ -23,6 +24,7 @@
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
           email: '邮箱', synced: { research: '查看项目列表', courses: '还没有已发布的课程。' },
+          library: { category: '分类', full: '完整视频', short: 'Shorts 短视频', ep: function (n) { return '第 ' + n + ' 集'; }, page: '课程页、讲义和练习', watch: '在 YouTube 观看', play: '播放', from: '上线时间：', courses: function (n) { return n + ' 门课程'; } },
           version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。',
           supportNote: '免费软件 · 自愿支持', supportBtn: '在 Ko-fi 支持',
           thanks: '感谢下载，下载已经开始。软件免费；如果它帮到你，可以请我喝杯咖啡。',
@@ -171,6 +173,27 @@
       '<h3>' + esc(c.title) + '</h3><p>' + esc(c.summary) + '</p><div class="meta"><span>' + esc(c.meta) + '</span></div></a>';
   }
 
+  function videoCard(v) {
+    var T = UI.library, id = encodeURIComponent(v.id), short = v.kind === 'short', n = (v.key.match(/\d+$/) || [''])[0], title = v.title.split(' | ')[0];
+    var open = !(new Date(v.from) > new Date()), url = 'https://www.youtube.com/' + (short ? 'shorts/' : 'watch?v=') + id, img = 'https://i.ytimg.com/vi/' + id + '/';
+    return '<article class="video' + (short ? ' video-short' : '') + '">' + (open ?
+      '<button type="button" class="video-play" data-id="' + id + '" data-title="' + esc(title) + '" aria-label="' + esc(T.play + ': ' + title) + '">' +
+        '<img src="' + img + (short ? 'oardefault' : 'hq720') + '.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + img + 'hqdefault.jpg\'"><span class="video-icon" aria-hidden="true"></span></button>' :
+      '<div class="video-play video-wait">' + T.from + esc(fmtDate(localDay(v.from))) + '</div>') +
+      '<div class="video-ep">' + (n ? T.ep(+n) : '') + '</div><h5>' + esc(title) + '</h5>' +
+      (open ? '<a href="' + url + '" target="_blank" rel="noopener">' + T.watch + ' ↗</a>' : '') + '</article>';
+  }
+  function localDay(t) { var d = new Date(t), p = function (n) { return (n < 10 ? '0' : '') + n; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); }
+  function courseBlock(c) {
+    var T = UI.library, url = root + pre + 'courses/' + encodeURIComponent(c.slug) + '/index.html';
+    return '<article class="course reveal"><div class="course-head"><h3><a href="' + url + '">' + esc(c.title) + '</a></h3><p>' + esc(c.summary) + '</p>' +
+      '<div class="course-foot"><a class="btn btn-ghost btn-sm" href="' + url + '">' + T.page + ' →</a><span>' + esc(fmtDate(c.date)) + '</span></div></div><div class="course-videos">' +
+      ['full', 'short'].map(function (kind) {
+        var list = c.videos.filter(function (v) { return v.kind === kind; });
+        return list.length ? '<section><h4>' + T[kind] + '</h4><div class="videos-' + kind + '">' + list.map(videoCard).join('') + '</div></section>' : '';
+      }).join('') + '</div></article>';
+  }
+
   var R = {
 
     /* Research and course pages: everything the sync has published, right after the introduction */
@@ -183,6 +206,48 @@
       }).catch(function () {
         el.innerHTML = '<div class="empty"><a href="' + root + pre + kind + '/index.html">' + UI.synced[kind] + '</a></div>';
       });
+    },
+    /* Course page: category > course > full episodes and Shorts. The daily sync writes the data into courses/index.html;
+       the category of a course is the project it was made in, so new courses sort themselves. */
+    'course-library': function (el) {
+      var T = UI.library, base = new URL(root + pre + 'courses/index.html', location.href);
+      fetch(base).then(function (r) { if (r.status === 404) return ''; if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
+        var data = new DOMParser().parseFromString(html, 'text/html').querySelector('#course-data');
+        var list = data ? JSON.parse(data.textContent) : [];
+        if (!list.length) return R.synced(el);
+        var cats = [];
+        list.forEach(function (c) {
+          var g = cats.filter(function (x) { return x.id === c.category; })[0];
+          if (!g) cats.push(g = { id: c.category, name: c.category_name, list: [] });
+          g.list.push(c);
+        });
+        el.innerHTML = (cats.length > 1 ? '<div class="chips course-cats" role="group" aria-label="' + T.category + '">' +
+            [{ id: '', name: UI.all, list: list }].concat(cats).map(function (g) {
+              return '<button type="button" class="chip" data-cat="' + esc(g.id) + '">' + esc(g.name) + '<span class="n">' + g.list.length + '</span></button>';
+            }).join('') + '</div>' : '') +
+          cats.map(function (g) {
+            return '<section class="course-cat" id="cat-' + esc(g.id) + '" data-cat="' + esc(g.id) + '"><div class="section-head"><h2><span class="kicker">// ' + T.category + '</span>' + esc(g.name) + '</h2>' +
+              '<span class="muted">' + T.courses(g.list.length) + '</span></div>' + g.list.map(courseBlock).join('') + '</section>';
+          }).join('');
+        function pick(id) {
+          if (!cats.some(function (g) { return g.id === id; })) id = '';
+          el.querySelectorAll('.chip[data-cat]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-cat') === id ? 'true' : 'false'); });
+          el.querySelectorAll('.course-cat').forEach(function (s) { s.hidden = !!id && s.getAttribute('data-cat') !== id; });
+        }
+        pick(location.hash.replace('#cat-', ''));
+        el.addEventListener('click', function (e) {
+          var chip = e.target.closest('.chip[data-cat]'), play = e.target.closest('.video-play');
+          if (chip) { pick(chip.getAttribute('data-cat')); history.replaceState(null, '', chip.getAttribute('data-cat') ? '#cat-' + chip.getAttribute('data-cat') : location.pathname); }
+          if (play) {
+            var f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + play.getAttribute('data-id') + '?autoplay=1&rel=0';
+            f.title = play.getAttribute('data-title'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+            f.referrerPolicy = 'strict-origin-when-cross-origin';
+            play.replaceWith(f); f.focus();
+          }
+        });
+        if (window.ozReveal) window.ozReveal();
+      }).catch(function () { R.synced(el); });
     },
     /* Home: one item of each kind first (research, software, course), then more research and software */
     'latest-synced': function (el) {
