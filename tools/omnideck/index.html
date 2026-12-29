@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniDeck — OzAtlas</title>
-<meta name="description" content="A Windows app that shows the official web pages of 16 social platforms side by side, keeps your favorites on your own computer, and can summarize, chart and translate with your own AI service.">
+<meta name="description" content="View official websites side by side on Windows. Save layouts and favorites locally, search public WeChat articles through Sogou and use optional AI to compare results, chart events or explain a sentence in Chinese.">
 <meta name="theme-color" content="#070b14">
 <link rel="canonical" href="https://ozatlas.github.io/tools/omnideck/">
 <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
@@ -36,31 +36,31 @@
         <div class="tool-icon" aria-hidden="true">OD</div>
         <div>
           <h1>OmniDeck</h1>
-          <p class="lead">Your social platforms side by side in one window, with an optional AI assistant that works across all of them.</p>
+          <p class="lead">Keep your favorite sites side by side. Save a workspace for each task and find the links and passages you saved on your PC.</p>
         </div>
       </div>
       <div class="tags">
         <span class="tag violet">Windows</span>
         <span class="tag plain">Free</span>
         <span class="tag plain">English / 中文</span>
-        <span class="tag plain">2.1.1</span>
+        <span class="tag plain">2.2.0</span>
       </div>
 
       <div class="download-box">
         <div class="dl-buttons">
-          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.1.1/OmniDeck-2.1.1-setup.exe">Download OmniDeck</a>
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.2.0/OmniDeck-2.2.0-setup.exe">Download OmniDeck</a>
           <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">Source code</a>
         </div>
         <dl>
-          <dt>Version</dt><dd>2.1.1</dd>
-          <dt>System</dt><dd>64-bit Windows</dd>
-          <dt>All files</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.1.1">Release page</a></dd>
-          <dt>License</dt><dd>MIT</dd>
+          <dt>Version</dt><dd>2.2.0</dd>
+          <dt>System</dt><dd>Windows 10 or 11 (x64)</dd>
+          <dt>All files</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.2.0">Release page</a></dd>
+          <dt>License</dt><dd>MIT for OmniDeck’s own code</dd>
         </dl>
       </div>
 
       <div class="note">
-        <strong>Windows may show "Unknown publisher".</strong> The installer is not digitally signed. Compare the file with <code>SHA256SUMS.txt</code> on the release page before you run it. The release page also has a portable zip.
+        <strong>Windows may show “Unknown publisher”.</strong> The installer is not digitally signed. Before running the installer or extracting the portable ZIP, check the file against <code>SHA256SUMS.txt</code>. This version is for personal use. Download links require a published release.
       </div>
 
       <figure class="zoom">
@@ -70,7 +70,7 @@
 
       <h2>What it does</h2>
       <ul class="highlights">
-        <li>Shows 16 platforms in columns: X, Facebook, Instagram, Truth Social, TikTok, YouTube, WeChat, Qzone, Weibo, Xiaohongshu, Douyin, Bilibili, Zhihu, Threads, Reddit and LinkedIn. Any <code>https</code> address can be a column too.</li>
+        <li>Open X, Facebook, Instagram, Truth Social and TikTok in separate columns. Add other platforms or a custom <code>https</code> address. WeChat Files is for file transfer only.</li>
         <li>Runs two accounts of the same platform side by side, with separate sign-ins.</li>
         <li>Switches between Columns, Main and Grid layouts without reloading pages. Drag the lines between pages to change their width and height.</li>
         <li>Saves columns, sizes, zoom and accounts in workspaces, and restores them after a normal close or a crash.</li>
@@ -78,13 +78,23 @@
         <li>Pauses workspaces you cannot see. If one page crashes, the others keep running.</li>
       </ul>
 
+      <h2>Dock WeChat for Windows</h2>
+      <p>Some WeChat accounts cannot use the web version. OmniDeck can dock the official WeChat for Windows, already signed in on your computer, on the right side of its window. It then moves and resizes together with OmniDeck.</p>
+      <ul class="highlights">
+        <li>Copy text in WeChat and choose translation, summary, favorites or trends. Review the text and the name of the AI provider before you confirm sending.</li>
+        <li>Copy an <code>https</code> link, such as a WeChat article, to open it in a column.</li>
+        <li>OmniDeck does not read your chats, click or type for you, or modify WeChat.</li>
+      </ul>
+      <p>OmniDeck only docks the official Windows app and is not affiliated with Tencent. Docking and its controls are not yet confirmed on a real PC.</p>
+
       <h2>AI assistant (optional)</h2>
       <ul class="highlights">
-        <li><strong>Ask platforms:</strong> ask with a sentence, which the AI turns into keywords, or type your own keywords. OmniDeck searches the platforms you check in all workspaces and gives you an overall answer and a summary for each platform.</li>
+        <li>Search the columns you select across workspaces. Enter keywords and choose <strong>Only search</strong> to skip AI. With AI, turn a question into keywords and compare summaries from the selected sources.</li>
+        <li><strong>WeChat Articles</strong> is selected by default. It searches public articles through Sogou without signing in to WeChat. Chats and Moments are excluded. If prompted, complete verification, paste the keywords, search and select <strong>微信</strong>. When articles appear, click <strong>Continue</strong> once to update the comparison and charts. Other sources can finish first.</li>
         <li><strong>Trends and network:</strong> after each summary, see when platforms mention events and how events, people, organizations, places and topics are connected. Color shows time, larger dots mean more influence, and line width and arrows show the connections.</li>
         <li><strong>Translate and explain:</strong> right-click a sentence to get a Chinese translation with its structure, grammar and vocabulary.</li>
         <li><strong>Room to read:</strong> make the panels wider, or open the assistant and each chart in its own window.</li>
-        <li><strong>Your own service:</strong> use your API key for ChatGPT, Claude, DeepSeek, Gemini, Kimi, Qwen, Zhipu GLM or a custom service. Your API account pays for its use.</li>
+        <li>Choose ChatGPT (OpenAI), Claude (Anthropic), DeepSeek, Gemini (Google), Kimi, Qwen (Alibaba), GLM (Zhipu) or a custom service compatible with the OpenAI format. Use your own API key. Your provider bills your API account.</li>
       </ul>
       <p>The AI features have only been tested with a stand-in service, not with a real AI company. AI answers can be wrong, so check important points against the original. The charts show only what the columns had loaded, not whole platforms, and are not kept when you close OmniDeck.</p>
 
@@ -96,19 +106,19 @@
       <div class="gallery">
         <figure class="zoom">
           <img src="network-en.png" loading="lazy" alt="Trends panel with a small network, a time scale and a legend">
-          <figcaption>A small network in the panel. The names are sample text in Chinese.</figcaption>
+          <figcaption>A small network in the panel. The names are sample text in Chinese. Taken with 2.1.1.</figcaption>
         </figure>
         <figure class="zoom">
           <img src="trends-en.png" loading="lazy" alt="Bars for each day colored by platform, with a timeline of events below">
-          <figcaption>Mentions of events over time, with sample text.</figcaption>
+          <figcaption>Mentions of events over time, with sample text. Taken with 2.1.1.</figcaption>
         </figure>
         <figure class="zoom">
           <img src="ask-en.png" loading="lazy" alt="Assistant panel with a box for a question or keywords and the columns of all workspaces">
-          <figcaption>One question or a few keywords for the checked columns of all workspaces.</figcaption>
+          <figcaption>One question or a few keywords for the checked columns of all workspaces. Taken with 2.1.1, before WeChat Articles was added.</figcaption>
         </figure>
         <figure class="zoom">
           <img src="layout.png" loading="lazy" alt="Main layout with test pages; the upper pages are taller than the lower ones">
-          <figcaption>The Main layout with the dividing line moved down, shown with test pages.</figcaption>
+          <figcaption>The Main layout with the dividing line moved down, shown with test pages. Taken with 2.1.1.</figcaption>
         </figure>
         <figure class="zoom">
           <img src="translate.png" loading="lazy" alt="Chinese translation, sentence structure, grammar and vocabulary of an English sentence">
@@ -125,7 +135,8 @@
         <li>64-bit Windows 10 or 11</li>
         <li><a href="https://developer.microsoft.com/microsoft-edge/webview2/consumer/">Microsoft Edge WebView2 Runtime</a>, included in Windows 11 and already on most Windows 10 computers</li>
         <li>.NET is included</li>
-        <li>For the AI assistant only: your own API key</li>
+        <li>Platform pages require internet access. For AI summaries, charts and translation, use your own API key unless your custom service requires none.</li>
+        <li>For docking WeChat only: the official WeChat for Windows, installed and signed in by you</li>
       </ul>
       <p>Upgrading? After that, 2.1.0 and older versions can no longer open your data. <a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.md#upgrade-from-an-older-version">Copy your data folder first</a> if you may want to go back.</p>
 
@@ -133,7 +144,9 @@
       <p>Testing used test pages and signed-out public pages on 64-bit Windows Server 2022. These points are still open:</p>
       <ul>
         <li>Windows 10 and 11</li>
-        <li>Signing in to the real platforms and playing their videos</li>
+        <li>WeChat docking, switching windows, resizing, recovery, typing, file transfers, automatic copying and 125% or 150% display scaling</li>
+        <li>Live Sogou searches, verification, blank or empty results, continuing after verification and opening articles</li>
+        <li>Signing in, staying signed in, separate accounts and video playback on real platforms</li>
         <li>Every real AI company, the quality of the keywords, the accuracy of the charts, and how much the assistant can read from each platform once you are signed in</li>
         <li>Installing, installing over an older version and uninstalling</li>
         <li>Three screens at once, and use over remote desktop</li>
@@ -143,19 +156,23 @@
       <h2>Known issues</h2>
       <ul>
         <li>Google may refuse "Sign in with Google" in embedded pages. Use the platform's own password, or open the page in your browser.</li>
-        <li>A platform's own error page, such as the one TikTok sometimes shows, may be summarized as if it were content.</li>
-        <li>With many dots in the network, the text is very small when everything is shown. Zoom in, or use a separate window.</li>
+        <li>A platform error page may count as a summary. Check the column before relying on the comparison.</li>
+        <li>Clicking <strong>Continue</strong> to summarize articles incurs API charges. Clicking again while the list loads may cost extra. Ignore the sign-in hint for public articles. Use the mouse to deselect this source if an accessibility tool fails to save the change.</li>
+        <li>With many dots in a narrow Trends panel, the text in the network is very small. Make the panel wider, zoom in, or use a separate window.</li>
       </ul>
       <p>The <a href="https://github.com/lofophil/software/tree/main/omnideck#known-issues">full list</a> is in the README.</p>
 
       <h2>Privacy</h2>
       <p>OmniDeck does not collect the passwords of sites. It does not scroll, click or post for you, block ads or change platform pages.</p>
-      <p>No AI service is set up at first. Once you set one up, text is sent to the company you chose only when you ask: your question, the text of the columns you checked, or the sentence you picked. Asking with a sentence takes one more request to make the keywords, and each summary is followed by one more to make the charts. API keys are encrypted on your computer.</p>
+      <p>Windows encrypts your API key and stores it on this PC. Enter it again if you change PCs or Windows users.</p>
+      <p>Review the selected columns, including background workspaces. Summaries send your question and loaded column text to your chosen AI provider. Translation sends the selected text. Generating keywords and charts may add requests.</p>
+      <p>Search terms for public articles go to Sogou. Clicking a content button above WeChat reads the clipboard once. If you confirm <strong>Add to trends</strong>, the AI provider also receives the existing sources in Trends again.</p>
+      <p><strong>By default, OmniDeck automatically copies keywords and replaces the clipboard contents when WeChat is docked or when Sogou requires a manual search.</strong> To keep your clipboard intact, turn off <strong>Copy the keywords after a search</strong> in Settings first. If WeChat is docked, click <strong>To WeChat</strong>, paste the keywords and press Enter yourself.</p>
       <p>Microsoft SmartScreen is on, so some addresses are sent to Microsoft to be checked. The WebView2 component also sends required diagnostic data to Microsoft.</p>
 
       <h2>Help and license</h2>
-      <p>The <a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.md">manual</a> covers installing, first use, the AI assistant, common questions and uninstalling.</p>
-      <p>OmniDeck's own code is under the MIT License. Third-party components keep their own licenses. OmniDeck is not affiliated with the platforms it shows or the AI companies it can connect to; their names and logos belong to their owners.</p>
+      <p>The <a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.md">manual</a> covers installing, first use, WeChat, the AI assistant, common questions and uninstalling.</p>
+      <p>OmniDeck's own code is under the MIT License. Third-party components keep their own licenses. OmniDeck is not affiliated with Tencent, Sogou, the other platforms it shows or the AI companies it can connect to; their names and logos belong to their owners.</p>
     </article>
 </main>
 

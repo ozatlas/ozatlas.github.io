@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniDeck — OzAtlas</title>
-<meta name="description" content="把 16 个社交平台的官方网页并排放在一个窗口中，把重要内容收藏到本机，并能用自己的 AI 接口总结、画趋势图和翻译的 Windows 软件。">
+<meta name="description" content="在 Windows 上并排查看各平台的官方网页，把布局和收藏保存在本机。可通过搜狗检索公众号公开文章，也可接入 AI 比较结果、查看趋势图谱、翻译句子并了解语法。">
 <meta name="theme-color" content="#070b14">
 <link rel="canonical" href="https://ozatlas.github.io/zh/tools/omnideck/">
 <link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnideck/">
@@ -36,31 +36,31 @@
         <div class="tool-icon" aria-hidden="true">OD</div>
         <div>
           <h1>OmniDeck</h1>
-          <p class="lead">在一个窗口中并排查看各个社交平台，还可以用 AI 助手向所有平台提问。</p>
+          <p class="lead">在同一个窗口并排查看常用网站。按任务保存工作空间，随时查找收藏到本机的链接和文字。</p>
         </div>
       </div>
       <div class="tags">
         <span class="tag violet">Windows</span>
         <span class="tag plain">免费</span>
         <span class="tag plain">中文 / English</span>
-        <span class="tag plain">2.1.1</span>
+        <span class="tag plain">2.2.0</span>
       </div>
 
       <div class="download-box">
         <div class="dl-buttons">
-          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.1.1/OmniDeck-2.1.1-setup.exe">下载 OmniDeck</a>
+          <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnideck-v2.2.0/OmniDeck-2.2.0-setup.exe">下载 OmniDeck</a>
           <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnideck">源代码</a>
         </div>
         <dl>
-          <dt>版本</dt><dd>2.1.1</dd>
-          <dt>系统</dt><dd>64 位 Windows</dd>
-          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.1.1">发布页</a></dd>
-          <dt>许可</dt><dd>MIT</dd>
+          <dt>版本</dt><dd>2.2.0</dd>
+          <dt>系统</dt><dd>Windows 10 或 11（x64）</dd>
+          <dt>全部文件</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnideck-v2.2.0">发布页</a></dd>
+          <dt>许可</dt><dd>MIT，仅适用于 OmniDeck 自己的代码</dd>
         </dl>
       </div>
 
       <div class="note">
-        <strong>Windows 可能提示“未知发布者”。</strong>安装包没有数字签名。运行前，请用发布页的 <code>SHA256SUMS.txt</code> 核对文件。发布页也提供便携版 zip。
+        <strong>Windows 可能提示“未知发布者”。</strong>安装包没有数字签名。运行安装包或解压便携版 ZIP 前，请用 <code>SHA256SUMS.txt</code> 核对文件。本版仅供个人使用，下载链接在发布后生效。
       </div>
 
       <figure class="zoom">
@@ -70,7 +70,7 @@
 
       <h2>功能</h2>
       <ul class="highlights">
-        <li>并排显示 16 个平台：X、Facebook、Instagram、Truth Social、TikTok、YouTube、微信、QQ 空间、微博、小红书、抖音、哔哩哔哩、知乎、Threads、Reddit、LinkedIn，也可以把任意 <code>https</code> 网址新增为栏目。</li>
+        <li>分栏打开 X、Facebook、Instagram、Truth Social 和 TikTok。也可以添加其他平台或自定义 <code>https</code> 网址。“微信文件传输助手”只用于传文件。</li>
         <li>同一平台的两个账号可以并排使用，登录互不影响。</li>
         <li>多列、主次、四宫格三种布局，切换时网页不重新加载。拖动网页之间的分隔处，可以调整宽度和高度。</li>
         <li>工作空间保存栏目、大小、缩放和账号，正常关闭或异常退出后都能恢复。</li>
@@ -78,13 +78,23 @@
         <li>看不见的工作空间自动暂停；一个网页崩溃时，其他网页继续运行。</li>
       </ul>
 
+      <h2>停靠微信电脑版</h2>
+      <p>部分微信账号不能使用网页版。OmniDeck 可以把电脑上已登录的官方微信电脑版停靠在窗口右侧，跟随窗口移动和缩放。</p>
+      <ul class="highlights">
+        <li>在微信中复制文字后，可选择翻译解释、总结、收藏或加入趋势分析。发送给 AI 前，请先核对文字和接收方，再确认发送。</li>
+        <li>复制公众号文章等 <code>https</code> 链接后，可以在栏目中打开。</li>
+        <li>OmniDeck 不读取聊天记录，不替你点击或打字，也不改动微信。</li>
+      </ul>
+      <p>微信区只停靠官方微信电脑版，OmniDeck 与腾讯没有关联。真实微信停靠及按钮操作尚未在真机上确认。</p>
+
       <h2>AI 助手（可选）</h2>
       <ul class="highlights">
-        <li><strong>提问总结：</strong>可以输入一句话，由 AI 转成关键词，也可以直接输入关键词。软件在所有工作空间中勾选的平台上搜索，给出综合结论和每个平台的小结。</li>
+        <li>选择要搜索的栏目，范围包括所有工作空间。输入关键词后点“只搜索”不调用 AI。接入 AI 后，也可以把问题转成关键词，比较各平台的小结。</li>
+        <li><strong>微信公众号</strong>默认勾选。通过搜狗搜索公开文章，不用登录微信，聊天记录和朋友圈不参加检索。需要验证时自己完成，粘贴关键词搜索并切到“微信”。看到文章列表后，只点一次“继续”，等待综合结论和图谱更新。其他平台可以先完成总结。</li>
         <li><strong>趋势图谱：</strong>每次总结后自动生成，显示各平台什么时候提到事件，以及事件、人物、机构、地点和话题之间的关系。颜色表示时间，点越大影响越大，线的粗细和箭头表示关系。</li>
         <li><strong>翻译讲解：</strong>右键一句话，得到中文译文、句子结构、语法讲解、词语和表达。</li>
         <li><strong>放大查看：</strong>面板可以拉宽；AI 助手和每张图都可以在单独窗口中打开。</li>
-        <li><strong>使用自己的接口：</strong>可以接入 ChatGPT、Claude、DeepSeek、Gemini、Kimi、通义千问、智谱 GLM 或自定义接口，费用由你的 API 账号承担。</li>
+        <li>可接入ChatGPT（OpenAI）、Claude（Anthropic）、DeepSeek、Gemini（Google）、Kimi、通义千问、智谱 GLM 或兼容 OpenAI 格式的自定义接口。请使用自己的 API 密钥，费用由你的 API 账号承担。</li>
       </ul>
       <p>AI 功能只用本机的替代服务测试过，没有连接过真实的 AI 公司。AI 的回答可能有错，重要内容请核对原文。趋势图谱只反映各栏目已经载入的内容，不是整个平台的统计；关闭软件后不会保留。</p>
 
@@ -96,19 +106,19 @@
       <div class="gallery">
         <figure class="zoom">
           <img src="network-zh.png" loading="lazy" alt="趋势图谱面板中的网络结构图，上方是时间色条和图例">
-          <figcaption>面板中的网络结构。时间不明的事件显示为灰色，排在最后一栏。图中是示例文字。</figcaption>
+          <figcaption>面板中的网络结构。时间不明的事件显示为灰色，排在最后一栏。图中是示例文字，2.1.1 的截图。</figcaption>
         </figure>
         <figure class="zoom">
           <img src="trends-zh.png" loading="lazy" alt="按天显示各平台提到事件的次数，下面是事件时间线">
-          <figcaption>时间趋势。图中的事件是示例文字。</figcaption>
+          <figcaption>时间趋势。图中的事件是示例文字，2.1.1 的截图。</figcaption>
         </figure>
         <figure class="zoom">
-          <img src="ask-zh.png" loading="lazy" alt="单独窗口中的 AI 助手：一个问题已转成中文和英文两组关键词">
-          <figcaption>单独窗口中的 AI 助手（深色）。问题转成的关键词可以修改；图中的关键词来自替代服务。</figcaption>
+          <img src="ask-zh.png" loading="lazy" alt="AI 助手面板：问题或关键词的输入框，以及包括微信公众号的栏目列表">
+          <figcaption>输入一个问题或几个关键词，选择要参考的平台。“微信公众号”默认勾选。</figcaption>
         </figure>
         <figure class="zoom">
           <img src="layout.png" loading="lazy" alt="用测试网页显示的主次布局，上面的网页比下面的高">
-          <figcaption>主次布局，上下分隔线已向下拖动。图中是测试网页。</figcaption>
+          <figcaption>主次布局，上下分隔线已向下拖动。图中是测试网页，2.1.1 的截图。</figcaption>
         </figure>
         <figure class="zoom">
           <img src="translate.png" loading="lazy" alt="一个英文句子的中文译文、句子结构、语法讲解和词语">
@@ -125,7 +135,8 @@
         <li>64 位 Windows 10 或 11</li>
         <li><a href="https://developer.microsoft.com/microsoft-edge/webview2/consumer/">Microsoft Edge WebView2 运行时</a>：Windows 11 自带，大多数 Windows 10 电脑也已安装</li>
         <li>已包含 .NET，不需要另外安装</li>
-        <li>只有使用 AI 助手时，才需要你自己的 API 密钥</li>
+        <li>打开平台网页需要联网。总结、趋势图谱和翻译使用自己的 API 密钥，免密钥的自定义接口除外。</li>
+        <li>只有停靠微信时，才需要自己安装并登录官方微信电脑版</li>
       </ul>
       <p>从旧版本升级后，2.1.0 和更早的版本不能再打开你的数据。想保留退回旧版本的可能，请<a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md#从旧版本升级">先复制数据文件夹</a>。</p>
 
@@ -133,7 +144,9 @@
       <p>测试在 64 位 Windows Server 2022 上进行，只用了测试网页和未登录的公开页面。以下内容还没有确认：</p>
       <ul>
         <li>Windows 10 和 11</li>
-        <li>各平台的真实登录和视频播放</li>
+        <li>真实微信停靠、窗口切换、调宽、恢复、打字、传文件、自动复制及 125% 或 150% 显示缩放</li>
+        <li>搜狗真实检索、验证、空白页、无结果、点“继续”后更新及打开文章</li>
+        <li>真实平台的登录、重开后保持登录、多账号隔离和视频播放</li>
         <li>各家真实的 AI 公司、关键词是否合适、趋势图谱是否准确，以及登录后 AI 助手能从各平台读到多少内容</li>
         <li>安装、覆盖安装和卸载</li>
         <li>三块屏幕同时使用，以及通过远程桌面使用</li>
@@ -143,19 +156,23 @@
       <h2>已知问题</h2>
       <ul>
         <li>“用 Google 登录”在内嵌网页中可能被 Google 拒绝。请用平台自己的密码登录，或在外部浏览器打开。</li>
-        <li>平台自己的出错页（例如 TikTok 的“出错了”）可能被当作内容总结。</li>
-        <li>网络结构图中的节点很多时，整图中的文字很小。请放大，或在单独窗口中看。</li>
+        <li>平台的出错页可能被计入总结。参考综合结论前，请核对栏目原文。</li>
+        <li>点“继续”补上公众号小结会产生 API 费用，读取期间重复点击可能再次计费。新增公众号时的登录提示可以忽略。使用辅助工具取消勾选后没有保存时，请改用鼠标。</li>
+        <li>节点很多而趋势图谱面板又窄时，图中的文字很小。请拉宽面板、放大图，或在单独窗口中看。</li>
       </ul>
       <p>全部已知问题见 <a href="https://github.com/lofophil/software/blob/main/omnideck/README.zh-CN.md#已知问题">README</a>。</p>
 
       <h2>隐私</h2>
       <p>OmniDeck 不收集平台密码，不自动滚动、点击或发帖，不拦截广告，也不改动平台网页。</p>
-      <p>AI 接口默认没有设置。设置后，只在你操作时，把问题、所勾选栏目中的文字或所选的句子发给你选的公司。用一句话提问时，会多请求一次来转成关键词；每次总结后，还会多请求一次来生成趋势图谱。API 密钥加密保存在本机。</p>
+      <p>你的 API 密钥由 Windows 加密后保存在本机。换电脑或换 Windows 用户后，请重新填写。</p>
+      <p>总结前请核对勾选的栏目，包括后台工作空间的栏目。软件会把问题和已载入的栏目文字发给所选 AI 服务商，翻译时会发送选中的文字。生成关键词和图谱可能增加请求次数。</p>
+      <p>检索公众号时，关键词会发给搜狗。点击微信区的内容按钮时只读取一次剪贴板。确认“加入趋势分析”后，图谱中现有的来源也会一起再发送给 AI。</p>
+      <p><strong>停靠微信，或搜狗需要手动搜索时，OmniDeck 默认会自动复制关键词并替换剪贴板内容。</strong>要保留原内容，请在检索前到“设置”中关闭“搜索后自动复制关键词”。已停靠微信时，点提示中的“切到微信”，再自行粘贴关键词并按回车。</p>
       <p>网页保留了微软的 SmartScreen 检查，部分网址会发送给微软。网页组件 WebView2 也会向微软发送必要的诊断数据。</p>
 
       <h2>帮助和许可</h2>
-      <p><a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md">使用手册</a>包括安装、第一次使用、AI 助手、常见问题和卸载。</p>
-      <p>OmniDeck 自己的代码使用 MIT 许可，第三方组件保留各自的许可。OmniDeck 与所显示的平台和可以接入的 AI 公司没有关联，它们的名称和标志归各自所有者所有。</p>
+      <p><a href="https://github.com/lofophil/software/blob/main/omnideck/docs/manual.zh-CN.md">使用手册</a>包括安装、第一次使用、微信、AI 助手、常见问题和卸载。</p>
+      <p>OmniDeck 自己的代码使用 MIT 许可，第三方组件保留各自的许可。OmniDeck 与腾讯、搜狗、所显示的其他平台和可以接入的 AI 公司没有关联，它们的名称和标志归各自所有者所有。</p>
     </article>
 </main>
 
