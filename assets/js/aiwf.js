@@ -4,6 +4,23 @@
   var OZ = window.OZ; if (!OZ) return;
   var tools = [
   {
+    "id": "omnipilot",
+    "name": {
+      "en": "OmniPilot",
+      "zh": "OmniPilot"
+    },
+    "summary": {
+      "en": "A Windows desktop assistant. Type or say what you want done; it operates your apps, checks each step and asks before risky actions. Works with a Codex or Claude Code subscription, or your own API key.",
+      "zh": "Windows 桌面助手。打字或说出要做的事，它操作软件并检查每一步，有风险的操作先问你。可使用 Codex、Claude Code 订阅或自己的 API 密钥。"
+    },
+    "platforms": [
+      "windows"
+    ],
+    "version": "1.1.1",
+    "date": "2027-01-01",
+    "download": "https://github.com/lofophil/software/releases/download/omnipilot-v1.1.1/OmniPilot-1.1.1-setup.exe"
+  },
+  {
     "id": "omnideck",
     "name": {
       "en": "OmniDeck",
