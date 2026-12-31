@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>从想法到软件：一套能检查的流程 — OzAtlas</title>
+<meta name="description" content="8 集英文短课，讲怎样用聊天式 AI 做小软件，并证明它真的能用：先写能判断通过与否的标准，不看代码写测试，自己运行构建，说清哪些还没有人检查。">
+<meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OzAtlas">
+<meta property="og:title" content="从想法到软件：一套能检查的流程">
+<meta property="og:description" content="8 集英文短课，讲怎样用聊天式 AI 做小软件，并证明它真的能用。不要求会编程。">
+<meta property="og:image" content="https://ozatlas.github.io/courses/from-idea-to-app/test-results.jpg">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="540">
+<meta property="og:image:alt" content="两个构建的测试结果，分为通过、不通过、未验证和需人确认">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://ozatlas.github.io/zh/courses/from-idea-to-app/">
+<link rel="canonical" href="https://ozatlas.github.io/zh/courses/from-idea-to-app/">
+<link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/courses/from-idea-to-app/">
+<link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/courses/from-idea-to-app/">
+<link rel="icon" href="../../../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=202612221900">
+</head>
+<body data-root="../../../" data-section="courses">
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../../zh/index.html"><img src="../../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+    <button class="nav-toggle" aria-expanded="false">菜单</button>
+    <nav class="nav">
+      <a href="../../../zh/index.html" data-section="home">首页</a>
+      <a href="../../../zh/analysis/index.html" data-section="analysis">研究</a>
+      <a href="../../../zh/tools/index.html" data-section="tools">工具</a>
+      <a href="../../../zh/course/index.html" data-section="courses">课程</a>
+      <a href="../../../zh/about/index.html" data-section="about">关于</a>
+    </nav>
+    <a class="lang-switch" href="../../../courses/from-idea-to-app/index.html" lang="en" hreflang="en">English</a>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="../../../zh/course/index.html">课程</a> / 从想法到软件</div>
+  <h1>从想法到软件：一套能检查的流程</h1>
+  <p class="dek">AI 说“做好了”，一个人怎样证明这个软件真的能用？</p>
+  <div class="byline">
+    <span>共 8 集</span>
+    <span>约 27 分钟</span>
+    <span>英文配音，英文字幕</span>
+    <span>人物和声音由 AI 生成</span>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="../../../courses/from-idea-to-app/handout.pdf">下载讲义（英文 PDF）</a>
+    <a class="btn btn-ghost" href="https://github.com/lofophil/course/tree/HEAD/courses/from-idea-to-app">GitHub 课程资料</a>
+  </div>
+
+  <h2><span class="num">01</span>学完能做什么</h2>
+  <ul>
+    <li>把模糊的想法写成一个核心问题、最多 5 项功能，并写明软件不做什么。</li>
+    <li>把“要快、要稳定”改成能判断通过与否的标准。</li>
+    <li>写代码之前，批准或退回设计，并写下理由。</li>
+    <li>不看代码，只按方案写测试用例。</li>
+    <li>先用一个会失败的测试重现错误，再修改代码。</li>
+    <li>自己运行构建，把退出码和完整输出留作证据。</li>
+    <li>用通过、不通过、未验证、需人确认四种状态记录结果。</li>
+    <li>验收或退回软件；发布时附上校验值和更新记录。</li>
+  </ul>
+
+  <h2><span class="num">02</span>适合谁</h2>
+  <p>想用聊天式 AI 做小软件的科研人员、教师和个人开发者。不要求会编程，只需要会新建文件夹、打开文本文件，把一行命令复制到终端里运行。课程不讲编程语法和应用商店上架，也不比较各家 AI。没看过<a href="../../../zh/courses/from-question-to-paper/index.html">《从问题到论文》</a>也能看懂。视频和讲义都是英文。</p>
+
+  <h2><span class="num">03</span>分集</h2>
+  <p>气象站每天传来一份温度记录，Ethan 一直手工查找缺少的日期、重复的日期和混用的单位。他让 AI 做一个小工具，AI 说“完成了”，他却拿不出证据。他和 Claire 从头来过，每集交出一份别人能检查的文件。</p>
+<ul class="videos"><li><a href="https://www.youtube.com/watch?v=QMzG-oZ-boU">AI Says Your App Is Done. How Do You Know? | From Idea to App, Ep 1</a>（2026 年 12 月 31 日起）</li><li><a href="https://www.youtube.com/watch?v=YkW4srKT6sg">Turn &quot;Fast and Stable&quot; into Pass or Fail | From Idea to App, Ep 2</a>（2027 年 1 月 1 日起）</li><li><a href="https://www.youtube.com/watch?v=lmRe7Bfwwa0">Look Before You Build: Three Screens, One Decision | From Idea to App, Ep 3</a>（2027 年 1 月 2 日起）</li><li><a href="https://www.youtube.com/watch?v=7nAJuvyjOnY">Write the Tests Before You See the Code | From Idea to App, Ep 4</a>（2027 年 1 月 3 日起）</li><li><a href="https://www.youtube.com/watch?v=-Zt7CjsBefY">Found a Bug? Make It Fail First | From Idea to App, Ep 5</a>（2027 年 1 月 4 日起）</li><li><a href="https://www.youtube.com/watch?v=RS_OgeGo3vw">&quot;All Tests Passed&quot; Is Not Evidence | From Idea to App, Ep 6</a>（2027 年 1 月 5 日起）</li><li><a href="https://www.youtube.com/watch?v=Jgeo65bg8tw">Zero Failures Is Not the Same as Tested | From Idea to App, Ep 7</a>（2027 年 1 月 6 日起）</li><li><a href="https://www.youtube.com/watch?v=q3zO6Q0RoG8">Who Signs Off Software Made with AI? | From Idea to App, Ep 8</a>（2027 年 1 月 7 日起）</li></ul>
+
+  <h3>第 1 集：先说清要解决什么 <span class="muted">3:11</span></h3>
+  <p>“做个好用的工具”没有办法检查。Ethan 写下一个问题、一类使用者、5 项功能，以及不做什么。<b>你会做出：</b>需求卡。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/requirement-card.jpg" alt="示例工具的需求卡，列出问题、使用者、功能 F1 到 F5 和不做什么" loading="lazy">
+    <figcaption><b>需求卡。</b>一个问题、一类使用者、5 项功能和一道边界。本课自制。</figcaption>
+  </figure>
+
+  <h3>第 2 集：把愿望改成能判断的标准 <span class="muted">3:23</span></h3>
+  <p>同一个空白窗口，两个人的判断正好相反。每个愿望都改写成条件、操作和结果。<b>你会做出：</b>带编号标准和待定事项的方案。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/criteria.jpg" alt="左侧 5 项功能连到右侧 9 条验收标准，F2 到 AC3 的连线突出显示" loading="lazy">
+    <figcaption><b>5 项功能，9 条标准。</b>编号一直用到发布。教学示例。</figcaption>
+  </figure>
+
+  <h3>第 3 集：动手前先看图 <span class="muted">3:15</span></h3>
+  <p>Ethan 只画了一切正常时的窗口。文件是空的，窗口显示什么？他补画三种状态，把检查和窗口分开，再写下批准的理由。<b>你会做出：</b>三张草图和一条 Gate 1 决定。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/gate-1.jpg" alt="AI 起草设计，人在 Gate 1 先看图、再看文字，然后批准或退回" loading="lazy">
+    <figcaption><b>Gate 1。</b>人批准设计之前，不写代码。</figcaption>
+  </figure>
+
+  <h3>第 4 集：先写测试，不看代码 <span class="muted">3:21</span></h3>
+  <p>看着代码写的测试，只会重复代码做过的事。用例要按方案写，测试数据的正确答案要事先知道。<b>你会做出：</b>正常、边界、出错用例各一条。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/same-time-or-wait.jpg" alt="从方案到 Gate 2 的流程图，标出哪些步骤可以同时做，哪些必须等" loading="lazy">
+    <figcaption><b>同时做，还是等？</b>写用例和开发可以一起开始，构建必须等代码。</figcaption>
+  </figure>
+
+  <h3>第 5 集：先重现错误，再改代码 <span class="muted">3:16</span></h3>
+  <p>77 °F 只是暖和的一天，工具却说它不可能。Ethan 先加一个会失败的测试，再改代码，也弄清了什么时候可以改测试。<b>你会做出：</b>重现一个错误的步骤和预期结果。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/convert-first.jpg" alt="77 °F 等于 25 °C，在 −10 到 45 °C 之内；代码却直接拿 77 和 45 比较" loading="lazy">
+    <figcaption><b>代码看到的数字。</b>它没有换算，直接拿 77 和 45 比较。这是为教学故意留下的早期错误。</figcaption>
+  </figure>
+
+  <h3>第 6 集：要输出，不要保证 <span class="muted">3:14</span></h3>
+  <p>“测试全部通过”只是一句话。命令、日期、退出码和完整输出才是记录。<b>你会做出：</b>构建报告，并在空文件夹中启动一次。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/empty-folder.jpg" alt="工具在空文件夹中启动，退出码为 0：能启动记为通过，按钮能用记为未验证" loading="lazy">
+    <figcaption><b>只证明能启动。</b>还没有人点过按钮。示意图，教学示例。</figcaption>
+  </figure>
+
+  <h3>第 7 集：没有不通过，不等于测完了 <span class="muted">3:13</span></h3>
+  <p>单元测试全部通过，打包后的工具却漏掉一个重复日期。修正之后没有不通过的用例，但还有 5 条没有完成。<b>你会做出：</b>附证据的结果清单。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/test-results.jpg" alt="构建 2：19 通过、1 不通过、3 未验证、2 需人确认；构建 3：20 通过、0 不通过、3 未验证、2 需人确认" loading="lazy">
+    <figcaption><b>同样 25 条用例，运行两次。</b>教学示例的真实运行结果，数据为模拟。</figcaption>
+  </figure>
+
+  <h3>第 8 集：签字的是人 <span class="muted">4:34</span></h3>
+  <p>你自己用过吗？公开前先检查内容，在 Gate 2 作出决定；发布后发现问题，用新的版本号修正。片尾介绍公开的资料在哪里。<b>你会做出：</b>一条接受或退回的决定。</p>
+  <figure class="zoom">
+    <img src="../../../courses/from-idea-to-app/gate-2.jpg" alt="汇总：F2 对应 AC3 和 AT3-02，构建 2 不通过，构建 3 通过；5 条标准通过，0 条不通过，4 条未验证" loading="lazy">
+    <figcaption><b>从功能追到结果。</b>9 条标准中有 4 条未验证，发布时照实写明。教学示例。</figcaption>
+  </figure>
+
+  <h2><span class="num">04</span>练习</h2>
+  <p>每集结尾都有一个小任务，用你自己的软件想法来做。讲义里有工作表、每一步的检查清单，以及全部练习和答案。先试三题。</p>
+  <ol>
+    <li>
+      <p>哪一句是验收标准？(a) 工具很稳定，文件有错也没关系。(b) 文件中缺一天，打开后，缺少的日期会列出来。</p>
+      <details>
+        <summary>查看答案</summary>
+        <p>(b)。它有条件、操作和能判断通过与否的结果。“稳定”会让两个人得出不同的结论。</p>
+      </details>
+    </li>
+    <li>
+      <p>一条命令显示“Build finished”，退出码是 2。应该怎样记录？</p>
+      <details>
+        <summary>查看答案</summary>
+        <p>失败。0 表示成功，其他数字都表示失败，不管文字怎么写。</p>
+      </details>
+    </li>
+    <li>
+      <p>报告写着：14 条通过，0 条不通过，20 条未验证。朋友说：“没有不通过，那就是测完了。”你怎么回答？</p>
+      <details>
+        <summary>查看答案</summary>
+        <p>没有测完：34 条中有 20 条从未验证。没有不通过，也可能是没有人去看。先看未验证的用例。</p>
+      </details>
+    </li>
+  </ol>
+
+  <h2><span class="num">05</span>讲义和课程资料</h2>
+  <ul>
+    <li><a href="../../../courses/from-idea-to-app/handout.pdf">讲义（英文 PDF）</a>：整门课的文字版，有工作表、练习和答案，以及示例工具的完整代码和测试数据。不看视频也能学。</li>
+    <li><a href="https://github.com/lofophil/course/tree/HEAD/courses/from-idea-to-app">GitHub 课程资料</a>：练习、字幕、剧本、分镜和教学画面的代码。</li>
+    <li><a href="https://github.com/lofophil/software/tree/main/workflow">GitHub 上的软件流程</a>：流程说明和 9 份英文任务模板，从 <code>templates/README.md</code> 开始看。</li>
+    <li>视频在 YouTube 频道 PL&amp;RS。</li>
+  </ul>
+
+  <h2><span class="num">06</span>还没有验证的地方</h2>
+  <div class="note"><b>示例只用于教学。</b>Station Log Checker 是真实的代码，数据是模拟的。课程故意留下两个早期错误，最终版本已经修正。还没有人实际点过它的窗口，也没有做过独立的代码审查。讲义写明了 5 条未完成用例的操作步骤。</div>
+  <ul>
+    <li>自动执行这套软件流程的程序没有公开，公开的模板是手工版。截至 2026 年 12 月 30 日，还没有人用这套模板从头到尾手工做完一个软件。</li>
+    <li>没有做过比较，不能说这套流程更快，或做出的软件更好。</li>
+    <li>测试和审查能发现很多问题，但不是全部。发布的内容由你自己负责。</li>
+  </ul>
+
+  <section class="related">
+    <h2><span class="num">07</span>资料来源</h2>
+    <p>这里只列主要来源，完整清单见讲义。</p>
+    <ul>
+      <li>流程和模板：<a href="https://github.com/lofophil/software">AI App by lofophil, https://github.com/lofophil/software</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，本课有改写和删减</li>
+      <li>两个真实软件 OmniDeck 和 Subtitle Display：<a href="https://github.com/lofophil/software">源代码</a>，MIT 许可。片中的测试数字来自没有公开的项目记录</li>
+      <li>Python 文档：<a href="https://docs.python.org/3/library/itertools.html#itertools.groupby">itertools.groupby</a>、<a href="https://docs.python.org/3/library/tkinter.html">tkinter</a></li>
+      <li>Microsoft Learn：<a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Get-FileHash</a></li>
+      <li>NIST：<a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">安全散列标准 FIPS 180-4</a></li>
+      <li><a href="https://semver.org/">语义化版本 2.0.0</a></li>
+    </ul>
+    <h3>AI 制作说明</h3>
+    <p>剧本、人物、声音和画面由 AI 制作。Claire 和 Ethan 是虚构人物，不以真人为原型。教学画面用代码绘制。配音使用 <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a>（Apache-2.0），图像和视频模型在 <a href="https://github.com/comfyanonymous/ComfyUI">ComfyUI</a>（GPL-3.0）中运行。</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <b style="color:#e6edf6">OzAtlas</b> · 遥感、空间建模与实用工具。<br>
+      © <span data-year></span> OzAtlas
+    </div>
+    <nav>
+      <a href="../../../zh/index.html" data-x="home">首页</a>
+      <a href="../../../zh/analysis/index.html" data-x="analysis">研究</a>
+      <a href="../../../zh/tools/index.html" data-x="tools">工具</a>
+      <a href="../../../zh/course/index.html" data-x="courses">课程</a>
+      <a href="../../../zh/about/index.html" data-x="about">关于</a>
+      <a href="https://github.com/ozatlas">GitHub</a>
+      <a href="../../../zh/about/index.html#disclaimer">免责声明</a>
+      <a href="../../../zh/about/index.html#privacy">隐私说明</a>
+      <a href="../../../zh/about/index.html#support">支持</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../../assets/js/content.js?v=202612221900"></script>
+<script src="../../../assets/js/aiwf.js"></script>
+<script src="../../../assets/js/render.js?v=202612221900"></script>
+<script src="../../../assets/js/main.js?v=202612221900"></script>
+</body>
+</html>

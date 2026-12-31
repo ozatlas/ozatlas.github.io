@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Idea to App: A Software Workflow You Can Check — OzAtlas</title>
+<meta name="description" content="Eight short episodes on making small software with a chat AI and checking that it works: criteria that can pass or fail, tests written before the code, real build output, and a list of what nobody has checked yet.">
+<meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OzAtlas">
+<meta property="og:title" content="From Idea to App: A Software Workflow You Can Check">
+<meta property="og:description" content="Eight short episodes on making small software with a chat AI and checking that it works. No programming needed.">
+<meta property="og:image" content="https://ozatlas.github.io/courses/from-idea-to-app/test-results.jpg">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="540">
+<meta property="og:image:alt" content="Test results of two builds, recorded as pass, fail, not verified and needs a person">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://ozatlas.github.io/courses/from-idea-to-app/">
+<link rel="canonical" href="https://ozatlas.github.io/courses/from-idea-to-app/">
+<link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/courses/from-idea-to-app/">
+<link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/courses/from-idea-to-app/">
+<link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=202612221900">
+</head>
+<body data-root="../../" data-section="courses">
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+    <button class="nav-toggle" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a href="../../index.html" data-section="home">Home</a>
+      <a href="../../analysis/index.html" data-section="analysis">Research</a>
+      <a href="../../tools/index.html" data-section="tools">Tools</a>
+      <a href="../../course/index.html" data-section="courses">Courses</a>
+      <a href="../../about/index.html" data-section="about">About</a>
+    </nav>
+    <a class="lang-switch" href="../../zh/courses/from-idea-to-app/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="../../course/index.html">Courses</a> / From Idea to App</div>
+  <h1>From Idea to App: A Software Workflow You Can Check</h1>
+  <p class="dek">An AI says that your software is done. How can one person prove that it really works?</p>
+  <div class="byline">
+    <span>8 episodes</span>
+    <span>About 27 minutes</span>
+    <span>English, with subtitles</span>
+    <span>AI-generated people and voices</span>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="handout.pdf">Download the handout (PDF)</a>
+    <a class="btn btn-ghost" href="https://github.com/lofophil/course/tree/HEAD/courses/from-idea-to-app">Course files on GitHub</a>
+  </div>
+
+  <h2><span class="num">01</span>What you can do afterwards</h2>
+  <ul>
+    <li>Turn a vague idea into one core problem, at most five features and a list of what the software will not do.</li>
+    <li>Rewrite wishes such as "fast" and "stable" as criteria that can pass or fail.</li>
+    <li>Approve or return a design, with a written reason, before any code is written.</li>
+    <li>Write test cases from the plan, without looking at the code.</li>
+    <li>Show a bug with a failing test before you fix it.</li>
+    <li>Run the build yourself and keep exit codes and complete output as evidence.</li>
+    <li>Record results as pass, fail, not verified or needs a person.</li>
+    <li>Accept or return the software, and publish it with a checksum and a changelog.</li>
+  </ul>
+
+  <h2><span class="num">02</span>Who it is for</h2>
+  <p>Researchers, teachers and solo developers who want to build small software with a chat AI. You do not need to know how to program. You should be able to create folders, open text files and copy a command into a terminal. The course does not teach programming syntax or app stores, and it does not compare AI products. It stands alone: you do not need to have seen <a href="../from-question-to-paper/index.html">From Question to Paper</a>.</p>
+
+  <h2><span class="num">03</span>Episodes</h2>
+  <p>A weather station sends a temperature log every day. Ethan searches it by hand for missing dates, repeated dates and mixed units, so he asks an AI for a tool. The AI says "done". With Claire he starts again, and each episode adds one file that somebody else can check.</p>
+<ul class="videos"><li><a href="https://www.youtube.com/watch?v=QMzG-oZ-boU">AI Says Your App Is Done. How Do You Know? | From Idea to App, Ep 1</a> (from 31 December 2026)</li><li><a href="https://www.youtube.com/watch?v=YkW4srKT6sg">Turn &quot;Fast and Stable&quot; into Pass or Fail | From Idea to App, Ep 2</a> (from 1 January 2027)</li><li><a href="https://www.youtube.com/watch?v=lmRe7Bfwwa0">Look Before You Build: Three Screens, One Decision | From Idea to App, Ep 3</a> (from 2 January 2027)</li><li><a href="https://www.youtube.com/watch?v=7nAJuvyjOnY">Write the Tests Before You See the Code | From Idea to App, Ep 4</a> (from 3 January 2027)</li><li><a href="https://www.youtube.com/watch?v=-Zt7CjsBefY">Found a Bug? Make It Fail First | From Idea to App, Ep 5</a> (from 4 January 2027)</li><li><a href="https://www.youtube.com/watch?v=RS_OgeGo3vw">&quot;All Tests Passed&quot; Is Not Evidence | From Idea to App, Ep 6</a> (from 5 January 2027)</li><li><a href="https://www.youtube.com/watch?v=Jgeo65bg8tw">Zero Failures Is Not the Same as Tested | From Idea to App, Ep 7</a> (from 6 January 2027)</li><li><a href="https://www.youtube.com/watch?v=q3zO6Q0RoG8">Who Signs Off Software Made with AI? | From Idea to App, Ep 8</a> (from 7 January 2027)</li></ul>
+
+  <h3>Episode 1: Say What Problem It Solves <span class="muted">3:11</span></h3>
+  <p>"Make a good tool" gives nobody anything to check. Ethan writes down one problem, one user, five features and what the tool will not do. <b>You make:</b> a requirement card.</p>
+  <figure class="zoom">
+    <img src="requirement-card.jpg" alt="Requirement card of Station Log Checker with problem, user, features F1 to F5 and what it will not do" loading="lazy">
+    <figcaption><b>The requirement card.</b> One problem, one user, five features and a fence. Made for this course.</figcaption>
+  </figure>
+
+  <h3>Episode 2: Turn Wishes into Pass or Fail <span class="muted">3:23</span></h3>
+  <p>Two people look at the same blank window and give opposite verdicts. Each wish becomes a condition, an action and a result. <b>You make:</b> a plan with numbered criteria and open decisions.</p>
+  <figure class="zoom">
+    <img src="criteria.jpg" alt="Five features on the left, linked to nine acceptance criteria on the right; F2 and AC3 are highlighted" loading="lazy">
+    <figcaption><b>Five features, nine criteria.</b> The numbers stay the same up to the release. Teaching example.</figcaption>
+  </figure>
+
+  <h3>Episode 3: Look Before You Build <span class="muted">3:15</span></h3>
+  <p>Ethan drew only the good day. What does the window show when a file is empty? He draws three states, keeps the checks apart from the window, and gives a reason for his approval. <b>You make:</b> three drawings and a Gate 1 decision.</p>
+  <figure class="zoom">
+    <img src="gate-1.jpg" alt="The AI drafts the design; at Gate 1 a person looks at the drawings, then the text, and approves or returns it" loading="lazy">
+    <figcaption><b>Gate 1.</b> No code is written before a person approves the design.</figcaption>
+  </figure>
+
+  <h3>Episode 4: Write the Tests Before You See the Code <span class="muted">3:21</span></h3>
+  <p>A test written from the code only repeats what the code does. The cases come from the plan, with test data whose correct answer is known. <b>You make:</b> a normal, a boundary and an error case.</p>
+  <figure class="zoom">
+    <img src="same-time-or-wait.jpg" alt="Workflow diagram from plan to Gate 2, showing which steps run at the same time and which wait" loading="lazy">
+    <figcaption><b>Same time, or wait?</b> Test cases and development start together. The build has to wait.</figcaption>
+  </figure>
+
+  <h3>Episode 5: Reproduce It, Then Fix It <span class="muted">3:16</span></h3>
+  <p>The tool flags 77 °F, a warm day, as impossible. Ethan first adds a test that fails, then corrects the code. He also learns when a test may change. <b>You make:</b> the steps that show one bug, and the expected result.</p>
+  <figure class="zoom">
+    <img src="convert-first.jpg" alt="77 degrees Fahrenheit is 25 degrees Celsius, inside the limits of minus 10 to 45; the code compared 77 with 45" loading="lazy">
+    <figcaption><b>What the code saw.</b> It compared 77 with 45 and never converted. An early error, left in for teaching.</figcaption>
+  </figure>
+
+  <h3>Episode 6: Output, Not Promises <span class="muted">3:14</span></h3>
+  <p>"All tests passed" is a sentence. A command, a date, an exit code and the complete output are a record. <b>You make:</b> a build report and one start from an empty folder.</p>
+  <figure class="zoom">
+    <img src="empty-folder.jpg" alt="The tool started from an empty folder with exit code 0: it starts is a pass, the buttons work is not verified" loading="lazy">
+    <figcaption><b>It starts, and nothing more.</b> Nobody has clicked a button yet. Illustration, teaching example.</figcaption>
+  </figure>
+
+  <h3>Episode 7: No Failures Is Not the Same as Tested <span class="muted">3:13</span></h3>
+  <p>All unit tests pass, but the packaged tool misses a repeated date. After the correction no case fails, and five are still open. <b>You make:</b> a result list with evidence.</p>
+  <figure class="zoom">
+    <img src="test-results.jpg" alt="Build 2: 19 pass, 1 fail, 3 not verified, 2 need a person. Build 3: 20 pass, 0 fail, 3 not verified, 2 need a person" loading="lazy">
+    <figcaption><b>The same 25 cases, run twice.</b> Real results of the teaching example, simulated data.</figcaption>
+  </figure>
+
+  <h3>Episode 8: A Person Signs It Off <span class="muted">4:34</span></h3>
+  <p>Have you used it yourself? Look inside before you publish, decide at Gate 2, and correct a released version under a new number. The episode ends with a tour of the public files. <b>You make:</b> a decision to accept or return.</p>
+  <figure class="zoom">
+    <img src="gate-2.jpg" alt="Summary: F2 leads to AC3 and AT3-02, which failed in build 2 and passed in build 3; 5 criteria pass, 0 fail, 4 are not verified" loading="lazy">
+    <figcaption><b>From feature to result.</b> Four of nine criteria are not verified, and the release says so. Teaching example.</figcaption>
+  </figure>
+
+  <h2><span class="num">04</span>Practice</h2>
+  <p>Every episode ends with a small task for your own software idea. The handout has worksheets, a checklist for each step, and all exercises with answers. Try three of them here.</p>
+  <ol>
+    <li>
+      <p>Which sentence is an acceptance criterion? (a) The tool is stable, even when the file has mistakes in it. (b) Given a file with one missing date, when you open it, that date is listed.</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>(b). It has a condition, an action and a result that can pass or fail. "Stable" lets two people reach different verdicts.</p>
+      </details>
+    </li>
+    <li>
+      <p>A command prints the words "Build finished", and its exit code is 2. How do you record it?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Failure. Zero means success. Any other number means failure, whatever the text says.</p>
+      </details>
+    </li>
+    <li>
+      <p>A report says: 14 pass, 0 fail, 20 not verified. A friend says, "No failures, so it is tested." What do you answer?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>It is not fully tested: 20 of the 34 cases were never verified. Zero fails can also mean that nobody looked. Read the not verified cases first.</p>
+      </details>
+    </li>
+  </ol>
+
+  <h2><span class="num">05</span>Handout and course files</h2>
+  <ul>
+    <li><a href="handout.pdf">Handout (PDF)</a>: the whole course in text, with worksheets, exercises, answers, and the complete code and test data of the example tool. It works without the videos.</li>
+    <li><a href="https://github.com/lofophil/course/tree/HEAD/courses/from-idea-to-app">Course files on GitHub</a>: exercises, subtitles, scripts, storyboards and the code of the teaching boards.</li>
+    <li><a href="https://github.com/lofophil/software/tree/main/workflow">The workflow on GitHub</a>: a guide and nine English task templates. Start with <code>templates/README.md</code>.</li>
+    <li>The videos are on the YouTube channel PL&amp;RS.</li>
+  </ul>
+
+  <h2><span class="num">06</span>What this course does not claim</h2>
+  <div class="note"><b>The example is for teaching.</b> Station Log Checker is real code with simulated data. Two early errors were left in on purpose and are corrected in the final version. Nobody has clicked through its window, and it had no separate code review. The handout has the steps for the five open test cases.</div>
+  <ul>
+    <li>The program that runs this software workflow automatically is private. The templates are the version for work by hand. As of 30 December 2026, nobody had made a complete software by hand with them.</li>
+    <li>No comparison was made. The course does not say that this workflow is faster or gives better software.</li>
+    <li>Tests and reviews find many faults, not all. You are responsible for what you publish.</li>
+  </ul>
+
+  <section class="related">
+    <h2><span class="num">07</span>Sources</h2>
+    <p>These are the main sources. The handout has the full list.</p>
+    <ul>
+      <li>Workflow and templates: <a href="https://github.com/lofophil/software">AI App by lofophil, https://github.com/lofophil/software</a>. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, reworded and shortened</li>
+      <li>OmniDeck and Subtitle Display, the two real programs: <a href="https://github.com/lofophil/software">source code</a>, MIT. Their test numbers come from project records that are not public</li>
+      <li>Python documentation: <a href="https://docs.python.org/3/library/itertools.html#itertools.groupby">itertools.groupby</a>, <a href="https://docs.python.org/3/library/tkinter.html">tkinter</a></li>
+      <li>Microsoft Learn: <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Get-FileHash</a></li>
+      <li>NIST: <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">Secure Hash Standard, FIPS 180-4</a></li>
+      <li><a href="https://semver.org/">Semantic Versioning 2.0.0</a></li>
+    </ul>
+    <h3>Made with AI</h3>
+    <p>AI was used to produce the scripts, people, voices and pictures. Claire and Ethan are fictional and are not based on real people. The teaching boards were drawn with code. The voices use <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Apache-2.0), and the picture and video models ran in <a href="https://github.com/comfyanonymous/ComfyUI">ComfyUI</a> (GPL-3.0).</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <b style="color:#e6edf6">OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>
+      © <span data-year></span> OzAtlas
+    </div>
+    <nav>
+      <a href="../../index.html" data-x="home">Home</a>
+      <a href="../../analysis/index.html" data-x="analysis">Research</a>
+      <a href="../../tools/index.html" data-x="tools">Tools</a>
+      <a href="../../course/index.html" data-x="courses">Courses</a>
+      <a href="../../about/index.html" data-x="about">About</a>
+      <a href="https://github.com/ozatlas">GitHub</a>
+      <a href="../../about/index.html#disclaimer">Disclaimer</a>
+      <a href="../../about/index.html#privacy">Privacy</a>
+      <a href="../../about/index.html#support">Support</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/js/content.js?v=202612221900"></script>
+<script src="../../assets/js/aiwf.js"></script>
+<script src="../../assets/js/render.js?v=202612221900"></script>
+<script src="../../assets/js/main.js?v=202612221900"></script>
+</body>
+</html>
