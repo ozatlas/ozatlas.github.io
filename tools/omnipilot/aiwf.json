@@ -1,0 +1,25 @@
+{
+  "run": "S-20261229-224238",
+  "version": 2,
+  "files": {
+    "tools/omnipilot/confirm-en.png": "bb3070a141ab88699d79030d1b03112373efb1a4",
+    "tools/omnipilot/guide.png": "eb08a8b91cb0530afdfb553eea0c88493a4f953b",
+    "tools/omnipilot/index.html": "8a242416b0d3ba45e629f13a33e6184315bbb99c",
+    "tools/omnipilot/limits-en.png": "9454094a5c50962e064f580c9d21b72fb7eaaa23",
+    "tools/omnipilot/main-en.png": "3467254edc82a4a224612a8dbc3144f16f97e79f",
+    "tools/omnipilot/permission-en.png": "2b0651881cbfc42f6cf895a89435657c23c39eb5",
+    "tools/omnipilot/translate-en.png": "34c4d34789af5699b234f1c8b1004fccf83fd28b",
+    "tools/omnipilot/voice-en.png": "886ea09894a3fc6eaffbc7f75a91e27b5fc83314",
+    "zh/tools/omnipilot/confirm-zh.png": "9fa4c3320019a10919756141aa2d0798b71bc9a9",
+    "zh/tools/omnipilot/guide.png": "eb08a8b91cb0530afdfb553eea0c88493a4f953b",
+    "zh/tools/omnipilot/index.html": "1cefd8e49597e720780ec15eabadb36942cef224",
+    "zh/tools/omnipilot/limits-zh.png": "707f4d1da35ee8377af326465d26d1d42f0511a5",
+    "zh/tools/omnipilot/main-zh.png": "3625bf2de27720253fb53cf7686eec5f2a2ec646",
+    "zh/tools/omnipilot/name-zh.png": "9068f3d6a7c75e3c12a6cd0d61105594761bcb62",
+    "zh/tools/omnipilot/permission-zh.png": "7e8eda4682a22dbb5ec41f38855e00c3739803d7",
+    "zh/tools/omnipilot/search-zh.png": "c7b18ceeb590efdf2bcdbf0c27719debe34d8eb6",
+    "zh/tools/omnipilot/solve-zh.png": "2d1e7777a2ef481d5e7b57868b81a21cc2e6f3ce",
+    "zh/tools/omnipilot/todo-zh.png": "81b273f32516375f51525a653a4369a291ac6d99",
+    "zh/tools/omnipilot/voice-zh.png": "19157f82fa54364991a6205524cefa9bb5ac3031"
+  }
+}

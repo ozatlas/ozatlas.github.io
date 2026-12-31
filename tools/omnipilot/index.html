@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniPilot — OzAtlas</title>
+<meta name="description" content="OmniPilot is a free Windows desktop assistant. Type or say what you want done; it operates your apps, checks each step and asks before risky actions.">
+<meta name="theme-color" content="#070b14">
+<link rel="canonical" href="https://ozatlas.github.io/tools/omnipilot/">
+<link rel="alternate" hreflang="en-AU" href="https://ozatlas.github.io/tools/omnipilot/">
+<link rel="alternate" hreflang="zh-CN" href="https://ozatlas.github.io/zh/tools/omnipilot/">
+<link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=202612221900">
+</head>
+<body data-root="../../" data-section="tools">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">OzAtlas</a>
+    <button class="nav-toggle" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a data-section="home" href="../../index.html">Home</a>
+      <a data-section="analysis" href="../../analysis/index.html">Research</a>
+      <a data-section="tools" href="../../tools/index.html">Tools</a>
+      <a data-section="courses" href="../../course/index.html">Courses</a>
+      <a data-section="about" href="../../about/index.html">About</a>
+    </nav>
+    <a class="lang-switch" href="../../zh/tools/omnipilot/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </div>
+</header>
+
+<main>
+<article class="article prose">
+  <div class="breadcrumb"><a href="../../tools/index.html">Tools</a> / OmniPilot</div>
+  <div class="tool-head">
+    <div class="tool-icon" aria-hidden="true">OP</div>
+    <div>
+      <h1>OmniPilot</h1>
+      <p class="lead">Type or say what you want done. OmniPilot operates your Windows apps and checks the result.</p>
+    </div>
+  </div>
+  <div class="tags">
+    <span class="tag violet">Windows</span>
+    <span class="tag plain">Free</span>
+    <span class="tag plain">English / 中文</span>
+    <span class="tag plain">1.1.1</span>
+  </div>
+
+  <div class="download-box">
+    <div class="dl-buttons">
+      <a class="btn btn-primary" href="https://github.com/lofophil/software/releases/download/omnipilot-v1.1.1/OmniPilot-1.1.1-setup.exe">Download OmniPilot</a>
+      <a class="btn btn-ghost" href="https://github.com/lofophil/software/tree/main/omnipilot">Source code</a>
+    </div>
+    <dl>
+      <dt>Version</dt><dd>1.1.1</dd>
+      <dt>System</dt><dd>Windows 10 (2004 or later) or 11, x64</dd>
+      <dt>All files</dt><dd><a href="https://github.com/lofophil/software/releases/tag/omnipilot-v1.1.1">Release page</a></dd>
+      <dt>License</dt><dd>MIT for OmniPilot’s own code</dd>
+    </dl>
+  </div>
+
+  <div class="note"><strong>Windows may show “Unknown publisher”.</strong> The installer has no digital signature. Check the file against <code>SHA256SUMS.txt</code> on the release page before running it.</div>
+
+  <figure class="zoom">
+    <img src="main-en.png" alt="OmniPilot main window with the request box in the middle and permission, source and limits on the right">
+    <figcaption>The main window. Screenshots come from testing with simulated accounts.</figcaption>
+  </figure>
+
+  <h2>What it does</h2>
+  <ul class="highlights">
+    <li>Opens apps and files, clicks, types, drags, scrolls and arranges windows. It checks every step and stops when there is no progress.</li>
+    <li>Runs common commands such as “open Notepad”, “D drive” or “volume 30%” directly, without a model.</li>
+    <li>Uses windows that are already open, and opens another one only when you ask.</li>
+    <li>Finds Codex and Claude Code by itself, including Codex from the Microsoft Store.</li>
+    <li>Marks where to click on the screen, without touching your mouse.</li>
+    <li>Searches with sources, translates between Chinese and English, and solves problems you can save as Markdown or Word.</li>
+    <li>Turns a sentence into tasks and reminders.</li>
+    <li>Supports MCP plugins, which stay off until you turn them on.</li>
+  </ul>
+
+  <h2>You stay in control</h2>
+  <ul class="highlights">
+    <li>Press <code>Esc</code> twice, move the mouse or click Stop to end screen actions.</li>
+    <li>Sending, publishing, deleting, installing, changing settings and shutting down always need your confirmation, in a small strip at the corner of the screen.</li>
+    <li>You are asked once whether it may use the screen, and can switch this off at any time.</li>
+    <li>Payments, transfers, passwords and verification codes are left to you.</li>
+    <li>WeChat, password managers and banking apps are blocked by default and blacked out in screenshots.</li>
+    <li>Text on screens, web pages and files is treated as information, not as orders. Suspicious text makes it stop and ask.</li>
+  </ul>
+
+  <div class="gallery">
+    <figure class="zoom">
+      <img src="permission-en.png" loading="lazy" alt="Permission settings with the screen access switch, three levels and a list of blocked apps">
+      <figcaption>Screen access, permission levels and the app list</figcaption>
+    </figure>
+    <figure class="zoom">
+      <img src="confirm-en.png" loading="lazy" alt="Small strip with a red border asking whether to click a button, with Confirm, Cancel, 60 s left and Details">
+      <figcaption>Asking before a delete button is clicked (“删除” means “delete”)</figcaption>
+    </figure>
+    <figure class="zoom">
+      <img src="limits-en.png" loading="lazy" alt="Limits and costs settings for Codex, Claude Code and APIs">
+      <figcaption>Choose a subscription or an API</figcaption>
+    </figure>
+    <figure class="zoom">
+      <img src="guide.png" loading="lazy" alt="Calculator with a red box around the 7 key and an arrow with a Chinese label">
+      <figcaption>Showing where to click (Chinese interface: “Step 1 of 2: click this button”)</figcaption>
+    </figure>
+    <figure class="zoom">
+      <img src="translate-en.png" loading="lazy" alt="Translation window with original text on the left and translation on the right">
+      <figcaption>Translate selected text, a screen area or speech</figcaption>
+    </figure>
+    <figure class="zoom">
+      <img src="voice-en.png" loading="lazy" alt="Voice settings with listening, the names you can call it, the switch Respond only to its name, and spoken answers">
+      <figcaption>Voice settings, including the names you can call it</figcaption>
+    </figure>
+  </div>
+
+  <h2>Voice and games</h2>
+  <p>Voice through Codex was tried on one laptop with version 1.1.0. The voice changes in 1.1.1 were tested only with simulated sound, and games only in a purpose-made test window.</p>
+  <ul>
+    <li><strong>Voice</strong>: hold to talk or hold a conversation, and interrupt at any time. If you like, it responds only to its name, “小言” or “Kevin” by default. Without Codex, Windows recognizes speech on your PC, so basic actions such as opening apps still work.</li>
+    <li><strong>Games</strong>: guidance on what to do next, and key presses for single-player keyboard games. It cannot drive in racing games, and does not press keys in online games with anti-cheat, such as Genshin Impact.</li>
+  </ul>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>Windows 10 version 2004 (build 19041) or later, or Windows 11, 64-bit.</li>
+    <li>One model source: Codex signed in on this PC, Claude Code signed in on this PC, or an API key for OpenAI, Claude, Qwen or DeepSeek. Without one, only fixed commands work, such as opening apps and changing the volume.</li>
+    <li>For voice, a microphone and Microsoft Edge WebView2.</li>
+  </ul>
+  <p>OmniPilot is free. APIs are charged by their providers; by default OmniPilot stops at an estimated $1 per task and $5 per day. Before using a subscription, check that your plan’s terms allow use from another app.</p>
+
+  <h2>Not yet confirmed on a real PC</h2>
+  <ul>
+    <li>Installing 1.1.1, upgrading, uninstalling and starting automatically at sign-in.</li>
+    <li>Calling it by name, and confirming or refusing, with a real voice.</li>
+    <li>The Windows 11 versions of Notepad, Calculator and File Explorer.</li>
+    <li>Use from a standard user account (1.1.1 was tested with administrator rights), including with the Microsoft Store version of Codex.</li>
+    <li>The Microsoft Store version of Codex after a real update, and finding Codex and Claude Code installed in other ways.</li>
+    <li>Operating apps with the real Codex, conversations with the real Claude Code, and the real APIs.</li>
+    <li>Screens with different scaling, and clicking over remote desktop.</li>
+    <li>Real shutdown, restart and screen lock.</li>
+    <li>The layout of exported Word files, real games and real plugins.</li>
+  </ul>
+
+  <h2>Known issues</h2>
+  <ul>
+    <li>“No worries, thanks” and “no problem, thanks” count as yes when it asks for confirmation. To refuse, say “no” or “cancel”.</li>
+    <li>A few casual remarks in Chinese, such as “输入卡住了” (“typing is stuck”), may be typed into a document. You can undo it. Switching on “Respond only to its name” makes it less likely.</li>
+    <li>After you ask to open something, a window that another program minimized may occasionally stay minimized.</li>
+    <li>When recipients are written as “Smith, John &lt;address&gt;” and separated by commas, the number shown for confirmation may be too high.</li>
+    <li>In apps that respond slowly, long text may keep appearing for a few seconds after you stop.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>When a task needs it, window contents or screenshots are sent to the model source you chose. Audio is sent to the voice service you chose after speech is heard; when speech is recognized on your PC, audio stays there.</p>
+  <p>Screenshots and audio are not saved. History stays on your PC, and API keys are kept in Windows Credential Manager. There is no tracking or reporting.</p>
+
+  <h2>Help and license</h2>
+  <p>See the <a href="https://github.com/lofophil/software/blob/main/omnipilot/docs/manual.md">manual</a> for installing, first use, common questions and uninstalling.</p>
+  <p>OmniPilot’s own code is under the MIT License. Third-party components keep their own licenses. OmniPilot is not affiliated with OpenAI, Anthropic, Alibaba Cloud, DeepSeek or Microsoft.</p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div><b>OzAtlas</b> · Remote sensing, spatial modelling and practical tools.<br>© <span data-year>2026</span> OzAtlas</div>
+    <nav>
+      <a href="../../index.html">Home</a>
+      <a href="../../analysis/index.html">Research</a>
+      <a href="../../tools/index.html">Tools</a>
+      <a href="../../course/index.html">Courses</a>
+      <a href="../../about/index.html">About</a>
+      <a href="https://github.com/ozatlas">GitHub</a>
+      <a href="../../about/index.html#disclaimer">Disclaimer</a>
+      <a href="../../about/index.html#privacy">Privacy</a>
+      <a href="../../about/index.html#support">Support</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/js/content.js?v=202612221900"></script>
+<script src="../../assets/js/aiwf.js"></script>
+<script src="../../assets/js/render.js?v=202612221900"></script>
+<script src="../../assets/js/main.js?v=202612221900"></script>
+</body>
+</html>
