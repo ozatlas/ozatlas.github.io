@@ -376,42 +376,63 @@ table.data td.num { text-align: right; font-family: var(--mono); }
   .reveal.in { opacity: 1; transform: none; }
 }
 
-/* ---------- course library: category > course > videos ---------- */
-.course-cats { margin-bottom: 30px; }
-.course-cats .chip { cursor: pointer; font-family: inherit; }
-.course-cats .chip[aria-pressed="true"] { border-color: var(--cyan); color: var(--cyan); background: rgba(56,208,255,.10); }
-.course-cat + .course-cat { margin-top: 56px; }
-.course-cat[hidden] { display: none; }
-.course { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(18px, 2vw, 32px); }
-.course + .course { margin-top: 24px; }
-.course-head { max-width: var(--read); }
-.course h3 { font-size: clamp(20px, 1.7vw, 26px); line-height: 1.3; }
-.course h3 a { color: var(--text); }
-.course-head p { color: var(--muted); margin: 10px 0 16px; }
-.course-foot { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
-.course h4 { font-size: 16px; margin: 30px 0 14px; }
-.course-videos > section { min-width: 0; }
-.videos-full { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
-.videos-short { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(125px, 1fr)); }
-@media (min-width: 1101px) {  /* wide: Shorts beside the episodes, so no empty half */
-  .course-videos { display: flex; gap: 32px; }
-  .course-videos > section { flex: 1 1 0; }
-  .course-videos > section + section { flex: 0 0 378px; }
-  .course-videos > section + section .videos-short { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-.video { display: flex; flex-direction: column; gap: 6px; min-width: 0; font-size: 14px; }
-.video-play, .video iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid var(--border-strong); border-radius: 10px; overflow: hidden; background: var(--raised); }
-.video-short .video-play, .video-short iframe { aspect-ratio: 9 / 16; }
-.video-play { cursor: pointer; }
-.video-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.video-play:hover, .video-play:focus-visible { border-color: var(--cyan); }
-.video-icon { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; transform: translate(-50%, -50%); border-radius: 50%; background: rgba(7,11,20,.78); border: 1px solid rgba(255,255,255,.4); }
-.video-icon::after { content: ""; position: absolute; left: 23px; top: 18px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+/* ---------- course library: category tabs, one screen per course, episodes below ---------- */
+.course-tabs { display: flex; gap: 4px 28px; margin-bottom: 32px; border-bottom: 1px solid var(--border-strong); flex-wrap: wrap; }
+.course-tabs button, .course-kinds button, .course-eps button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.course-tabs button { flex: none; padding: 12px 2px; margin-bottom: -1px; font-size: 16.5px; color: var(--muted); border-bottom: 2px solid transparent; }
+.course-tabs button:hover { color: var(--text); }
+.course-tabs button[aria-pressed="true"] { color: var(--text); font-weight: 600; border-bottom-color: var(--cyan); }
+.course-tabs .n, .course-kinds .n { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 7px; }
+.course { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(16px, 2vw, 32px); }
+.course + .course { margin-top: 32px; }
+.course[hidden], .course-eps[hidden] { display: none; }
+.course-top { display: grid; gap: 20px clamp(24px, 2.4vw, 40px); align-items: start; }
+@media (min-width: 961px) { .course-top { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); } }
+.course-screen { aspect-ratio: 16 / 9; border: 1px solid var(--border-strong); border-radius: 10px; overflow: hidden; background: #000; scroll-margin-top: 80px; }
+.course-screen iframe, .video-play { display: block; width: 100%; height: 100%; border: 0; padding: 0; background: #000; }
+.video-play { position: relative; cursor: pointer; }
+.video-play img { width: 100%; height: 100%; object-fit: cover; }
+.is-short .video-play img { object-fit: contain; }
+.video-play:focus-visible { outline-offset: -3px; }
+.video-icon { position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; transform: translate(-50%, -50%); border-radius: 50%; background: rgba(7,11,20,.78); border: 1px solid rgba(255,255,255,.4); }
+.video-icon::after { content: ""; position: absolute; left: 27px; top: 21px; border-left: 20px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
 .video-play:hover .video-icon { background: var(--cyan); }
 .video-play:hover .video-icon::after { border-left-color: var(--on-accent); }
-.video-wait { display: grid; place-items: center; cursor: default; color: var(--muted); padding: 12px; text-align: center; }
-.video-ep { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; }
-.video h5 { font-size: 15.5px; line-height: 1.4; margin: 0; }
+.video-wait { display: grid; place-items: center; height: 100%; color: var(--muted); padding: 12px; text-align: center; }
+.course h3 { font-size: clamp(20px, 1.7vw, 26px); line-height: 1.3; }
+.course h3 a { color: var(--text); }
+.course-info > p { color: var(--muted); margin: 12px 0 18px; font-size: 15.5px; }
+.course-now { display: grid; gap: 3px; padding: 14px 0; margin-bottom: 18px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.course-now:empty { display: none; }
+.course-now span { font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+.course-now b { line-height: 1.45; }
+.course-now a { font-size: 14.5px; justify-self: start; }
+.course-foot { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+.course-kinds { display: inline-flex; margin-top: 24px; border: 1px solid var(--border-strong); border-radius: 8px; overflow: hidden; }
+.course-kinds button { padding: 7px 16px; font-size: 14.5px; color: var(--muted); }
+.course-kinds button:hover { color: var(--text); }
+.course-kinds button[aria-pressed="true"] { color: var(--text); background: var(--border-strong); }
+.course-kinds button:focus-visible { outline-offset: -2px; }
+.course-eps { list-style: none; display: grid; gap: 10px; margin-top: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
+.course-top + .course-eps { margin-top: 24px; }
+.course-eps button { display: flex; gap: 14px; align-items: center; width: 100%; height: 100%; min-height: 62px; padding: 10px 14px; text-align: left; border: 1px solid var(--border); border-radius: 8px; background: var(--raised); }
+.course-eps .no { flex: none; min-width: 20px; font-family: var(--mono); font-size: 15px; color: var(--muted); text-align: center; }
+.course-eps .name { font-size: 14.5px; line-height: 1.4; }
+.course-eps small { display: block; font-size: 12.5px; color: var(--muted); }
+.course-eps button:hover:not(:disabled) { border-color: var(--cyan); }
+.course-eps button[aria-current] { border-color: var(--cyan); background: rgba(56,208,255,.10); }
+.course-eps button[aria-current] .no { color: var(--cyan); }
+@media (max-width: 960px) {  /* narrow: title, screen, episode, list; the description comes last */
+  .course { display: flex; flex-direction: column; }
+  .course-top, .course-info { display: contents; }
+  .course h3 { order: -3; margin-bottom: 14px; }
+  .course-screen { order: -2; }
+  .course-now { order: -1; border: 0; padding: 12px 0 0; margin: 0; }
+  .course-kinds { align-self: flex-start; margin-top: 16px; }
+  .course-info > p { order: 1; margin: 20px 0 14px; }
+  .course-foot { order: 2; }
+}
+.course-eps button:disabled { cursor: default; background: none; border-style: dashed; color: var(--muted); }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1200px) {

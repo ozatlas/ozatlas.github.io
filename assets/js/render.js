@@ -15,7 +15,7 @@
     en: { tool: 'Tool', noResults: 'Nothing here yet.', all: 'All', topic: 'Topic', region: 'Region', platform: 'Platform',
           results: function (n) { return n + (n === 1 ? ' result' : ' results'); }, details: 'Details', download: 'Download',
           email: 'Email', synced: { research: 'See the project list', courses: 'No courses have been published yet.' },
-          library: { category: 'Category', full: 'Full episodes', short: 'Shorts', ep: function (n) { return 'Episode ' + n; }, page: 'Course page, handout and exercises', watch: 'Watch on YouTube', play: 'Play', from: 'Available from ', courses: function (n) { return n + (n === 1 ? ' course' : ' courses'); } },
+          library: { category: 'Category', full: 'Full episodes', short: 'Shorts', ep: function (n) { return 'Episode ' + n; }, page: 'Course page, handout and exercises', watch: 'Watch on YouTube', play: 'Play', from: 'Available from ', none: 'No video yet' },
           version: 'v', featured: 'Featured', soon: 'The first analyses are on the way — meanwhile, try the tools below.',
           supportNote: 'Free software · support is optional', supportBtn: 'Support on Ko-fi',
           thanks: 'Thanks for downloading — your download has started. The tool is free; if it helps you, you can buy me a coffee.',
@@ -24,7 +24,7 @@
     zh: { tool: '工具', noResults: '暂无内容。', all: '全部', topic: '主题', region: '地区', platform: '平台',
           results: function (n) { return '共 ' + n + ' 项'; }, details: '详情', download: '下载',
           email: '邮箱', synced: { research: '查看项目列表', courses: '还没有已发布的课程。' },
-          library: { category: '分类', full: '完整视频', short: 'Shorts 短视频', ep: function (n) { return '第 ' + n + ' 集'; }, page: '课程页、讲义和练习', watch: '在 YouTube 观看', play: '播放', from: '上线时间：', courses: function (n) { return n + ' 门课程'; } },
+          library: { category: '分类', full: '完整视频', short: 'Shorts 短视频', ep: function (n) { return '第 ' + n + ' 集'; }, page: '课程页、讲义和练习', watch: '在 YouTube 观看', play: '播放', from: '上线时间：', none: '还没有视频' },
           version: 'v', featured: '精选', soon: '第一批分析正在准备中——可以先看看下面的工具。',
           supportNote: '免费软件 · 自愿支持', supportBtn: '在 Ko-fi 支持',
           thanks: '感谢下载，下载已经开始。软件免费；如果它帮到你，可以请我喝杯咖啡。',
@@ -173,25 +173,51 @@
       '<h3>' + esc(c.title) + '</h3><p>' + esc(c.summary) + '</p><div class="meta"><span>' + esc(c.meta) + '</span></div></a>';
   }
 
-  function videoCard(v) {
-    var T = UI.library, id = encodeURIComponent(v.id), short = v.kind === 'short', n = (v.key.match(/\d+$/) || [''])[0], title = v.title.split(' | ')[0];
-    var open = !(new Date(v.from) > new Date()), url = 'https://www.youtube.com/' + (short ? 'shorts/' : 'watch?v=') + id, img = 'https://i.ytimg.com/vi/' + id + '/';
-    return '<article class="video' + (short ? ' video-short' : '') + '">' + (open ?
-      '<button type="button" class="video-play" data-id="' + id + '" data-title="' + esc(title) + '" aria-label="' + esc(T.play + ': ' + title) + '">' +
-        '<img src="' + img + (short ? 'oardefault' : 'hq720') + '.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + img + 'hqdefault.jpg\'"><span class="video-icon" aria-hidden="true"></span></button>' :
-      '<div class="video-play video-wait">' + T.from + esc(fmtDate(localDay(v.from))) + '</div>') +
-      '<div class="video-ep">' + (n ? T.ep(+n) : '') + '</div><h5>' + esc(title) + '</h5>' +
-      (open ? '<a href="' + url + '" target="_blank" rel="noopener">' + T.watch + ' ↗</a>' : '') + '</article>';
-  }
   function localDay(t) { var d = new Date(t), p = function (n) { return (n < 10 ? '0' : '') + n; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); }
-  function courseBlock(c) {
+  /* One course = one screen. The episodes are listed below it; a click shows that episode on the same screen. */
+  function isOpen(v) { return !(new Date(v.from) > new Date()); }
+  function epNo(v) { return +(v.key.match(/\d+$/) || [0])[0]; }
+  function epTitle(v) { return v.title.split(' | ')[0]; }
+  function courseBlock(c, i) {
     var T = UI.library, url = root + pre + 'courses/' + encodeURIComponent(c.slug) + '/index.html';
-    return '<article class="course reveal"><div class="course-head"><h3><a href="' + url + '">' + esc(c.title) + '</a></h3><p>' + esc(c.summary) + '</p>' +
-      '<div class="course-foot"><a class="btn btn-ghost btn-sm" href="' + url + '">' + T.page + ' →</a><span>' + esc(fmtDate(c.date)) + '</span></div></div><div class="course-videos">' +
-      ['full', 'short'].map(function (kind) {
-        var list = c.videos.filter(function (v) { return v.kind === kind; });
-        return list.length ? '<section><h4>' + T[kind] + '</h4><div class="videos-' + kind + '">' + list.map(videoCard).join('') + '</div></section>' : '';
-      }).join('') + '</div></article>';
+    var kinds = ['full', 'short'].filter(function (k) { return c.videos.some(function (v) { return v.kind === k; }); });
+    return '<article class="course reveal" data-course="' + i + '"><div class="course-top"><div class="course-screen"></div>' +
+      '<div class="course-info"><h3><a href="' + url + '">' + esc(c.title) + '</a></h3><p>' + esc(c.summary) + '</p>' +
+      '<div class="course-now" aria-live="polite"></div>' +
+      '<div class="course-foot"><a class="btn btn-ghost btn-sm" href="' + url + '">' + T.page + ' →</a><span>' + esc(fmtDate(c.date)) + '</span></div></div></div>' +
+      (kinds.length > 1 ? '<div class="course-kinds" role="group">' + kinds.map(function (k) {
+        return '<button type="button" data-kind="' + k + '">' + T[k] + '<span class="n">' + c.videos.filter(function (v) { return v.kind === k; }).length + '</span></button>';
+      }).join('') + '</div>' : '') +
+      kinds.map(function (k) {
+        return '<ol class="course-eps" data-kind="' + k + '">' + c.videos.map(function (v, n) {
+          if (v.kind !== k) return '';
+          return '<li><button type="button" data-n="' + n + '"' + (isOpen(v) ? '' : ' disabled') + '><span class="no">' + (epNo(v) || '▸') + '</span><span class="name">' + esc(epTitle(v)) +
+            (isOpen(v) ? '' : '<small>' + T.from + esc(fmtDate(localDay(v.from))) + '</small>') + '</span></button></li>';
+        }).join('') + '</ol>';
+      }).join('') + '</article>';
+  }
+  function showVideo(box, c, n, play) {
+    var T = UI.library, v = c.videos[n], screen = box.querySelector('.course-screen');
+    box.querySelectorAll('.course-eps button').forEach(function (b) { b.getAttribute('data-n') === String(n) ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'); });
+    if (!v) {  // no episode is public yet
+      var next = c.videos.slice().sort(function (x, y) { return new Date(x.from) - new Date(y.from); })[0];
+      screen.innerHTML = '<div class="video-wait">' + (next ? T.from + esc(fmtDate(localDay(next.from))) : T.none) + '</div>';
+      return;
+    }
+    var id = encodeURIComponent(v.id), short = v.kind === 'short', title = epTitle(v), img = 'https://i.ytimg.com/vi/' + id + '/';
+    screen.classList.toggle('is-short', short);
+    if (play) {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+      f.title = title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      screen.replaceChildren(f);
+    } else {
+      screen.innerHTML = '<button type="button" class="video-play" aria-label="' + esc(T.play + ': ' + title) + '"><img src="' + img + (short ? 'oardefault' : 'hq720') +
+        '.jpg" alt="" onerror="this.onerror=null;this.src=\'' + img + 'hqdefault.jpg\'"><span class="video-icon" aria-hidden="true"></span></button>';
+    }
+    box.querySelector('.course-now').innerHTML = '<span>' + (short ? 'Shorts · ' : '') + (epNo(v) ? T.ep(epNo(v)) : '') + '</span><b>' + esc(title) + '</b>' +
+      '<a href="https://www.youtube.com/' + (short ? 'shorts/' : 'watch?v=') + id + '" target="_blank" rel="noopener">' + T.watch + ' ↗</a>';
   }
 
   var R = {
@@ -207,43 +233,59 @@
         el.innerHTML = '<div class="empty"><a href="' + root + pre + kind + '/index.html">' + UI.synced[kind] + '</a></div>';
       });
     },
-    /* Course page: category > course > full episodes and Shorts. The daily sync writes the data into courses/index.html;
-       the category of a course is the project it was made in, so new courses sort themselves. */
+    /* Course page: categories are tabs, every course has one screen with its episodes below. AI Course writes the data into
+       courses/index.html at every update; the category of a course is the project it was made in, so new courses sort themselves. */
     'course-library': function (el) {
       var T = UI.library, base = new URL(root + pre + 'courses/index.html', location.href);
       fetch(base).then(function (r) { if (r.status === 404) return ''; if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
         var data = new DOMParser().parseFromString(html, 'text/html').querySelector('#course-data');
-        var list = data ? JSON.parse(data.textContent) : [];
+        var list = data ? JSON.parse(data.textContent) : [], cats = [];
         if (!list.length) return R.synced(el);
-        var cats = [];
         list.forEach(function (c) {
           var g = cats.filter(function (x) { return x.id === c.category; })[0];
-          if (!g) cats.push(g = { id: c.category, name: c.category_name, list: [] });
-          g.list.push(c);
+          if (!g) cats.push(g = { id: c.category, name: c.category_name, n: 0 });
+          g.n++;
         });
-        el.innerHTML = (cats.length > 1 ? '<div class="chips course-cats" role="group" aria-label="' + T.category + '">' +
-            [{ id: '', name: UI.all, list: list }].concat(cats).map(function (g) {
-              return '<button type="button" class="chip" data-cat="' + esc(g.id) + '">' + esc(g.name) + '<span class="n">' + g.list.length + '</span></button>';
-            }).join('') + '</div>' : '') +
-          cats.map(function (g) {
-            return '<section class="course-cat" id="cat-' + esc(g.id) + '" data-cat="' + esc(g.id) + '"><div class="section-head"><h2><span class="kicker">// ' + T.category + '</span>' + esc(g.name) + '</h2>' +
-              '<span class="muted">' + T.courses(g.list.length) + '</span></div>' + g.list.map(courseBlock).join('') + '</section>';
-          }).join('');
-        function pick(id) {
-          if (!cats.some(function (g) { return g.id === id; })) id = '';
-          el.querySelectorAll('.chip[data-cat]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-cat') === id ? 'true' : 'false'); });
-          el.querySelectorAll('.course-cat').forEach(function (s) { s.hidden = !!id && s.getAttribute('data-cat') !== id; });
+        el.innerHTML = '<div class="course-tabs" role="group" aria-label="' + T.category + '">' +
+            (cats.length > 1 ? [{ id: '', name: UI.all, n: list.length }] : []).concat(cats).map(function (g) {
+              return '<button type="button" data-cat="' + esc(g.id) + '">' + esc(g.name) + '<span class="n">' + g.n + '</span></button>';
+            }).join('') + '</div>' + list.map(courseBlock).join('');
+        var boxes = [].slice.call(el.querySelectorAll('.course')), current = [];
+        function show(i, n, play) {
+          if (play) current.forEach(function (m, j) { if (j !== i && boxes[j].querySelector('iframe')) showVideo(boxes[j], list[j], m); });  // one video at a time
+          current[i] = n;
+          showVideo(boxes[i], list[i], n, play);
         }
+        function kind(i, k) {
+          boxes[i].querySelectorAll('.course-kinds button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-kind') === k)); });
+          boxes[i].querySelectorAll('.course-eps').forEach(function (o) { o.hidden = o.getAttribute('data-kind') !== k; });
+        }
+        function pick(id) {
+          if (!cats.some(function (g) { return g.id === id; })) id = cats.length > 1 ? '' : cats[0].id;
+          el.querySelectorAll('.course-tabs button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cat') === id)); });
+          boxes.forEach(function (b, i) {
+            b.hidden = !!id && list[i].category !== id;
+            if (b.hidden && b.querySelector('iframe')) show(i, current[i]);  // a hidden video must not go on talking
+          });
+        }
+        list.forEach(function (c, i) {
+          var first = c.videos.findIndex(function (v) { return v.kind === 'full' && isOpen(v); });
+          if (first < 0) first = c.videos.findIndex(isOpen);
+          show(i, first);
+          kind(i, c.videos[first] ? c.videos[first].kind : c.videos.some(function (v) { return v.kind === 'full'; }) ? 'full' : 'short');
+        });
         pick(location.hash.replace('#cat-', ''));
         el.addEventListener('click', function (e) {
-          var chip = e.target.closest('.chip[data-cat]'), play = e.target.closest('.video-play');
-          if (chip) { pick(chip.getAttribute('data-cat')); history.replaceState(null, '', chip.getAttribute('data-cat') ? '#cat-' + chip.getAttribute('data-cat') : location.pathname); }
-          if (play) {
-            var f = document.createElement('iframe');
-            f.src = 'https://www.youtube-nocookie.com/embed/' + play.getAttribute('data-id') + '?autoplay=1&rel=0';
-            f.title = play.getAttribute('data-title'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
-            f.referrerPolicy = 'strict-origin-when-cross-origin';
-            play.replaceWith(f); f.focus();
+          var b = e.target.closest('button'), box = e.target.closest('.course'), i = boxes.indexOf(box);
+          if (!b) return;
+          if (b.hasAttribute('data-cat')) {
+            pick(b.getAttribute('data-cat'));
+            history.replaceState(null, '', b.getAttribute('data-cat') ? '#cat-' + b.getAttribute('data-cat') : location.pathname);
+          } else if (b.hasAttribute('data-kind')) kind(i, b.getAttribute('data-kind'));
+          else {
+            show(i, b.hasAttribute('data-n') ? +b.getAttribute('data-n') : current[i], true);
+            var r = box.querySelector('.course-screen').getBoundingClientRect();
+            if (r.top < 70 || r.bottom > innerHeight) box.querySelector('.course-screen').scrollIntoView({ block: 'center' });
           }
         });
         if (window.ozReveal) window.ozReveal();
