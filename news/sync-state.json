@@ -1,0 +1,11 @@
+{
+ "note": "自动同步记录，请勿修改",
+ "files": {
+  "news/2027-01-01/index.html": "197da342a312adc246322da99e724d6079963d81",
+  "zh/news/2027-01-01/index.html": "7c1f0d3cc294bdf7a97604f28d082da758f69e37",
+  "news/index.html": "7ad27545eafeecedc04a9bbd4c5130279750e653",
+  "zh/news/index.html": "7e44d5e3b817c61f0ee77518eddf9ef1c9be831a",
+  "news/news.css": "846f10b6f26cf9d1744b9e5e8d60ff117d797e17",
+  "news/world.svg": "bdf381e12e738013f1215cbe2fb8d3b65e02e152"
+ }
+}
