@@ -304,6 +304,26 @@
       });
     },
 
+    /* Home: the newest days of the News section. AI News writes the data into news/index.html every day, newest first. */
+    'news-latest': function (el) {
+      var base = new URL(root + pre + 'news/index.html', location.href);
+      fetch(base).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
+        var data = new DOMParser().parseFromString(html, 'text/html').querySelector('#news-data');
+        var list = (data ? JSON.parse(data.textContent) : []).slice(0, +(el.getAttribute('data-limit') || 3));
+        if (!list.length) return hideOptional(el);
+        el.innerHTML = '<div class="grid news-home">' + list.map(function (d, i) {
+          var url = new URL(d.url || 'index.html', base), away = url.origin !== base.origin;
+          if (!/^https?:|^file:/.test(url.protocol)) return '';
+          var img = d.video ? 'https://i.ytimg.com/vi/' + encodeURIComponent(d.video) + '/' : '';
+          return '<a class="card reveal' + (i ? '' : ' card-featured') + '" href="' + esc(url.href) + '"' + (away ? ' target="_blank" rel="noopener"' : '') + '>' +
+            (img ? '<div class="thumb"><img src="' + img + 'hq720.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + img + 'hqdefault.jpg\'"></div>' : '') +
+            '<div class="news-text"><div class="meta"><span>' + esc(fmtDate(d.date)) + '</span>' + (away ? '<span>YouTube ↗</span>' : '') + '</div><h3>' + esc(d.title) + '</h3><ul>' +
+            d.events.slice(1, i ? 3 : 8).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div></a>';
+        }).join('') + '</div>';
+        if (window.ozReveal) window.ozReveal();
+      }).catch(function () { hideOptional(el); });
+    },
+
     /* Home: featured research cards */
     'research-featured': function (el) {
       var list = OZ.research.filter(function (r) { return r.featured; }).sort(byResearch).slice(0, +(el.getAttribute('data-limit') || 4));
