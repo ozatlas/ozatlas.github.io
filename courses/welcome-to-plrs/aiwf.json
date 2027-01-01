@@ -1,0 +1,11 @@
+{
+  "run": "E-20270102-001120",
+  "version": 1,
+  "files": {
+    "courses/welcome-to-plrs/handout.pdf": "8b10bda5872de9118dae8c2faf331c0edbad35aa",
+    "courses/welcome-to-plrs/how-we-check.jpg": "dcc0c2f3825601c1b5d2d29afde61e1c0a8bca4d",
+    "courses/welcome-to-plrs/index.html": "a7bc8cd6d4aace78830e5bcf3088f4871334b06d",
+    "courses/welcome-to-plrs/not-confirmed-yet.jpg": "a0638fa4aec096e42a3e99bac23080071718b606",
+    "zh/courses/welcome-to-plrs/index.html": "f77c5fbbbf4c3d656aeb744b3c2a20d9b4b0f37b"
+  }
+}
