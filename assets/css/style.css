@@ -387,8 +387,8 @@ table.data td.num { text-align: right; font-family: var(--mono); }
 .course + .course { margin-top: 32px; }
 .course[hidden], .course-eps[hidden] { display: none; }
 .course-top { display: grid; gap: 20px clamp(24px, 2.4vw, 40px); align-items: start; }
-@media (min-width: 961px) { .course-top { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); } }
-.course-screen { aspect-ratio: 16 / 9; border: 1px solid var(--border-strong); border-radius: 10px; overflow: hidden; background: #000; scroll-margin-top: 80px; }
+@media (min-width: 961px) { .course-top { grid-template-columns: minmax(0, 560px) minmax(300px, 1fr); } }
+.course-screen { width: 100%; max-width: 560px; aspect-ratio: 16 / 9; border: 1px solid var(--border-strong); border-radius: 10px; overflow: hidden; background: #000; scroll-margin-top: 80px; }
 .course-screen iframe, .video-play { display: block; width: 100%; height: 100%; border: 0; padding: 0; background: #000; }
 .video-play { position: relative; cursor: pointer; }
 .video-play img { width: 100%; height: 100%; object-fit: cover; }
@@ -401,6 +401,7 @@ table.data td.num { text-align: right; font-family: var(--mono); }
 .video-wait { display: grid; place-items: center; height: 100%; color: var(--muted); padding: 12px; text-align: center; }
 .course h3 { font-size: clamp(20px, 1.7vw, 26px); line-height: 1.3; }
 .course h3 a { color: var(--text); }
+.course-info { max-width: 720px; }
 .course-info > p { color: var(--muted); margin: 12px 0 18px; font-size: 15.5px; }
 .course-now { display: grid; gap: 3px; padding: 14px 0; margin-bottom: 18px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .course-now:empty { display: none; }
