@@ -1,8 +1,14 @@
 {
  "note": "自动同步记录，请勿修改",
  "files": {
-  "news/2027-01-02/index.html": "0509f657e3a0d623205f357b62fe261cfd5b9ad2",
-  "zh/news/2027-01-02/index.html": "281e211e0c6023565f50af2bb0fe9a80f64a2503",
+  "news/2027-01-01/index.html": "8bc8a236ebb9528050057c6ded12ece747992162",
+  "zh/news/2027-01-01/index.html": "d2c04d93819cd32d7b832e30ddb239ba1bf355be",
+  "news/2027-01-02/index.html": "9712c99fd6aa7565045994909d0f52f1b4f35f0b",
+  "zh/news/2027-01-02/index.html": "82935608da231e51a7f169b9586cddbf5214f6c8",
+  "news/index.html": "4b5ba5c30596b74484f27f86e2166f9f5c1527ba",
+  "zh/news/index.html": "32a32717d0d27f7b36cd49509d7f5e4fbe8d7dfb",
+  "news/news.css": "218e70705b1361cc8e2190a29e9cbf9bb5b06db8",
+  "news/world.svg": "bdf381e12e738013f1215cbe2fb8d3b65e02e152",
   "news/2027-01-02/network-e1.webp": "210bb2ace6bad941611c98f4837b59f594b3ce40",
   "zh/news/2027-01-02/network-e1.webp": "1f57adc4fb65227cc6214737026943cdeaadf10d",
   "news/2027-01-02/network-e2.webp": "1709759c3559c1c2fa0ab798b4f495e1ce8bf8d1",
@@ -24,12 +30,6 @@
   "news/2027-01-02/network-e10.webp": "89cc22dcc3b4148614cf1035e74b020d4baa6635",
   "zh/news/2027-01-02/network-e10.webp": "8adbdf0755688710fee9c90572103125fa33f109",
   "news/2027-01-02/network-day.webp": "0a930b874f1d72c6387954950cb05f72ecdaadab",
-  "zh/news/2027-01-02/network-day.webp": "17dd68ee457b047a3548ad44323d7f274d87f3cf",
-  "news/2027-01-01/index.html": "8bc8a236ebb9528050057c6ded12ece747992162",
-  "zh/news/2027-01-01/index.html": "d2c04d93819cd32d7b832e30ddb239ba1bf355be",
-  "news/index.html": "4b5ba5c30596b74484f27f86e2166f9f5c1527ba",
-  "zh/news/index.html": "32a32717d0d27f7b36cd49509d7f5e4fbe8d7dfb",
-  "news/news.css": "218e70705b1361cc8e2190a29e9cbf9bb5b06db8",
-  "news/world.svg": "bdf381e12e738013f1215cbe2fb8d3b65e02e152"
+  "zh/news/2027-01-02/network-day.webp": "17dd68ee457b047a3548ad44323d7f274d87f3cf"
  }
 }
